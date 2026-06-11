@@ -5,8 +5,10 @@ from typing import Any
 import pandas as pd
 import plotly.express as px
 import streamlit as st
+from botocore.exceptions import BotoCoreError, ClientError
 
 from ai.prompt_builder import build_rca_prompt
+from collectors.cloudtrail_collector import lookup_infra_events
 from rca.evidence_builder import build_evidence_bundle
 from rca.health_score import calculate_health_score
 from rca.rules_engine import evaluate_rules
@@ -112,6 +114,63 @@ def build_metric_summary(metric_series: list[dict[str, Any]]) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
+def fetch_recent_cloudtrail_events(
+    region: str,
+    lookback_window_hours: int,
+) -> tuple[list[dict[str, Any]], str | None]:
+    end_time = datetime.now().replace(microsecond=0)
+    start_time = end_time - timedelta(hours=lookback_window_hours)
+
+    try:
+        return lookup_infra_events(region, start_time, end_time), None
+    except (BotoCoreError, ClientError) as exc:
+        return [], str(exc)
+
+
+def format_cloudtrail_resources(resources: Any) -> str:
+    if not isinstance(resources, list):
+        return ""
+
+    formatted_resources = []
+    for resource in resources:
+        if not isinstance(resource, dict):
+            formatted_resources.append(str(resource))
+            continue
+
+        resource_type = resource.get("ResourceType") or resource.get("resourceType")
+        resource_name = resource.get("ResourceName") or resource.get("resourceName")
+
+        if resource_type and resource_name:
+            formatted_resources.append(f"{resource_type}: {resource_name}")
+        elif resource_name:
+            formatted_resources.append(str(resource_name))
+        elif resource_type:
+            formatted_resources.append(str(resource_type))
+
+    return ", ".join(formatted_resources)
+
+
+def build_cloudtrail_events_table(events: list[dict[str, Any]]) -> pd.DataFrame:
+    columns = ["Time", "Event", "User", "Resources", "Event ID"]
+    rows = [
+        {
+            "Time": event.get("event_time"),
+            "Event": event.get("event_name"),
+            "User": event.get("username"),
+            "Resources": format_cloudtrail_resources(event.get("resources")),
+            "Event ID": event.get("event_id"),
+        }
+        for event in events
+    ]
+
+    table = pd.DataFrame(rows, columns=columns)
+    if table.empty:
+        return table
+
+    table["Time"] = pd.to_datetime(table["Time"], format="ISO8601", errors="coerce")
+    return table
+
+
 def format_metric_value(value: float, unit: str | None) -> str:
     if unit == "Percent":
         return f"{value:.2f}%"
@@ -179,6 +238,22 @@ def render_cloudwatch_metric_charts(metric_series: list[dict[str, Any]]) -> None
         st.plotly_chart(fig, width="stretch")
 
 
+def render_cloudtrail_events_table(
+    events: list[dict[str, Any]],
+    error_message: str | None,
+) -> None:
+    st.subheader("Recent CloudTrail Events")
+
+    if error_message:
+        st.warning(f"CloudTrail events are unavailable: {error_message}")
+
+    events_table = build_cloudtrail_events_table(events)
+    if events_table.empty:
+        st.info("No recent infrastructure changes found for this lookback window.")
+
+    st.dataframe(events_table, width="stretch", hide_index=True)
+
+
 def main() -> None:
     st.set_page_config(
         page_title="AWS AIOps Insights Dashboard",
@@ -188,7 +263,7 @@ def main() -> None:
     config = render_sidebar()
 
     st.title("AWS AIOps Insights Dashboard")
-    st.caption("Initial Streamlit skeleton. AWS collection is not called from this app yet.")
+    st.caption("AWS infrastructure activity, health signals, and RCA context in one view.")
 
     st.subheader("Analysis Scope")
     st.write(
@@ -201,6 +276,10 @@ def main() -> None:
 
     metric_series = build_placeholder_cloudwatch_metrics(config.lookback_window_hours)
     metrics = build_metric_summary(metric_series)
+    cloudtrail_events, cloudtrail_error = fetch_recent_cloudtrail_events(
+        config.aws_region,
+        config.lookback_window_hours,
+    )
     health_score = calculate_health_score(metrics.to_dict(orient="records"))
     rule_findings = evaluate_rules(metrics.to_dict(orient="records"))
     evidence = build_evidence_bundle(
@@ -213,9 +292,14 @@ def main() -> None:
     recommendations = recommend_remediation(rule_findings)
     prompt_preview = build_rca_prompt(evidence)
 
+    health_kpi, infra_changes_kpi, lookback_kpi = st.columns(3)
+    health_kpi.metric("Health Score", health_score)
+    infra_changes_kpi.metric("Recent Infra Changes", len(cloudtrail_events))
+    lookback_kpi.metric("Lookback Window", f"{config.lookback_window_hours}h")
+
     left, right = st.columns(2)
     with left:
-        st.metric("Health Score", health_score)
+        st.subheader("Metric Summary")
         st.dataframe(metrics, width="stretch")
 
     with right:
@@ -223,6 +307,7 @@ def main() -> None:
         st.json(rule_findings)
 
     render_cloudwatch_metric_charts(metric_series)
+    render_cloudtrail_events_table(cloudtrail_events, cloudtrail_error)
 
     st.subheader("Evidence Bundle")
     st.json(evidence)
