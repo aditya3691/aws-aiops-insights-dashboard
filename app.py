@@ -1,6 +1,9 @@
 from dataclasses import dataclass
+from datetime import datetime, timedelta
+from typing import Any
 
 import pandas as pd
+import plotly.express as px
 import streamlit as st
 
 from ai.prompt_builder import build_rca_prompt
@@ -37,14 +40,143 @@ def render_sidebar() -> DashboardConfig:
     )
 
 
-def build_placeholder_metrics() -> pd.DataFrame:
-    return pd.DataFrame(
-        [
-            {"metric": "CPUUtilization", "status": "Pending", "value": None},
-            {"metric": "NetworkIn", "status": "Pending", "value": None},
-            {"metric": "StatusCheckFailed", "status": "Pending", "value": None},
-        ]
-    )
+def build_placeholder_cloudwatch_metrics(
+    lookback_window_hours: int,
+) -> list[dict[str, Any]]:
+    end_time = datetime.now().replace(microsecond=0)
+    start_time = end_time - timedelta(hours=lookback_window_hours)
+    timestamps = pd.date_range(start=start_time, end=end_time, periods=12)
+    metric_profiles = [
+        {
+            "metric_name": "CPUUtilization",
+            "unit": "Percent",
+            "values": [18, 22, 31, 46, 61, 54, 49, 58, 64, 44, 35, 28],
+        },
+        {
+            "metric_name": "NetworkIn",
+            "unit": "Bytes",
+            "values": [
+                850000,
+                1200000,
+                1800000,
+                2600000,
+                4100000,
+                3800000,
+                2900000,
+                3400000,
+                4500000,
+                2400000,
+                1600000,
+                1100000,
+            ],
+        },
+        {
+            "metric_name": "StatusCheckFailed",
+            "unit": "Count",
+            "values": [0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0],
+        },
+    ]
+
+    return [
+        {
+            "metric_name": metric["metric_name"],
+            "unit": metric["unit"],
+            "datapoints": [
+                {
+                    "timestamp": timestamps[index].to_pydatetime().isoformat(),
+                    "value": value,
+                }
+                for index, value in enumerate(metric["values"])
+            ],
+        }
+        for metric in metric_profiles
+    ]
+
+
+def build_metric_summary(metric_series: list[dict[str, Any]]) -> pd.DataFrame:
+    rows = []
+
+    for metric in metric_series:
+        values = [point["value"] for point in metric.get("datapoints", [])]
+        rows.append(
+            {
+                "metric": metric.get("metric_name"),
+                "status": "Pending",
+                "average": round(sum(values) / len(values), 2) if values else None,
+                "max": max(values) if values else None,
+                "min": min(values) if values else None,
+                "unit": metric.get("unit"),
+            }
+        )
+
+    return pd.DataFrame(rows)
+
+
+def format_metric_value(value: float, unit: str | None) -> str:
+    if unit == "Percent":
+        return f"{value:.2f}%"
+    if unit == "Bytes":
+        if value >= 1_000_000:
+            return f"{value / 1_000_000:.2f} MB"
+        if value >= 1_000:
+            return f"{value / 1_000:.2f} KB"
+        return f"{value:.0f} B"
+    if unit == "Count":
+        return f"{value:.2f}"
+
+    return f"{value:,.2f}"
+
+
+def render_cloudwatch_metric_charts(metric_series: list[dict[str, Any]]) -> None:
+    st.subheader("CloudWatch Metrics")
+
+    for metric in metric_series:
+        metric_name = metric.get("metric_name", "Metric")
+        unit = metric.get("unit")
+        datapoints = pd.DataFrame(metric.get("datapoints", []))
+
+        if datapoints.empty:
+            st.info(f"No datapoints available for {metric_name}.")
+            continue
+
+        datapoints["timestamp"] = pd.to_datetime(
+            datapoints["timestamp"],
+            format="ISO8601",
+        )
+        datapoints["value"] = pd.to_numeric(datapoints["value"], errors="coerce")
+        datapoints = datapoints.dropna(subset=["timestamp", "value"]).sort_values(
+            "timestamp"
+        )
+
+        if datapoints.empty:
+            st.info(f"No valid datapoints available for {metric_name}.")
+            continue
+
+        average_value = datapoints["value"].mean()
+        max_value = datapoints["value"].max()
+        min_value = datapoints["value"].min()
+
+        stat_columns = st.columns(3)
+        stat_columns[0].metric("Average", format_metric_value(average_value, unit))
+        stat_columns[1].metric("Max", format_metric_value(max_value, unit))
+        stat_columns[2].metric("Min", format_metric_value(min_value, unit))
+
+        fig = px.line(
+            datapoints,
+            x="timestamp",
+            y="value",
+            markers=True,
+            title=metric_name,
+            labels={
+                "timestamp": "Time",
+                "value": unit or "Value",
+            },
+        )
+        fig.update_layout(
+            height=320,
+            margin={"l": 20, "r": 20, "t": 45, "b": 20},
+        )
+        st.plotly_chart(fig, width="stretch")
 
 
 def main() -> None:
@@ -67,7 +199,8 @@ def main() -> None:
         }
     )
 
-    metrics = build_placeholder_metrics()
+    metric_series = build_placeholder_cloudwatch_metrics(config.lookback_window_hours)
+    metrics = build_metric_summary(metric_series)
     health_score = calculate_health_score(metrics.to_dict(orient="records"))
     rule_findings = evaluate_rules(metrics.to_dict(orient="records"))
     evidence = build_evidence_bundle(
@@ -83,11 +216,13 @@ def main() -> None:
     left, right = st.columns(2)
     with left:
         st.metric("Health Score", health_score)
-        st.dataframe(metrics, use_container_width=True)
+        st.dataframe(metrics, width="stretch")
 
     with right:
         st.subheader("Rule Findings")
         st.json(rule_findings)
+
+    render_cloudwatch_metric_charts(metric_series)
 
     st.subheader("Evidence Bundle")
     st.json(evidence)
