@@ -1,17 +1,15 @@
-from typing import Any
-
-
-def build_evidence_bundle(
-    instance_id: str,
-    region: str,
-    lookback_window_hours: int,
-    metrics: list[dict[str, Any]],
-    findings: list[dict[str, Any]],
-) -> dict[str, Any]:
+def build_evidence_package(instance, metrics, events, health, findings):
     return {
-        "instance_id": instance_id,
-        "region": region,
-        "lookback_window_hours": lookback_window_hours,
-        "metrics": metrics,
-        "findings": findings,
+        "resource_context": instance,
+        "metrics_summary": {
+            metric_name: {
+                "average": metric_data.get("average"),
+                "max": metric_data.get("max"),
+                "min": metric_data.get("min")
+            }
+            for metric_name, metric_data in metrics.items()
+        },
+        "recent_change_events": events[:10],
+        "health_assessment": health,
+        "rule_based_findings": findings
     }
