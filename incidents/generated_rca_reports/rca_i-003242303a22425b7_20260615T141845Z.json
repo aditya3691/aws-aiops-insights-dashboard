@@ -1,0 +1,184 @@
+{
+  "report_metadata": {
+    "report_id": "RCA-i-003242303a22425b7-20260615T141845Z",
+    "created_at": "2026-06-15T14:18:45.771198+00:00",
+    "instance_id": "i-003242303a22425b7",
+    "region": "us-east-1",
+    "ai_provider": "OpenRouter",
+    "ai_model": "openrouter/owl-alpha"
+  },
+  "evidence": {
+    "analysis_metadata": {
+      "generated_at": "2026-06-15T14:17:56.181763+00:00",
+      "region": "us-east-1",
+      "analysis_start_time": "2026-06-15T13:15:43.956414+00:00",
+      "analysis_end_time": "2026-06-15T14:15:43.956414+00:00",
+      "evidence_scope": [
+        "EC2 resource metadata",
+        "CloudWatch EC2 metrics",
+        "CloudTrail infrastructure changes",
+        "rule-based health assessment"
+      ]
+    },
+    "resource_context": {
+      "instance_id": "i-003242303a22425b7",
+      "name": "my-app-test",
+      "state": "stopped",
+      "instance_type": "t3.micro",
+      "private_ip": "172.31.43.28",
+      "public_ip": null,
+      "vpc_id": "vpc-02bd3326419a94b5d",
+      "subnet_id": "subnet-0f515ddcbff422ab7",
+      "availability_zone": "us-east-1d",
+      "security_groups": [
+        "launch-wizard-1"
+      ],
+      "launch_time": "2026-06-14T19:54:44+00:00",
+      "platform": "Linux/UNIX",
+      "architecture": "x86_64"
+    },
+    "metrics_summary": {
+      "CPUUtilization": {
+        "average": null,
+        "maximum": null,
+        "minimum": null,
+        "error": null,
+        "datapoint_count": 0
+      },
+      "NetworkIn": {
+        "average": null,
+        "maximum": null,
+        "minimum": null,
+        "error": null,
+        "datapoint_count": 0
+      },
+      "NetworkOut": {
+        "average": null,
+        "maximum": null,
+        "minimum": null,
+        "error": null,
+        "datapoint_count": 0
+      },
+      "StatusCheckFailed": {
+        "average": null,
+        "maximum": null,
+        "minimum": null,
+        "error": null,
+        "datapoint_count": 0
+      },
+      "StatusCheckFailed_Instance": {
+        "average": null,
+        "maximum": null,
+        "minimum": null,
+        "error": null,
+        "datapoint_count": 0
+      },
+      "StatusCheckFailed_System": {
+        "average": null,
+        "maximum": null,
+        "minimum": null,
+        "error": null,
+        "datapoint_count": 0
+      }
+    },
+    "recent_change_events": [],
+    "health_assessment": {
+      "score": 50,
+      "status": "Critical",
+      "reasons": [
+        "Instance state is stopped."
+      ]
+    },
+    "rule_based_findings": [
+      {
+        "category": "EC2 lifecycle",
+        "severity": "High",
+        "finding": "Instance is currently stopped.",
+        "confidence": 0.95,
+        "evidence": "EC2 instance state returned by DescribeInstances.",
+        "recommendation": "Review CloudTrail lifecycle events and start or replace the instance."
+      }
+    ],
+    "evidence_limitations": [
+      "Memory and disk metrics may be unavailable unless the CloudWatch Agent is installed.",
+      "Application logs are not included in the current phase.",
+      "VPC Flow Logs are not included in the current phase.",
+      "The AI must not claim a confirmed root cause when evidence is incomplete."
+    ]
+  },
+  "ai_rca": {
+    "incident_summary": "EC2 instance i-003242303a22425b7 (my-app-test) is in a stopped state in us-east-1, resulting in a Critical health status with no available CloudWatch metrics.",
+    "health_status": "Critical",
+    "affected_resource": {
+      "resource_type": "EC2",
+      "resource_id": "i-003242303a22425b7",
+      "region": "us-east-1"
+    },
+    "most_likely_root_cause": {
+      "category": "Instance Lifecycle",
+      "description": "The EC2 instance is stopped. No CloudTrail change events were found in the analysis window, so the trigger for the stop (manual action, automation, or failure) cannot be confirmed from available evidence.",
+      "status": "Inconclusive",
+      "confidence_score": 40
+    },
+    "supporting_evidence": [
+      {
+        "source": "EC2",
+        "observation": "Instance state is 'stopped'.",
+        "significance": "A stopped instance cannot serve traffic and produces no CloudWatch metrics, directly causing the Critical health status."
+      },
+      {
+        "source": "CloudWatch",
+        "observation": "All metric datapoint counts are 0 (CPUUtilization, NetworkIn, NetworkOut, StatusCheckFailed, StatusCheckFailed_Instance, StatusCheckFailed_System).",
+        "significance": "No telemetry is available to assess whether a performance issue or failure preceded the stop."
+      },
+      {
+        "source": "CloudTrail",
+        "observation": "No recent change events returned for the analysis window.",
+        "significance": "Absence of lifecycle events (e.g., StopInstances, TerminateInstances) means the cause of the stop cannot be attributed to a specific actor or automation."
+      },
+      {
+        "source": "Rule Engine",
+        "finding": "Instance is currently stopped (confidence 0.95).",
+        "significance": "Corroborates the EC2 metadata and confirms the primary observable issue."
+      }
+    ],
+    "possible_impact": [
+      "Application or service hosted on this instance is unavailable.",
+      "Dependent services or users may experience errors or timeouts.",
+      "If this instance is part of an Auto Scaling group or load balancer target group, capacity may be reduced."
+    ],
+    "immediate_remediation": [
+      {
+        "priority": "P1",
+        "action": "Review CloudTrail logs outside the current analysis window (e.g., last 24 hours) for StopInstances or related events to identify who or what stopped the instance.",
+        "automation_safe": false,
+        "approval_required": true
+      },
+      {
+        "priority": "P1",
+        "action": "If the stop was unintentional and the instance is needed, start the instance after confirming with the responsible team.",
+        "automation_safe": false,
+        "approval_required": true
+      },
+      {
+        "priority": "P2",
+        "action": "Check if the instance is part of an Auto Scaling group; if so, verify desired capacity and replace if necessary.",
+        "automation_safe": false,
+        "approval_required": true
+      }
+    ],
+    "long_term_prevention": [
+      "Enable detailed CloudTrail logging and set up EventBridge rules to alert on unexpected StopInstances or TerminateInstances API calls.",
+      "Install and configure the CloudWatch Agent to capture memory, disk, and application-level metrics for faster diagnosis.",
+      "Implement AWS Config rules to detect non-compliant instance states and trigger automated remediation where appropriate.",
+      "Use Auto Scaling groups with health checks to automatically replace stopped or unhealthy instances."
+    ],
+    "missing_evidence": [
+      "CloudTrail events for the period when the instance was stopped (events may be outside the analysis window or not captured).",
+      "Application logs to determine if an error or shutdown signal was issued from within the OS.",
+      "VPC Flow Logs to assess network activity prior to the stop.",
+      "CloudWatch Agent metrics (memory, disk) that could indicate resource exhaustion before the stop."
+    ],
+    "analyst_notes": "The instance is definitively stopped, but the root cause cannot be confirmed due to missing CloudTrail events and telemetry. Immediate focus should be on identifying the actor or process that initiated the stop and determining whether the instance should be restarted or replaced. All remediation actions require human approval before execution."
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "report_metadata": {
+    "report_id": "RCA-i-003242303a22425b7-20260615T161500Z",
+    "created_at": "2026-06-15T16:15:00.384524+00:00",
+    "instance_id": "i-003242303a22425b7",
+    "region": "us-east-1",
+    "ai_provider": "OpenRouter",
+    "ai_model": "openrouter/owl-alpha"
+  },
+  "evidence": {
+    "feed_metadata": {
+      "region": "us-east-1",
+      "instance_id": "i-003242303a22425b7",
+      "last_refreshed": "2026-06-15T16:14:17.144099+00:00",
+      "metric_history_start": "2026-05-16T16:14:17.144099+00:00",
+      "cloudtrail_history_start": "2026-03-17T16:14:17.144099+00:00",
+      "feed_type": "Live dashboard telemetry and historical summary"
+    },
+    "resource": {
+      "instance_id": "i-003242303a22425b7",
+      "name": "my-app-test",
+      "state": "stopped",
+      "instance_type": "t3.micro",
+      "private_ip": "172.31.43.28",
+      "public_ip": null,
+      "vpc_id": "vpc-02bd3326419a94b5d",
+      "subnet_id": "subnet-0f515ddcbff422ab7",
+      "availability_zone": "us-east-1d",
+      "security_groups": [
+        "launch-wizard-1"
+      ],
+      "launch_time": "2026-06-14T19:54:44+00:00",
+      "platform": "Linux/UNIX",
+      "architecture": "x86_64"
+    },
+    "health_assessment": {
+      "score": 50,
+      "status": "Critical",
+      "reasons": [
+        "Instance state is stopped."
+      ]
+    },
+    "metric_summary": {
+      "CPUUtilization": {
+        "average": 3.1,
+        "maximum": 75.38,
+        "minimum": 0.0,
+        "latest": 0.1292943535508315,
+        "datapoint_count": 3,
+        "collector_error": null
+      },
+      "NetworkIn": {
+        "average": 111090.6,
+        "maximum": 4639084.0,
+        "minimum": 360.0,
+        "latest": 456.0,
+        "datapoint_count": 3,
+        "collector_error": null
+      },
+      "NetworkOut": {
+        "average": 3013.72,
+        "maximum": 102807.0,
+        "minimum": 204.0,
+        "latest": 456.0,
+        "datapoint_count": 3,
+        "collector_error": null
+      },
+      "StatusCheckFailed": {
+        "average": 0.0,
+        "maximum": 0.0,
+        "minimum": 0.0,
+        "latest": 0.0,
+        "datapoint_count": 2,
+        "collector_error": null
+      },
+      "StatusCheckFailed_Instance": {
+        "average": 0.0,
+        "maximum": 0.0,
+        "minimum": 0.0,
+        "latest": 0.0,
+        "datapoint_count": 2,
+        "collector_error": null
+      },
+      "StatusCheckFailed_System": {
+        "average": 0.0,
+        "maximum": 0.0,
+        "minimum": 0.0,
+        "latest": 0.0,
+        "datapoint_count": 2,
+        "collector_error": null
+      }
+    },
+    "recent_change_events": [],
+    "rule_based_findings": [
+      {
+        "category": "EC2 lifecycle",
+        "severity": "High",
+        "finding": "Instance is currently stopped.",
+        "confidence": 0.95,
+        "evidence": "EC2 instance state returned by DescribeInstances.",
+        "recommendation": "Review CloudTrail lifecycle events and start or replace the instance."
+      }
+    ],
+    "relevant_logs": [],
+    "limitations": [
+      "The AI receives summarized metrics rather than every raw datapoint.",
+      "Only selected CloudWatch log groups are included.",
+      "CloudTrail LookupEvents history is limited by AWS.",
+      "The model must not claim facts not present in this feed."
+    ]
+  },
+  "ai_rca": {
+    "incident_summary": "EC2 instance i-003242303a22425b7 (my-app-test) is currently in a stopped state, resulting in a critical health status and a health score of 50.",
+    "health_status": "Critical",
+    "affected_resource": {
+      "resource_type": "EC2",
+      "resource_id": "i-003242303a22425b7",
+      "region": "us-east-1"
+    },
+    "most_likely_root_cause": {
+      "category": "Instance Lifecycle",
+      "description": "The instance is in a 'stopped' state. No CloudTrail events or logs are available to determine if this was a manual stop, automated action, or system failure.",
+      "status": "Inconclusive",
+      "confidence_score": 0.6
+    },
+    "detected_anomalies": [
+      {
+        "signal": "EC2 Instance State",
+        "observation": "Instance state is 'stopped' instead of 'running'.",
+        "severity": "Critical"
+      },
+      {
+        "signal": "Health Assessment",
+        "observation": "Health score is 50 with status 'Critical' due to instance being stopped.",
+        "severity": "High"
+      }
+    ],
+    "supporting_evidence": [
+      {
+        "source": "EC2",
+        "observation": "Instance i-003242303a22425b7 state is 'stopped'.",
+        "significance": "Direct evidence of the instance not running."
+      },
+      {
+        "source": "Rule Engine",
+        "observation": "Rule-based finding: 'Instance is currently stopped.' with 95% confidence.",
+        "significance": "Corroborates the stopped state as a high-severity issue."
+      },
+      {
+        "source": "CloudWatch",
+        "observation": "CPUUtilization latest value is 0.13%, consistent with a stopped instance.",
+        "significance": "Indicates no recent compute activity."
+      }
+    ],
+    "incident_timeline": [
+      {
+        "timestamp": "2026-06-14T19:54:44+00:00",
+        "event": "Instance launched."
+      },
+      {
+        "timestamp": "Unknown",
+        "event": "Instance transitioned to 'stopped' state."
+      }
+    ],
+    "possible_impact": [
+      "Application or service hosted on this instance is unavailable.",
+      "Potential data loss if instance was not gracefully shut down.",
+      "Disruption to dependent services or users."
+    ],
+    "immediate_remediation": [
+      {
+        "priority": "P1",
+        "action": "Start the EC2 instance i-003242303a22425b7 if appropriate.",
+        "automation_safe": false,
+        "approval_required": true
+      },
+      {
+        "priority": "P2",
+        "action": "Review CloudTrail logs for StopInstances or TerminateInstances events to determine cause.",
+        "automation_safe": false,
+        "approval_required": true
+      }
+    ],
+    "long_term_prevention": [
+      "Implement monitoring alerts for unexpected instance state changes.",
+      "Use AWS Systems Manager or automation to auto-recover stopped instances if appropriate.",
+      "Ensure proper change management controls for EC2 lifecycle actions."
+    ],
+    "missing_evidence": [
+      "CloudTrail events related to instance stop/terminate actions.",
+      "System or application logs from the instance prior to stopping.",
+      "User or automation identity responsible for stopping the instance."
+    ],
+    "analyst_notes": "The instance is stopped with no available logs or CloudTrail events to determine the cause. Root cause is inconclusive without further evidence. Immediate action should focus on verifying the reason for the stop and determining whether to restart the instance."
+  }
+}

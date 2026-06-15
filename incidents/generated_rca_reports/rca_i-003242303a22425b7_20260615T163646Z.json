@@ -1,0 +1,2313 @@
+{
+  "report_metadata": {
+    "report_id": "RCA-i-003242303a22425b7-20260615T163646Z",
+    "created_at": "2026-06-15T16:36:46.055936+00:00",
+    "instance_id": "i-003242303a22425b7",
+    "region": "us-east-1",
+    "ai_provider": "OpenRouter",
+    "ai_model": "openrouter/owl-alpha"
+  },
+  "evidence": {
+    "feed_metadata": {
+      "region": "us-east-1",
+      "instance_id": "i-003242303a22425b7",
+      "last_refreshed": "2026-06-15T16:35:03.700533+00:00",
+      "metric_history_start": "2026-05-16T16:35:03.700533+00:00",
+      "cloudtrail_history_start": "2026-03-17T16:35:03.700533+00:00",
+      "feed_type": "Live dashboard telemetry and historical summary"
+    },
+    "resource": {
+      "instance_id": "i-003242303a22425b7",
+      "name": "my-app-test",
+      "state": "stopped",
+      "instance_type": "t3.micro",
+      "private_ip": "172.31.43.28",
+      "public_ip": null,
+      "vpc_id": "vpc-02bd3326419a94b5d",
+      "subnet_id": "subnet-0f515ddcbff422ab7",
+      "availability_zone": "us-east-1d",
+      "security_groups": [
+        "launch-wizard-1"
+      ],
+      "launch_time": "2026-06-14T19:54:44+00:00",
+      "platform": "Linux/UNIX",
+      "architecture": "x86_64"
+    },
+    "health_assessment": {
+      "score": 50,
+      "status": "Critical",
+      "reasons": [
+        "Instance state is stopped."
+      ]
+    },
+    "metric_summary": {
+      "CPUUtilization": {
+        "average": 2.8,
+        "maximum": 75.38,
+        "minimum": 0.0,
+        "latest": 0.1292943535508315,
+        "datapoint_count": 2,
+        "collector_error": null
+      },
+      "NetworkIn": {
+        "average": 101452.74,
+        "maximum": 4639084.0,
+        "minimum": 360.0,
+        "latest": 456.0,
+        "datapoint_count": 2,
+        "collector_error": null
+      },
+      "NetworkOut": {
+        "average": 2791.67,
+        "maximum": 102807.0,
+        "minimum": 204.0,
+        "latest": 456.0,
+        "datapoint_count": 2,
+        "collector_error": null
+      },
+      "StatusCheckFailed": {
+        "average": 0.0,
+        "maximum": 0.0,
+        "minimum": 0.0,
+        "latest": 0.0,
+        "datapoint_count": 1,
+        "collector_error": null
+      },
+      "StatusCheckFailed_Instance": {
+        "average": 0.0,
+        "maximum": 0.0,
+        "minimum": 0.0,
+        "latest": 0.0,
+        "datapoint_count": 1,
+        "collector_error": null
+      },
+      "StatusCheckFailed_System": {
+        "average": 0.0,
+        "maximum": 0.0,
+        "minimum": 0.0,
+        "latest": 0.0,
+        "datapoint_count": 1,
+        "collector_error": null
+      }
+    },
+    "recent_change_events": [
+      {
+        "event_id": "fbe4b347-2263-40c5-a5f8-615c85a3de42",
+        "event_name": "ListManagedNotificationEvents",
+        "event_time": "2026-06-15T11:34:44-05:00",
+        "username": "root",
+        "event_source": "notifications.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": "100",
+          "locale": "en_US"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "0436ba35-20af-4f6c-b0ac-9a51f33ff664",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:34:41-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/b,C,D,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:34:34Z",
+          "endTime": "2026-06-15T16:34:34Z",
+          "maxResults": 50,
+          "nextToken": "BIUaH0HKfy9/jOAqrs/OxZ3hO9rIiYa0n7oQEFgkw9iVicTFgaGfKYZ4hs45S/UnWKCaDBmukZ8QA23i9LM8iA=="
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "d0aecd73-2d1c-4c81-b778-ce63fcb2eac2",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:34:41-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/b,C,D,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:34:34Z",
+          "endTime": "2026-06-15T16:34:34Z",
+          "maxResults": 50,
+          "nextToken": "cbs6jgXsRAkKrNkZEPnkw9u7X9RSUI5vVuy+15qTR+TkotOEIEO5IAVF8FbTx+E9VrBtzB+Aw3JFXA/WMB+6Eg=="
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "a94ae9aa-e1f8-4d17-b198-2098966b84bd",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:34:35-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/b,C,D,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:34:27Z",
+          "endTime": "2026-06-15T16:34:27Z",
+          "maxResults": 50,
+          "nextToken": "MQJ6Ye/elQlpr9YY+Caimbqtdw6fepzJWJvlhHDrvqvoU50Jl4WBEOrI00eY2NM8"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "f4bb21ab-463c-4377-8ce5-c449603b9656",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:34:35-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/b,C,D,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:34:27Z",
+          "endTime": "2026-06-15T16:34:27Z",
+          "maxResults": 50,
+          "nextToken": "lmZH/ui7AdFHh0+jyF+QxI6/J6nudv9JQSenHYxnsY8dNQIWxnr3nx9bqvu4v8K1"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "13779d7c-99ae-40e6-9448-770a6972b917",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:34:34-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/b,C,D,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:34:27Z",
+          "endTime": "2026-06-15T16:34:27Z",
+          "maxResults": 50,
+          "nextToken": "j/m6YDu3tcd5ON+rppaLiOpQv9VkR7W2Q1cbMHZaRQW2KjLt1NbOq2pmBd4cAlQu"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "59a31f1c-8f09-4f56-b0f1-ad0328ac098d",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:34:34-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/b,C,D,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:34:27Z",
+          "endTime": "2026-06-15T16:34:27Z",
+          "maxResults": 50,
+          "nextToken": "c0Y/v6VIHJ0sGqyB0um2Vxnu252l6k3FHL8mSZxhNzazaxM80KDglpvjoqykUwKf"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "621002c7-2a62-400d-88cf-a52f03a77f15",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:34:34-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/b,C,D,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:34:27Z",
+          "endTime": "2026-06-15T16:34:27Z",
+          "maxResults": 50,
+          "nextToken": "EDCzDZIk03iIgyn1GhWPoS1d4n8yX/Xr47I7jFiZA4Mkn+I0cCFdfkwIuTSk2DUR"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "e47a6573-2078-4c58-8116-5d08aa37adf4",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:34:34-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/b,C,D,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:34:27Z",
+          "endTime": "2026-06-15T16:34:27Z",
+          "maxResults": 50,
+          "nextToken": "zboEnukKsReOyf6Sk2LC+8vma0f1lar8MtK2cb7SMZ0+JB33n8GQ0msnaylXaqJe"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "f7c34d7a-2055-4892-9987-3181df9a6b8b",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:34:34-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/b,C,D,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:34:27Z",
+          "endTime": "2026-06-15T16:34:27Z",
+          "maxResults": 50,
+          "nextToken": "hluPSWyOEQBw9D8o/XKp6fM3Tb6zj8dTWlLuw2jvBVGdBAJ3cJAccDD3L7SM0ZNQ"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "90b59994-4a39-41c2-a1f0-8b0bcc17dd0a",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:34:33-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/b,C,D,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:34:27Z",
+          "endTime": "2026-06-15T16:34:27Z",
+          "maxResults": 50,
+          "nextToken": "d/+5HY3dC4VTtrM0+mh0PEB4y9bkeECrDZys4hqZDbUxuadSxGDRtHHmUQbjQoOE"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "aca40112-35af-46ea-9d6e-dc1efde33313",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:34:33-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/b,C,D,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:34:27Z",
+          "endTime": "2026-06-15T16:34:27Z",
+          "maxResults": 50
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "65980d94-8d5e-4962-84b5-b9013a953d94",
+        "event_name": "DescribeLogGroups",
+        "event_time": "2026-06-15T11:32:56-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "limit": 50
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "b1aa98ef-0a48-4a49-8a96-a800bc38bcee",
+        "event_name": "DescribeLogGroups",
+        "event_time": "2026-06-15T11:32:44-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "limit": 50
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "3d5c31fe-0b24-4a45-ab90-c07df97dcf1f",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:32:41-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:32:33Z",
+          "endTime": "2026-06-15T16:32:33Z",
+          "maxResults": 50,
+          "nextToken": "7FNFpsZkW5g1WbVIf/3Rl/Gpl2HV5JMswZ0JR9JjKWQuXYz9/DRGABgTtXzEEj2o"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "d3f62e6c-bd2f-4037-a415-ff4fead0e77e",
+        "event_name": "DescribeLogGroups",
+        "event_time": "2026-06-15T11:32:41-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "limit": 50
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "1e8dbf7e-3876-461f-b28e-584d3f720f5e",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:32:40-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:32:33Z",
+          "endTime": "2026-06-15T16:32:33Z",
+          "maxResults": 50,
+          "nextToken": "9YgSEjNjGC+3Ccv1PVdp+YAilDjuRDMDherl1Ai1SsFQ6/0OWzMKM3OJzYsu8aU4"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "9c40e058-094b-4e77-8ea8-af4940163a47",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:32:40-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:32:33Z",
+          "endTime": "2026-06-15T16:32:33Z",
+          "maxResults": 50,
+          "nextToken": "j11RSI7jDcktLSQp77rKTR1DY9EFRLsBV6LFsqI0qw10/mSzv4P5+ydmgc0bIpce"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "d009a0e8-ed22-40b7-8655-84e1c47c8a4a",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:32:40-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:32:33Z",
+          "endTime": "2026-06-15T16:32:33Z",
+          "maxResults": 50,
+          "nextToken": "36MF4rYHEAbZg0CcFXPK6pTxU4GKMtv3Jyk4zQqToYE2OUClE4yAxeHgpyIThlPT"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "7b459f1d-d5e2-4b8f-90c8-9d7b62db46e1",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:32:39-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:32:33Z",
+          "endTime": "2026-06-15T16:32:33Z",
+          "maxResults": 50,
+          "nextToken": "gkEF34sV+tRR1k2rSFjU4MeEDM/+sFv+gPSi1rkq7+ITYVg+MovIRygz7LhzXHMO"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "9adcf11e-11c2-4554-a929-e0587188e14c",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:32:39-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:32:33Z",
+          "endTime": "2026-06-15T16:32:33Z",
+          "maxResults": 50,
+          "nextToken": "nllLF7w/GWSQxZjskogS0LYzUgRN27zZB/vTwFc59iqed66fUFNeGrxkHNAvWSSY"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "d21a4f28-9e3a-409f-9e5e-a40f9c1f45f9",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:32:39-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:32:33Z",
+          "endTime": "2026-06-15T16:32:33Z",
+          "maxResults": 50,
+          "nextToken": "Q9aSTD9rQQsyNZZvZrAj4rbL6TOtb6DcVENG2QeVspEz97tAmt1ekPYKheVbIxsZ"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "ddd3448e-cbd1-4e92-a0bd-d4d5020d51a2",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:32:39-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:32:33Z",
+          "endTime": "2026-06-15T16:32:33Z",
+          "maxResults": 50,
+          "nextToken": "RQOlBwDt9gKeljNE1npu1BORvvonTvoTfsTAfjNLXJAJWJWIogdN2oXMKuCW7rFD"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "5527a530-f8b4-41dc-b121-4b43f8df556c",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:32:38-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:32:33Z",
+          "endTime": "2026-06-15T16:32:33Z",
+          "maxResults": 50,
+          "nextToken": "MX+yZCRKV/EQpRgOnd3svzFZkH6ZvdrbMX/+YrJNY0Z314XHarGT3ED1yIu0ci/V"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "ac9ea94c-5a30-478a-ab26-6ac365fbcded",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:32:38-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:32:33Z",
+          "endTime": "2026-06-15T16:32:33Z",
+          "maxResults": 50
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "bdf8858c-c553-48d2-96ce-874a67d21b72",
+        "event_name": "DescribeInstances",
+        "event_time": "2026-06-15T11:32:34-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "instancesSet": {
+            "items": [
+              {
+                "instanceId": "i-003242303a22425b7"
+              }
+            ]
+          },
+          "filterSet": {}
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "46fbeda5-1f1d-4905-9389-560c8cf4afa3",
+        "event_name": "DescribeLogGroups",
+        "event_time": "2026-06-15T11:32:18-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "limit": 50
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "1a2293ae-b070-4f96-b95d-ec8e20cbfea7",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:32:17-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:32:10Z",
+          "endTime": "2026-06-15T16:32:10Z",
+          "maxResults": 50,
+          "nextToken": "93+Oscq29EK3a1K2MALIKMDh3FxhnGZlqAN2jvEs1Y/r4oPMwMz6cAd6qXY3lIh/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "3fd522c0-875d-4413-a877-0dfaa6389100",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:32:17-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:32:10Z",
+          "endTime": "2026-06-15T16:32:10Z",
+          "maxResults": 50,
+          "nextToken": "lI/GM5ts7Sr/5EdiUMCQg5dSLwZMj36V+a/7o7U9x7JGVlAiMojpm/zMp+odS4un"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "4704dda2-28a3-434c-ac78-e613bcc98523",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:32:17-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:32:10Z",
+          "endTime": "2026-06-15T16:32:10Z",
+          "maxResults": 50,
+          "nextToken": "JvSunxLDS4x/BuiIgj2QiBSD/8SPFCD3BXmk8j3fnbU9+t9YxXtdhnYtvmueaW2d"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "8b2f495a-1b3f-432e-bda4-5891c50ec4df",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:32:17-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:32:10Z",
+          "endTime": "2026-06-15T16:32:10Z",
+          "maxResults": 50,
+          "nextToken": "PH8ZmIsdhGI2yA2EZglkLlR1bioEAdapgrDBr4gCpsUYtX9C5dOd2txNnXAIw0UP"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "af0b9136-fc1c-4dd5-9328-294984df172d",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:32:17-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:32:10Z",
+          "endTime": "2026-06-15T16:32:10Z",
+          "maxResults": 50,
+          "nextToken": "yNjpPv8RIMZntusfOb97sJsw5gdtbH0uAPz8aaZLJsg9p0ZEsu2uteafcPFnjyyC"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "3fddebe0-9e7c-47f8-8935-7e8bea5d144d",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:32:16-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:32:10Z",
+          "endTime": "2026-06-15T16:32:10Z",
+          "maxResults": 50,
+          "nextToken": "mS27OJTbcnREcEt5dSYgXuKI1SxKT3Fx6il61IOjSGE8o7f0uf9/f9MXyczVPsZC"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "76477e96-63e3-42e5-a56c-3dcda5176cd5",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:32:16-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:32:10Z",
+          "endTime": "2026-06-15T16:32:10Z",
+          "maxResults": 50
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "a890c5c2-21c3-452c-b020-1a0e24ba5eef",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:32:16-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:32:10Z",
+          "endTime": "2026-06-15T16:32:10Z",
+          "maxResults": 50,
+          "nextToken": "q6KT6Pc9wKIXSFGBLoGshQvSD2ccTkKkComzG695ic6/CTYEvqYS1wrcOwcIOCPA"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "ebe75ab4-bcbc-4c39-ac72-fac2d2981d7b",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:32:16-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:32:10Z",
+          "endTime": "2026-06-15T16:32:10Z",
+          "maxResults": 50,
+          "nextToken": "qsdtcnGB0sHeLTGDAQqUb22Q+JQ/YrT66ntQjbPQPb9rU28lafr6oFyVIdG5RkdN"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "f37c0ee3-314d-422e-8558-7476a7866b29",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:32:16-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:32:10Z",
+          "endTime": "2026-06-15T16:32:10Z",
+          "maxResults": 50,
+          "nextToken": "iVk/678f0XXFndOJ6XQeT3BS1o1p/lxUXmKmybVOZdl6p+ckcEWBq5aiw9HX7Uwx"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "dc103a7d-8032-4305-9402-58b02406084e",
+        "event_name": "DescribeInstances",
+        "event_time": "2026-06-15T11:32:12-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "instancesSet": {
+            "items": [
+              {
+                "instanceId": "i-003242303a22425b7"
+              }
+            ]
+          },
+          "filterSet": {}
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "8adfb7f5-689f-4144-b651-1385ac9680ac",
+        "event_name": "ListManagedNotificationEvents",
+        "event_time": "2026-06-15T11:32:00-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "notifications.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": "100",
+          "locale": "en_US"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "dc4ae246-b2db-4733-a1e9-5540dab077b6",
+        "event_name": "DescribeLogGroups",
+        "event_time": "2026-06-15T11:31:42-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "limit": 50
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "4b5bb0fb-b915-464c-95fe-0efa1492f516",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:41-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:33Z",
+          "endTime": "2026-06-15T16:31:33Z",
+          "maxResults": 50,
+          "nextToken": "JslULGTU0iLgnSysGwYV49nkXx7IAfRsVX27Ap8j3tliwVkk5IEGjbSqORz8sEix"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "518eadf8-acd3-40ae-bb97-dd6c019a1905",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:41-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:33Z",
+          "endTime": "2026-06-15T16:31:33Z",
+          "maxResults": 50,
+          "nextToken": "FyLwpZhrvl5NbVqGetL6Oux40RjJWYIugq53eDyEZ6j9QWx/wktLFRj455wc7SP6"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "a7742194-f2ce-4e6a-bf5d-a2cb9edb17cb",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:41-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:33Z",
+          "endTime": "2026-06-15T16:31:33Z",
+          "maxResults": 50,
+          "nextToken": "h6+hInPdUpCjW4IgYqE6eRLjPalEId8TjEu5yH9wjRvhuODUPu7jRjz78es9Ds2X"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "b82c16c1-9809-471d-8ac4-17678fa6bc47",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:41-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:33Z",
+          "endTime": "2026-06-15T16:31:33Z",
+          "maxResults": 50,
+          "nextToken": "/l9o9n9ErKKFm/YatdcrzrKfU7xTLfAmm/x9Jw6caYguMdqIGhsSn3Fe8HeTh94O"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "73adfdfe-cec5-44f5-a35b-9ad908e305a9",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:40-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:33Z",
+          "endTime": "2026-06-15T16:31:33Z",
+          "maxResults": 50,
+          "nextToken": "UahRsN+ghsu4HlKZdtr0rFuK+0QJPAf42I7bfdk4w494JFy+ZaBgltbJvMsDaU3H"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "758dac84-249f-466d-8cef-35549f8e5138",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:40-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:33Z",
+          "endTime": "2026-06-15T16:31:33Z",
+          "maxResults": 50,
+          "nextToken": "58YNrWgbH/iAAq+itlIGCWNIR+Dy1n0bxm+ELPVSa+cMse0S23+b1kC2w203Kdsc"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "dccb33a7-d37f-4c3e-a0a5-40c31258313d",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:40-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:33Z",
+          "endTime": "2026-06-15T16:31:33Z",
+          "maxResults": 50,
+          "nextToken": "OSVixrrRSet2spF+XhIVB8Uz2oXbukxFPBg3tcsy7fzxQh3DLf8Zq1Sb/iIh8jT2"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "2b0121bf-d02c-49f6-ab91-ad2743f1d2cb",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:38-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:33Z",
+          "endTime": "2026-06-15T16:31:33Z",
+          "maxResults": 50,
+          "nextToken": "G+17PsJp69PMShCDibuUSvYrx8evcMqjuQoyXnDQKflmTHyxNnIt05ZRF1QYtPr/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "836ccf1d-24b0-45c7-8fc6-9ceae443b1ec",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:38-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:33Z",
+          "endTime": "2026-06-15T16:31:33Z",
+          "maxResults": 50,
+          "nextToken": "8EQRoBqiB0uuK3N8ZQaWVLPl6ySTr+GPd0lqFXxr69IjDSSgNNtEieWYn4YFuOgu"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "95bc5a15-887d-4682-bf94-a7d1265c5bf0",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:38-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:33Z",
+          "endTime": "2026-06-15T16:31:33Z",
+          "maxResults": 50
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "a2e22019-c832-46f5-acea-e9bb3c2d5d7d",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:38-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "ThrottlingException",
+        "error_message": "Rate exceeded",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "275511c9-6b3a-403b-b0a2-0644e11a7bd1",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:37-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:29Z",
+          "endTime": "2026-06-15T16:31:29Z",
+          "maxResults": 50,
+          "nextToken": "dLGWj3J3mPHz40E0oJ1F19o46Hpv42nn1vEZeXefjExS/lFmtuIOIVejiTkXLd/k"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "3b33934c-2a38-40e3-b703-b4ec12e1e594",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:36-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:29Z",
+          "endTime": "2026-06-15T16:31:29Z",
+          "maxResults": 50,
+          "nextToken": "tziwXBZgn9Ik/wt0GWp4djVwntEWm32eP0VlsV6PsbjpE4nNGxnU5ZqwFD7djdCi"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "8d7c4186-8a03-4235-b29b-8c110f214986",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:36-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "ThrottlingException",
+        "error_message": "Rate exceeded",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "dfe22b89-ade1-4346-bd1a-5be1b1a46d8f",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:36-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "ThrottlingException",
+        "error_message": "Rate exceeded",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "5386b22e-fd6b-4e0c-a0b6-631e7d2438b2",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:35-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:29Z",
+          "endTime": "2026-06-15T16:31:29Z",
+          "maxResults": 50,
+          "nextToken": "jZ5cwQc7AG92ARC4JW9ImwZ4zRr6pM9rDo4B3g170E13lgZ2JmAurXTsImpxs3JZ"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "54f0ad15-635c-49a0-ae6d-64a812f11788",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:35-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:29Z",
+          "endTime": "2026-06-15T16:31:29Z",
+          "maxResults": 50,
+          "nextToken": "xwEL/TlPgyD9mxnrgcqrSbSv3Ws17xLRETeNloR/rluDU6ftD+S523vRe/YxizTQ"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "81064cbf-d7a6-4e6e-8973-ef145b204b4a",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:35-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:29Z",
+          "endTime": "2026-06-15T16:31:29Z",
+          "maxResults": 50,
+          "nextToken": "YAXiongxMx6WOm40LgdqVJ6Z4NZBYV7Ur/quWZc7tTBzu3DQtsKMBC39nKEOR4ts"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "8d5f92b2-0b3c-4ed6-b834-4c3a1c7c9ddc",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:35-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:28Z",
+          "endTime": "2026-06-15T16:31:28Z",
+          "maxResults": 50,
+          "nextToken": "y8xwwqlzDUtkOnSi6KWD2HEp6dUVUCJxdJG2kTeTzWXEDWy0IcC64IJCZpFndVro"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "9393f2b3-bdd3-4372-8328-47ced01dfc2f",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:35-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:29Z",
+          "endTime": "2026-06-15T16:31:29Z",
+          "maxResults": 50,
+          "nextToken": "mfbeq3JE4dOS844XRfTlqN1hG0WIp/fFDV2GgTO+Z3ss1DW8DbHC7yqMBsOWMT4v"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "9715dd40-eb74-4e4c-af2d-39fbb956cba3",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:35-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:28Z",
+          "endTime": "2026-06-15T16:31:28Z",
+          "maxResults": 50,
+          "nextToken": "oMlNrS5AAvRZpU4idtHSR2p3wvFxzhrv88U6hRuSf7l2DE1Q8a/JIw7ZrYJcgecp"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "971b1502-0dc1-49ab-a634-6173e813ecbb",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:35-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:29Z",
+          "endTime": "2026-06-15T16:31:29Z",
+          "maxResults": 50,
+          "nextToken": "qn1X0onFkBNcNeotkdDxMo6ukGHW6SPEwek123dtc0Lf4HYyr6Gbhz7EgdM24cdo"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "9a73aab2-43ba-426d-8415-f1e086ea0d34",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:35-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:28Z",
+          "endTime": "2026-06-15T16:31:28Z",
+          "maxResults": 50,
+          "nextToken": "lwE9dlq2lE9EPrnd9VeyzyTqIc5j9W0Mf/JGSXE/xVLR4hYDoJxf7dR/0Edmfrii"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "01181daa-dc65-4f1c-b161-d87b10b72dff",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:34-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:28Z",
+          "endTime": "2026-06-15T16:31:28Z",
+          "maxResults": 50,
+          "nextToken": "lLLRau5c/G/fbVWoS/wGEAIrGVGj5JmhdtFzlDl9JZyq4DRjwD8RamHoqvIvrrpV"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "341a6219-b6c8-4a2c-bb38-c1edd0490e60",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:34-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:28Z",
+          "endTime": "2026-06-15T16:31:28Z",
+          "maxResults": 50,
+          "nextToken": "2C+hVr9bhzjMCU3niE6Dt41euGojmhkLaerRDaa+mBLoLaTa3f4y00G5pmtHuITQ"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "5bd8a34f-86a1-43b4-9ab2-102e2d9c1b1d",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:34-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:29Z",
+          "endTime": "2026-06-15T16:31:29Z",
+          "maxResults": 50
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "8350505b-3a8f-43b0-93a0-ecdcc2b97284",
+        "event_name": "DescribeInstances",
+        "event_time": "2026-06-15T11:31:34-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "instancesSet": {
+            "items": [
+              {
+                "instanceId": "i-003242303a22425b7"
+              }
+            ]
+          },
+          "filterSet": {}
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "8dc2514e-9200-478d-baad-565054caa3dd",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:34-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:29Z",
+          "endTime": "2026-06-15T16:31:29Z",
+          "maxResults": 50,
+          "nextToken": "I0cZhn/0naUuHmz4DEA1WXHxLRODRl+62BlDpOEAPpdWxXpKq01g5Y34J4VOGU7k"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "8f3b54a1-9dcb-4840-a65b-b4251014e0b0",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:34-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:29Z",
+          "endTime": "2026-06-15T16:31:29Z",
+          "maxResults": 50,
+          "nextToken": "HUx6veTF4fcvOh6Y3OG+Rg06rnIqigK0Q7vRJByWxzymdc5xT9n93gGiFoBtAMxr"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "ac392c21-07e3-488e-b72e-608f430d70dd",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:34-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:28Z",
+          "endTime": "2026-06-15T16:31:28Z",
+          "maxResults": 50,
+          "nextToken": "jxCd083sKELOG4SlU9hfVVpmHq1YRs9VQf6woKSLwWYxBk5NUVzaaDL1WZifxjn+"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "b6efcc81-8da9-461c-a1ed-4f9ac91629d8",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:34-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:28Z",
+          "endTime": "2026-06-15T16:31:28Z",
+          "maxResults": 50,
+          "nextToken": "0ClvLCBOo+Bg4ryhuSWH9mI2pszHY/y8m8lRlPbBuV6ygZzvH+LZo/Aff/XlZDP5"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "1a100d86-c1b1-4852-9b8f-8bd6eca05e3e",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:33-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:28Z",
+          "endTime": "2026-06-15T16:31:28Z",
+          "maxResults": 50
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "7a91694d-a7b2-4a25-97bf-083135171bff",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:33-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:28Z",
+          "endTime": "2026-06-15T16:31:28Z",
+          "maxResults": 50,
+          "nextToken": "tYz71VQvY9IfEiXDBZO8JPzKDPHKpPDwWrn093ENDxPfnlTVaJa00DWuq0UJhoMI"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "e2193326-73a6-42cb-a43c-bafde46e0e0b",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:33-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:28Z",
+          "endTime": "2026-06-15T16:31:28Z",
+          "maxResults": 50,
+          "nextToken": "P1PkiNTtJoRERos5RsSIG4HEa2VAPDuTD/6OsjHZcAo451zW5yXKNJoeUwG0J2Ff"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "2257d867-7fcf-4737-9c71-f1f0e217a264",
+        "event_name": "DescribeInstances",
+        "event_time": "2026-06-15T11:31:31-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "instancesSet": {
+            "items": [
+              {
+                "instanceId": "i-003242303a22425b7"
+              }
+            ]
+          },
+          "filterSet": {}
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "a7eeaa32-cc54-430e-a437-e5effe1fd40b",
+        "event_name": "DescribeInstances",
+        "event_time": "2026-06-15T11:31:29-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "instancesSet": {
+            "items": [
+              {
+                "instanceId": "i-003242303a22425b7"
+              }
+            ]
+          },
+          "filterSet": {}
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "1d0bd7c2-9d70-4d26-ba75-0db54ad58480",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:24-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:17Z",
+          "endTime": "2026-06-15T16:31:17Z",
+          "maxResults": 50,
+          "nextToken": "9V1nVmxPvkOnz4mHk1xgV80cTXHx3SgO5FKBe4S0PxWgkE3j1OORG2B5+5RtyUR2"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "46509346-5259-48f8-91f6-cebb05fe2eeb",
+        "event_name": "DescribeLogGroups",
+        "event_time": "2026-06-15T11:31:24-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "limit": 50
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "92782b07-d529-4901-a56b-28882f34494e",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:24-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:17Z",
+          "endTime": "2026-06-15T16:31:17Z",
+          "maxResults": 50,
+          "nextToken": "prR3ZPTMD+uGhVW+ENLCsMUYWpeoBbUIGPnLixl6u8WwYlSlW2mwGEXkgRLASPE1"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "4f8c336f-ef5d-4dc3-85b3-bb143536e01e",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:23-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:17Z",
+          "endTime": "2026-06-15T16:31:17Z",
+          "maxResults": 50,
+          "nextToken": "DsK+q3ikAvlWA+CnueLvuJSG7kyBbei1wV/NYdpig3sNz2wbDwFZUQWKaM/uaaN4"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "7d7461b9-5ddb-48ca-817e-29053c20ada9",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:23-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:17Z",
+          "endTime": "2026-06-15T16:31:17Z",
+          "maxResults": 50,
+          "nextToken": "feBT6uhTNGWx9duchnUfdQEJM+6fSYV/m21W49Lsw78zD2yFReK5u0OCpNLvKfBh"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "b43a6840-4a7d-4b67-a638-9e00857f2016",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:23-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:17Z",
+          "endTime": "2026-06-15T16:31:17Z",
+          "maxResults": 50,
+          "nextToken": "txMzZKUAXRl+6nhwTh6GgXHyQ9crqHtuPGzJ5yE2NQGUsQSIMfy5B49Ms8YOHHud"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "cbf58291-73c6-4c6f-afde-afd8979d2b77",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:23-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:17Z",
+          "endTime": "2026-06-15T16:31:17Z",
+          "maxResults": 50,
+          "nextToken": "qilGPV89Bv61eksrx+pRP9qKvLAwKGvie1UwrWQip0nqrYvzU5CmyJ76CnbjaS/y"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "e43c4dd8-55cb-486e-ab62-e7892b314fd0",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:23-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:17Z",
+          "endTime": "2026-06-15T16:31:17Z",
+          "maxResults": 50,
+          "nextToken": "AZTlpYmVof8aLoh//eF1vNoHkoPHWbCLfvEBDHUIv1gQ6nCmX5wDF8fyI5wi+Sik"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "3b89534a-b8ce-4b84-9ed0-3eb72de3d9d5",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:22-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:17Z",
+          "endTime": "2026-06-15T16:31:17Z",
+          "maxResults": 50
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "8a5943bd-bf01-4f43-af81-2450521fb63d",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:22-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:17Z",
+          "endTime": "2026-06-15T16:31:17Z",
+          "maxResults": 50,
+          "nextToken": "HXoUVpQ32n4V35C4ug+HiCmFAPY21jhuIe5iQp1fD5lCI6gBcSKtGLkx1cHMASuf"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "db0a4dbc-b92c-4676-b6c5-f7ea57792d32",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:22-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:17Z",
+          "endTime": "2026-06-15T16:31:17Z",
+          "maxResults": 50,
+          "nextToken": "SrRHvr0Tp0fe7tJESsh60zMAZP32XwqaGmb69sKvBRyjrkSOwo03YTPE4DoFPqVy"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "ae740bbc-f5ea-4771-888a-54ae3da3de1f",
+        "event_name": "DescribeInstances",
+        "event_time": "2026-06-15T11:31:18-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "instancesSet": {
+            "items": [
+              {
+                "instanceId": "i-003242303a22425b7"
+              }
+            ]
+          },
+          "filterSet": {}
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "616964ab-b836-49c8-9701-e2d7779136da",
+        "event_name": "DescribeLogGroups",
+        "event_time": "2026-06-15T11:31:13-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "limit": 50
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "67a2e0d5-82b6-48d0-b363-bccd228657a6",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:13-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:06Z",
+          "endTime": "2026-06-15T16:31:06Z",
+          "maxResults": 50,
+          "nextToken": "ERdSz+CkgYUza2Q3PQKPts3PTNXe8hoHc+N2NlQ9sSLEx/fDA8UmRORNIpYbPSai"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "a44a567f-ae32-4dd5-ad41-0ec4aaa8bfed",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:13-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:06Z",
+          "endTime": "2026-06-15T16:31:06Z",
+          "maxResults": 50,
+          "nextToken": "tPU3qgptUtGG+j8JwdBJRx7uFk3Z3KWve1CVyT5Nr96pxmsA3weY7gU4dNlJ6Zzl"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "ba254691-4db2-400d-953b-92a80af59050",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:13-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:06Z",
+          "endTime": "2026-06-15T16:31:06Z",
+          "maxResults": 50,
+          "nextToken": "ai67ECVrZwlUAwq54QeHLEfs/9Z2XhHJrSROqHkEGLipcbht3Hrbued20nmXVe9U"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "15dbf0d1-8261-42cc-ab91-8dcfbc11f4a6",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:12-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:06Z",
+          "endTime": "2026-06-15T16:31:06Z",
+          "maxResults": 50,
+          "nextToken": "plgY0sEpdH+prLfGn8ko5S6/tIZ5kM+1Cq5YLlI1Jax8U1O6ibGbI3GEJ2wRRTHn"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "264e2987-f0ed-41f3-ae15-15adbd617182",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:12-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:06Z",
+          "endTime": "2026-06-15T16:31:06Z",
+          "maxResults": 50,
+          "nextToken": "078pvP2iOh+fjfvNm6doYJLnqbuQPrVl0IzFn3WlEa7SPEAWkV0Pazwv4LbOORXB"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "29c2cfec-0a75-43b4-8562-94311faeff3b",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:12-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:06Z",
+          "endTime": "2026-06-15T16:31:06Z",
+          "maxResults": 50,
+          "nextToken": "xH9TmG7oxTkwd81pkYXLaR4IXv0qDNSN+SOfCokJN0jt+Yt/vIyFbJDjvup16w34"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "2e55ea4f-0811-4ec4-9875-a7864f847bb0",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:12-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:06Z",
+          "endTime": "2026-06-15T16:31:06Z",
+          "maxResults": 50,
+          "nextToken": "Efoj6B9xWmhIvTMa2T0WaUSN2edtfdHtS+ulyrs4RZMaoIk4dXdcg3BZwLqsxJGa"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "f789cf26-749d-41e7-95a0-eefff5200fe6",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:12-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:06Z",
+          "endTime": "2026-06-15T16:31:06Z",
+          "maxResults": 50,
+          "nextToken": "9AHnY3IMerJoZ8L/g5r2El61vmJhYHnqImhDdX3hDkPOI7uYnB9N3dqG00JuEgcj"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "a3ea8ef9-713b-47ec-b76d-13e988dea77f",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:11-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:06Z",
+          "endTime": "2026-06-15T16:31:06Z",
+          "maxResults": 50,
+          "nextToken": "U/1ITVWU4J5HXj0n+3J2IwNxqIt+jijTBO9/RYzEZNjMlLpWjCDarv8JvSwpbYCg"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "e4596c56-ed0a-481e-a863-1c3b8862e851",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T11:31:11-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,C,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T16:31:06Z",
+          "endTime": "2026-06-15T16:31:06Z",
+          "maxResults": 50
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "e0afc9b5-a5e9-411a-a371-87daeff08db1",
+        "event_name": "DescribeInstances",
+        "event_time": "2026-06-15T11:31:07-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/D,b,Z cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "instancesSet": {
+            "items": [
+              {
+                "instanceId": "i-003242303a22425b7"
+              }
+            ]
+          },
+          "filterSet": {}
+        },
+        "response_elements": null
+      }
+    ],
+    "rule_based_findings": [
+      {
+        "category": "EC2 lifecycle",
+        "severity": "High",
+        "finding": "Instance is currently stopped.",
+        "confidence": 0.95,
+        "evidence": "EC2 instance state returned by DescribeInstances.",
+        "recommendation": "Review CloudTrail lifecycle events and start or replace the instance."
+      }
+    ],
+    "relevant_logs": [],
+    "limitations": [
+      "The AI receives summarized metrics rather than every raw datapoint.",
+      "Only selected CloudWatch log groups are included.",
+      "CloudTrail LookupEvents history is limited by AWS.",
+      "The model must not claim facts not present in this feed."
+    ]
+  },
+  "ai_rca": {
+    "incident_summary": "EC2 instance i-003242303a22425b7 (my-app-test) in us-east-1 is currently stopped. The instance was launched on 2026-06-14T19:54:44+00:00 and is in a 'stopped' state with no public IP. Health score is 50 (Critical) due to the stopped state. No StopInstance or TerminateInstance events are present in the available CloudTrail history, and no relevant application logs are available.",
+    "health_status": "Critical",
+    "affected_resource": {
+      "resource_type": "EC2",
+      "resource_id": "i-003242303a22425b7",
+      "region": "us-east-1"
+    },
+    "most_likely_root_cause": {
+      "category": "EC2 lifecycle",
+      "description": "The instance is in a 'stopped' state. The rule-based engine flagged this with high confidence based on the DescribeInstances state. However, no StopInstance, TerminateInstance, or other lifecycle-changing API calls for this instance are present in the available CloudTrail events. The instance was launched on 2026-06-14T19:54:44+00:00 and is now stopped, but the telemetry feed does not contain the event that caused the stop. The stop may have been initiated by an API call outside the captured CloudTrail window, by an automated process not recorded here, or by a user/role whose activity is not visible in the provided events.",
+      "status": "Inconclusive",
+      "confidence_score": 0.4
+    },
+    "detected_anomalies": [
+      {
+        "signal": "EC2 instance state",
+        "observation": "Instance i-003242303a22425b7 is in 'stopped' state",
+        "severity": "Critical"
+      },
+      {
+        "signal": "Health assessment score",
+        "observation": "Health score is 50 with status 'Critical' due to instance being stopped",
+        "severity": "Critical"
+      },
+      {
+        "signal": "Network activity",
+        "observation": "Latest NetworkIn (456 bytes) and NetworkOut (456 bytes) are minimal, consistent with a stopped instance",
+        "severity": "Low"
+      },
+      {
+        "signal": "CPU utilization",
+        "observation": "Latest CPUUtilization is 0.13%, effectively idle, consistent with a stopped or barely active instance",
+        "severity": "Low"
+      }
+    ],
+    "supporting_evidence": [
+      {
+        "source": "EC2",
+        "observation": "Instance i-003242303a22425b7 state is 'stopped', instance type t3.micro, launched 2026-06-14T19:54:44+00:00 in us-east-1d",
+        "significance": "Confirms the instance is not running and was recently launched"
+      },
+      {
+        "source": "Rule Engine",
+        "observation": "EC2 lifecycle rule flagged instance as stopped with 0.95 confidence based on DescribeInstances",
+        "significance": "High-confidence detection of the stopped state"
+      },
+      {
+        "source": "CloudTrail",
+        "observation": "Multiple DescribeInstances calls for i-003242303a22425b7 by user aditya_nair_not_root between 2026-06-15T11:31:07-05:00 and 2026-06-15T11:32:34-05:00",
+        "significance": "Shows the instance was being inspected, but no lifecycle-changing events (StopInstance, TerminateInstance) are present"
+      },
+      {
+        "source": "CloudTrail",
+        "observation": "No StopInstance, TerminateInstance, or RunInstances events for this instance are present in the available event history",
+        "significance": "The cause of the stopped state is not visible in the provided CloudTrail data"
+      }
+    ],
+    "incident_timeline": [
+      {
+        "timestamp": "2026-06-14T19:54:44+00:00",
+        "event": "Instance i-003242303a22425b7 launched in us-east-1d"
+      },
+      {
+        "timestamp": "Unknown",
+        "event": "Instance transitioned to 'stopped' state (cause not captured in available telemetry)"
+      },
+      {
+        "timestamp": "2026-06-15T11:31:07-05:00",
+        "event": "aditya_nair_not_root DescribeInstances call for i-003242303a22425b7"
+      },
+      {
+        "timestamp": "2026-06-15T11:32:34-05:00",
+        "event": "aditya_nair_not_root DescribeInstances call for i-003242303a22425b7"
+      },
+      {
+        "timestamp": "2026-06-15T16:35:03.700533+00:00",
+        "event": "Telemetry feed last refreshed; instance remains stopped"
+      }
+    ],
+    "possible_impact": [
+      "Application or workload hosted on my-app-test (i-003242303a22425b7) is unavailable",
+      "Dependent services or downstream integrations may experience errors or timeouts",
+      "If the instance was stopped unexpectedly, there may be data loss or incomplete transactions"
+    ],
+    "immediate_remediation": [
+      {
+        "priority": "P1",
+        "action": "Start the instance i-003242303a22425b7 via the AWS Console, CLI, or SDK if business operations require it",
+        "automation_safe": false,
+        "approval_required": true
+      },
+      {
+        "priority": "P1",
+        "action": "Review CloudTrail logs outside the current feed window and check with account owners to determine why the instance was stopped",
+        "automation_safe": false,
+        "approval_required": true
+      },
+      {
+        "priority": "P2",
+        "action": "Verify application health and connectivity after restarting the instance",
+        "automation_safe": false,
+        "approval_required": true
+      }
+    ],
+    "long_term_prevention": [
+      "Enable detailed CloudTrail logging and longer retention to capture all lifecycle events",
+      "Implement SCPs or IAM policies to restrict who can stop or terminate production instances",
+      "Set up CloudWatch Alarms for instance state changes to get immediate notification",
+      "Use AWS Config rules to monitor and alert on unexpected instance stops"
+    ],
+    "missing_evidence": [
+      "No StopInstance or TerminateInstance CloudTrail events for this instance",
+      "No CloudWatch Logs for the instance or application are included in the feed",
+      "No information on which user or process initiated the stop",
+      "No Auto Scaling, Lambda, or other automation event context",
+      "No system/application log entries to indicate why the instance stopped"
+    ],
+    "analyst_notes": "The instance i-003242303a22425b7 is confirmed stopped and the health score is Critical. However, the available telemetry does not contain the event or actor responsible for the stopped state. The root cause is therefore classified as Inconclusive. Immediate action should focus on determining the reason for the stop (by reviewing full CloudTrail history and consulting account owners) and restarting the instance if appropriate. No evidence of malicious activity, resource exhaustion, or configuration error is present in the supplied data."
+  }
+}

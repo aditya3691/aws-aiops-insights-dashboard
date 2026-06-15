@@ -20,7 +20,7 @@ def get_metric_statistics(
     metric_name: str,
     start_time: datetime,
     end_time: datetime,
-    period: int = 300,
+    period: int = 3600,
 ) -> dict:
     try:
         cloudwatch = boto3.client(

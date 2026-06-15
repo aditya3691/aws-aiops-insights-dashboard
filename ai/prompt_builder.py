@@ -1,27 +1,94 @@
-def build_ai_rca_prompt(evidence: dict) -> str:
+from __future__ import annotations
+
+import json
+
+
+def build_ai_rca_prompt(
+    evidence: dict,
+) -> str:
+    feed_json = json.dumps(
+        evidence,
+        indent=2,
+        default=str,
+    )
+
     return f"""
-You are an AWS AIOps incident analyst.
+You are analyzing a live AWS operations telemetry feed.
 
-Analyze the following AWS infrastructure evidence and produce a concise RCA.
+Use only the supplied metrics, logs, CloudTrail changes,
+resource metadata, health scoring, and rule-based findings.
 
-Evidence:
-{evidence}
+Do not invent:
+- log records
+- metric values
+- AWS changes
+- timestamps
+- users
+- incidents
+- root causes
 
-Return the response in this structure:
+If the evidence does not establish a root cause, classify the
+result as Inconclusive.
 
-1. Incident Summary
-2. Current Health Status
-3. Most Likely Root Cause
-4. Evidence Supporting RCA
-5. Business / Service Impact
-6. Immediate Remediation
-7. Long-Term Prevention
-8. Confidence Score
-9. Missing Evidence
+Return valid JSON only, without Markdown fences.
 
-Rules:
-- Do not guess beyond the evidence.
-- If the evidence is weak, say so.
-- Prefer practical AWS remediation steps.
-- Separate confirmed facts from likely causes.
-"""
+Use exactly this structure:
+
+{{
+  "incident_summary": "Summary of current condition",
+  "health_status": "Healthy, Degraded, Critical, or Inconclusive",
+  "affected_resource": {{
+    "resource_type": "EC2",
+    "resource_id": "Resource ID",
+    "region": "AWS region"
+  }},
+  "most_likely_root_cause": {{
+    "category": "Category",
+    "description": "Detailed explanation",
+    "status": "Confirmed, Probable, or Inconclusive",
+    "confidence_score": 0
+  }},
+  "detected_anomalies": [
+    {{
+      "signal": "Metric, log, event, or health signal",
+      "observation": "What was detected",
+      "severity": "Low, Medium, High, or Critical"
+    }}
+  ],
+  "supporting_evidence": [
+    {{
+      "source": "CloudWatch, CloudWatch Logs, CloudTrail, EC2, or Rule Engine",
+      "observation": "Evidence",
+      "significance": "Why the evidence matters"
+    }}
+  ],
+  "incident_timeline": [
+    {{
+      "timestamp": "Timestamp or Unknown",
+      "event": "Operational event"
+    }}
+  ],
+  "possible_impact": [
+    "Potential impact"
+  ],
+  "immediate_remediation": [
+    {{
+      "priority": "P1, P2, or P3",
+      "action": "Recommended action",
+      "automation_safe": false,
+      "approval_required": true
+    }}
+  ],
+  "long_term_prevention": [
+    "Preventive action"
+  ],
+  "missing_evidence": [
+    "Missing evidence"
+  ],
+  "analyst_notes": "Final operational notes"
+}}
+
+LIVE AND HISTORICAL TELEMETRY FEED:
+
+{feed_json}
+""".strip()
