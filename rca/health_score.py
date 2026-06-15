@@ -1,34 +1,64 @@
-def calculate_health_score(instance: dict, metrics: dict, events: list) -> dict:
+def calculate_health_score(
+    instance: dict,
+    metrics: dict,
+    events: list,
+) -> dict:
     score = 100
     reasons = []
 
-    if instance.get("state") != "running":
+    state = instance.get("state")
+
+    if state != "running":
         score -= 50
-        reasons.append(f"Instance state is {instance.get('state')}")
+        reasons.append(
+            f"Instance state is {state or 'unknown'}."
+        )
 
-    cpu_max = metrics.get("CPUUtilization", {}).get("max")
-    if cpu_max and cpu_max > 85:
+    cpu_max = metrics.get(
+        "CPUUtilization", {}
+    ).get("maximum")
+
+    if cpu_max is not None and cpu_max > 85:
         score -= 20
-        reasons.append(f"High CPU detected: {cpu_max}%")
+        reasons.append(
+            f"CPU utilization reached {cpu_max}%."
+        )
 
-    status_failed = metrics.get("StatusCheckFailed", {}).get("max")
-    if status_failed and status_failed >= 1:
-        score -= 40
-        reasons.append("EC2 status check failure detected")
+    status_failed = metrics.get(
+        "StatusCheckFailed", {}
+    ).get("maximum")
 
-    instance_failed = metrics.get("StatusCheckFailed_Instance", {}).get("max")
-    if instance_failed and instance_failed >= 1:
-        score -= 30
-        reasons.append("Instance-level status check failure detected")
+    if status_failed is not None and status_failed >= 1:
+        score -= 35
+        reasons.append(
+            "EC2 status check failure detected."
+        )
 
-    system_failed = metrics.get("StatusCheckFailed_System", {}).get("max")
-    if system_failed and system_failed >= 1:
-        score -= 30
-        reasons.append("System-level AWS host status check failure detected")
+    instance_failed = metrics.get(
+        "StatusCheckFailed_Instance", {}
+    ).get("maximum")
+
+    if instance_failed is not None and instance_failed >= 1:
+        score -= 25
+        reasons.append(
+            "Guest operating system or instance failure detected."
+        )
+
+    system_failed = metrics.get(
+        "StatusCheckFailed_System", {}
+    ).get("maximum")
+
+    if system_failed is not None and system_failed >= 1:
+        score -= 25
+        reasons.append(
+            "AWS host or underlying system failure detected."
+        )
 
     network_change_events = [
-        e for e in events
-        if e["event_name"] in [
+        event
+        for event in events
+        if event.get("event_name")
+        in {
             "AuthorizeSecurityGroupIngress",
             "RevokeSecurityGroupIngress",
             "AuthorizeSecurityGroupEgress",
@@ -36,13 +66,15 @@ def calculate_health_score(instance: dict, metrics: dict, events: list) -> dict:
             "CreateRoute",
             "ReplaceRoute",
             "DeleteRoute",
-            "ModifyNetworkInterfaceAttribute"
-        ]
+            "ModifyNetworkInterfaceAttribute",
+        }
     ]
 
     if network_change_events:
-        score -= 15
-        reasons.append("Recent network configuration changes detected")
+        score -= 10
+        reasons.append(
+            "Recent network configuration changes detected."
+        )
 
     score = max(score, 0)
 
@@ -56,5 +88,5 @@ def calculate_health_score(instance: dict, metrics: dict, events: list) -> dict:
     return {
         "score": score,
         "status": status,
-        "reasons": reasons
+        "reasons": reasons,
     }
