@@ -783,12 +783,6 @@ Primary cost drivers:
 
 ---
 
-## License
-
-Add the license that matches your intended use, such as MIT.
-
----
-
 ## Author
 
 Aditya Nair
