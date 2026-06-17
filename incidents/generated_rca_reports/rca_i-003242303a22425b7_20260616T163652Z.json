@@ -1,0 +1,2687 @@
+{
+  "report_metadata": {
+    "report_id": "RCA-i-003242303a22425b7-20260616T163652Z",
+    "created_at": "2026-06-16T16:36:52.012703+00:00",
+    "instance_id": "i-003242303a22425b7",
+    "region": "us-east-1",
+    "ai_provider": "OpenRouter",
+    "ai_model": "openrouter/owl-alpha"
+  },
+  "evidence": {
+    "feed_metadata": {
+      "region": "us-east-1",
+      "instance_id": "i-003242303a22425b7",
+      "last_refreshed": "2026-06-16T16:35:24.440356+00:00",
+      "metric_history_start": "2026-05-17T16:35:24.440356+00:00",
+      "cloudtrail_history_start": "2026-03-18T16:35:24.440356+00:00",
+      "feed_type": "Live dashboard telemetry and historical summary"
+    },
+    "resource": {
+      "instance_id": "i-003242303a22425b7",
+      "name": "my-app-test",
+      "state": "running",
+      "instance_type": "t3.micro",
+      "private_ip": "172.31.43.28",
+      "public_ip": "3.81.6.180",
+      "vpc_id": "vpc-02bd3326419a94b5d",
+      "subnet_id": "subnet-0f515ddcbff422ab7",
+      "availability_zone": "us-east-1d",
+      "security_groups": [
+        "launch-wizard-1"
+      ],
+      "launch_time": "2026-06-16T16:11:50+00:00",
+      "platform": "Linux/UNIX",
+      "architecture": "x86_64"
+    },
+    "health_assessment": {
+      "score": 100,
+      "status": "Healthy",
+      "reasons": []
+    },
+    "metric_summary": {
+      "CPUUtilization": {
+        "average": 1.93,
+        "maximum": 75.38,
+        "minimum": 0.0,
+        "latest": 0.18839332742823547,
+        "datapoint_count": 3,
+        "collector_error": null
+      },
+      "NetworkIn": {
+        "average": 94187.81,
+        "maximum": 4639084.0,
+        "minimum": 0.0,
+        "latest": 79657.95454545454,
+        "datapoint_count": 3,
+        "collector_error": null
+      },
+      "NetworkOut": {
+        "average": 2171.01,
+        "maximum": 102807.0,
+        "minimum": 0.0,
+        "latest": 929.6818181818181,
+        "datapoint_count": 3,
+        "collector_error": null
+      },
+      "StatusCheckFailed": {
+        "average": 0.0,
+        "maximum": 0.0,
+        "minimum": 0.0,
+        "latest": 0.0,
+        "datapoint_count": 2,
+        "collector_error": null
+      },
+      "StatusCheckFailed_Instance": {
+        "average": 0.0,
+        "maximum": 0.0,
+        "minimum": 0.0,
+        "latest": 0.0,
+        "datapoint_count": 2,
+        "collector_error": null
+      },
+      "StatusCheckFailed_System": {
+        "average": 0.0,
+        "maximum": 0.0,
+        "minimum": 0.0,
+        "latest": 0.0,
+        "datapoint_count": 2,
+        "collector_error": null
+      }
+    },
+    "recent_change_events": [
+      {
+        "event_id": "c41db296-73a6-44fa-9e10-77d63d51401c",
+        "event_name": "DescribeMetricFilters",
+        "event_time": "2026-06-16T11:33:23-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "User: arn:aws:iam::170304182618:user/aditya_nair_not_root is not authorized to perform: logs:DescribeMetricFilters on resource: arn:aws:logs:us-east-1:170304182618:log-group:null:log-stream: because no identity-based policy allows the logs:DescribeMetricFilters action",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "2f98e777-3e92-409c-8147-baff50d4278e",
+        "event_name": "ListNotificationHubs",
+        "event_time": "2026-06-16T11:33:18-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "notifications.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "59cad640-0fea-48f2-82d5-0fe40706cbec",
+        "event_name": "GetAccountPlanState",
+        "event_time": "2026-06-16T11:33:18-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "freetier.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "User: arn:aws:iam::170304182618:user/aditya_nair_not_root is not authorized to perform: freetier:GetAccountPlanState on resource: arn:aws:freetier:us-east-1:170304182618:/GetAccountPlanState because no identity-based policy allows the freetier:GetAccountPlanState action",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "11f2274d-5602-4138-a5dc-7e9141762e6b",
+        "event_name": "GetAccountInformation",
+        "event_time": "2026-06-16T11:33:17-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "account.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "d13f9e03-bca6-418e-beaf-d969bc538503",
+        "event_name": "SendSSHPublicKey",
+        "event_time": "2026-06-16T11:33:17-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2-instance-connect.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "User: arn:aws:iam::170304182618:user/aditya_nair_not_root is not authorized to perform: ec2-instance-connect:SendSSHPublicKey on resource: arn:aws:ec2:us-east-1:170304182618:instance/i-003242303a22425b7 because no identity-based policy allows the ec2-instance-connect:SendSSHPublicKey action",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "e4f69725-e942-4c9f-939a-c4881908387d",
+        "event_name": "DescribeInstances",
+        "event_time": "2026-06-16T11:33:16-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [
+          "i-003242303a22425b7"
+        ],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "instancesSet": {
+            "items": [
+              {
+                "instanceId": "i-003242303a22425b7"
+              }
+            ]
+          },
+          "filterSet": {}
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "1ab5c4df-3bdb-4286-82e0-06135ae264da",
+        "event_name": "DescribeInstanceStatus",
+        "event_time": "2026-06-16T11:33:14-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [
+          "i-003242303a22425b7"
+        ],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "instancesSet": {
+            "items": [
+              {
+                "instanceId": "i-003242303a22425b7"
+              }
+            ]
+          },
+          "filterSet": {},
+          "includeAllInstances": false
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "1b59ce92-69f4-4622-a182-b1e1bb5d216e",
+        "event_name": "DescribeVolumes",
+        "event_time": "2026-06-16T11:33:14-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "volumeSet": {
+            "items": [
+              {
+                "volumeId": "vol-0e2f76db5bda2df16"
+              }
+            ]
+          },
+          "filterSet": {}
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "4b78a2e3-bafe-4c20-a985-827b541f8a84",
+        "event_name": "DescribeInstanceProperties",
+        "event_time": "2026-06-16T11:33:14-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ssm.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "User: arn:aws:iam::170304182618:user/aditya_nair_not_root is not authorized to perform: ssm:DescribeInstanceProperties on resource: arn:aws:ssm:us-east-1:170304182618:* because no identity-based policy allows the ssm:DescribeInstanceProperties action",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "61c2e7f7-4170-4db7-bda7-f2b21f2d4c4a",
+        "event_name": "DescribeInstances",
+        "event_time": "2026-06-16T11:33:14-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [
+          "i-003242303a22425b7"
+        ],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "instancesSet": {
+            "items": [
+              {
+                "instanceId": "i-003242303a22425b7"
+              }
+            ]
+          },
+          "filterSet": {}
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "63562bbd-942c-4a3a-aba7-be0fd93c70b1",
+        "event_name": "DescribeInstanceCreditSpecifications",
+        "event_time": "2026-06-16T11:33:14-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "DescribeInstanceCreditSpecificationsRequest": {
+            "InstanceId": {
+              "tag": 1,
+              "content": "i-003242303a22425b7"
+            }
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "a0e2cda1-33b3-42a6-9dbf-565f3d8a1278",
+        "event_name": "DescribeInstanceAttribute",
+        "event_time": "2026-06-16T11:33:14-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [
+          "i-003242303a22425b7"
+        ],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "instanceId": "i-003242303a22425b7",
+          "attribute": "disableApiTermination"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "a2d6eab7-fdae-4d98-8631-93d0bde6afe9",
+        "event_name": "DescribeAddresses",
+        "event_time": "2026-06-16T11:33:14-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "publicIpsSet": {},
+          "filterSet": {
+            "items": [
+              {
+                "name": "instance-id",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "i-003242303a22425b7"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "allocationIdsSet": {}
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "c1cff2de-a9da-48de-9eba-6d70b66b9f32",
+        "event_name": "DescribeNetworkInterfaces",
+        "event_time": "2026-06-16T11:33:14-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "networkInterfaceIdSet": {},
+          "filterSet": {
+            "items": [
+              {
+                "name": "attachment.instance-id",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "i-003242303a22425b7"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "d98db601-9b98-4c79-82b0-d68edb334be3",
+        "event_name": "DescribeReplaceRootVolumeTasks",
+        "event_time": "2026-06-16T11:33:14-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "DescribeReplaceRootVolumeTasksRequest": {
+            "Filter": {
+              "Value": {
+                "tag": 1,
+                "content": "i-003242303a22425b7"
+              },
+              "tag": 1,
+              "Name": "instance-id"
+            },
+            "MaxResults": 50
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "e11cb19b-8a13-46f3-b4c1-9d5a93e14b7a",
+        "event_name": "DescribeNetworkInterfaces",
+        "event_time": "2026-06-16T11:33:14-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "networkInterfaceIdSet": {},
+          "filterSet": {
+            "items": [
+              {
+                "name": "attachment.instance-id",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "i-003242303a22425b7"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "e7c5d130-06e8-4ead-8c5c-0d779dd43219",
+        "event_name": "DescribeInstanceAttribute",
+        "event_time": "2026-06-16T11:33:14-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [
+          "i-003242303a22425b7"
+        ],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "instanceId": "i-003242303a22425b7",
+          "attribute": "disableApiStop"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "efa1a960-a8b8-4186-9ba1-a9101be3e02f",
+        "event_name": "DescribeEvents",
+        "event_time": "2026-06-16T11:33:14-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "health.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "User: arn:aws:iam::170304182618:user/aditya_nair_not_root is not authorized to perform: health:DescribeEvents on resource: * because no identity-based policy allows the health:DescribeEvents action",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "4c0c4ff7-8e1d-4ccf-8c89-81f656c19281",
+        "event_name": "GetEnrollmentStatus",
+        "event_time": "2026-06-16T11:33:13-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "compute-optimizer.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "User: arn:aws:iam::170304182618:user/aditya_nair_not_root is not authorized to perform: compute-optimizer:GetEnrollmentStatus on resource: * because no identity-based policy allows the compute-optimizer:GetEnrollmentStatus action",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "c4db7197-68e8-42dd-a845-fda363b5f302",
+        "event_name": "DescribeInstanceInformation",
+        "event_time": "2026-06-16T11:33:13-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ssm.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "User: arn:aws:iam::170304182618:user/aditya_nair_not_root is not authorized to perform: ssm:DescribeInstanceInformation on resource: arn:aws:ssm:us-east-1:170304182618:* because no identity-based policy allows the ssm:DescribeInstanceInformation action",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "29b924b9-2b34-44bc-872c-c88fce1cbf23",
+        "event_name": "DescribeRouteTables",
+        "event_time": "2026-06-16T11:33:05-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "routeTableIdSet": {},
+          "filterSet": {
+            "items": [
+              {
+                "name": "association.subnet-id",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "subnet-0f515ddcbff422ab7"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "78f44c3b-ebbc-4b2a-a6d1-509c0542a2d9",
+        "event_name": "DescribeRouteTables",
+        "event_time": "2026-06-16T11:33:05-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "routeTableIdSet": {},
+          "filterSet": {
+            "items": [
+              {
+                "name": "association.main",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "name": "vpc-id",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "vpc-02bd3326419a94b5d"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "7c57c4a7-7926-401e-ad9b-269c8c05a1b6",
+        "event_name": "DescribeInstanceStatus",
+        "event_time": "2026-06-16T11:33:05-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [
+          "i-003242303a22425b7"
+        ],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "instancesSet": {
+            "items": [
+              {
+                "instanceId": "i-003242303a22425b7"
+              }
+            ]
+          },
+          "filterSet": {},
+          "includeAllInstances": false
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "3f25e275-ad04-4782-b4d7-a988fceaff31",
+        "event_name": "DescribeInstanceInformation",
+        "event_time": "2026-06-16T11:33:03-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ssm.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "User: arn:aws:iam::170304182618:user/aditya_nair_not_root is not authorized to perform: ssm:DescribeInstanceInformation on resource: arn:aws:ssm:us-east-1:170304182618:* because no identity-based policy allows the ssm:DescribeInstanceInformation action",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "b3baa321-11b9-463d-947c-426f782f7c11",
+        "event_name": "GetServiceSetting",
+        "event_time": "2026-06-16T11:33:03-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ssm.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "User: arn:aws:iam::170304182618:user/aditya_nair_not_root is not authorized to perform: ssm:GetServiceSetting on resource: arn:aws:ssm:us-east-1:170304182618:servicesetting/ssm/managed-instance/default-ec2-instance-management-role because no identity-based policy allows the ssm:GetServiceSetting action",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "e5cf392c-df2a-4463-8392-d1d44e9e89b6",
+        "event_name": "DescribeInstanceProperties",
+        "event_time": "2026-06-16T11:33:03-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ssm.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "User: arn:aws:iam::170304182618:user/aditya_nair_not_root is not authorized to perform: ssm:DescribeInstanceProperties on resource: arn:aws:ssm:us-east-1:170304182618:* because no identity-based policy allows the ssm:DescribeInstanceProperties action",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "f0becfd7-54bc-4e54-9db4-44e50411b77c",
+        "event_name": "GetConnectionStatus",
+        "event_time": "2026-06-16T11:33:03-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ssm.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "User: arn:aws:iam::170304182618:user/aditya_nair_not_root is not authorized to perform: ssm:GetConnectionStatus on resource: arn:aws:ec2:us-east-1:170304182618:instance/i-003242303a22425b7 because no identity-based policy allows the ssm:GetConnectionStatus action",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "0e030ce0-9ad1-4be2-aa92-9c871bbaba18",
+        "event_name": "GetSerialConsoleAccessStatus",
+        "event_time": "2026-06-16T11:32:57-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "GetSerialConsoleAccessStatusRequest": ""
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "99f509c1-d891-4cbc-944d-758a5f99b9be",
+        "event_name": "DescribeInstanceProperties",
+        "event_time": "2026-06-16T11:32:51-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ssm.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "User: arn:aws:iam::170304182618:user/aditya_nair_not_root is not authorized to perform: ssm:DescribeInstanceProperties on resource: arn:aws:ssm:us-east-1:170304182618:* because no identity-based policy allows the ssm:DescribeInstanceProperties action",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "b30043a6-2e95-4e84-bb35-14c619a7b241",
+        "event_name": "GetConnectionStatus",
+        "event_time": "2026-06-16T11:32:51-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ssm.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "User: arn:aws:iam::170304182618:user/aditya_nair_not_root is not authorized to perform: ssm:GetConnectionStatus on resource: arn:aws:ec2:us-east-1:170304182618:instance/i-003242303a22425b7 because no identity-based policy allows the ssm:GetConnectionStatus action",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "379ba181-ea47-4c0e-bb15-6359f84a191f",
+        "event_name": "GetServiceSetting",
+        "event_time": "2026-06-16T11:32:50-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ssm.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "User: arn:aws:iam::170304182618:user/aditya_nair_not_root is not authorized to perform: ssm:GetServiceSetting on resource: arn:aws:ssm:us-east-1:170304182618:servicesetting/ssm/managed-instance/default-ec2-instance-management-role because no identity-based policy allows the ssm:GetServiceSetting action",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "3b1af932-5ae6-4660-9bd9-97fcf3e47ce1",
+        "event_name": "DescribeInstanceInformation",
+        "event_time": "2026-06-16T11:32:50-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ssm.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "User: arn:aws:iam::170304182618:user/aditya_nair_not_root is not authorized to perform: ssm:DescribeInstanceInformation on resource: arn:aws:ssm:us-east-1:170304182618:* because no identity-based policy allows the ssm:DescribeInstanceInformation action",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "0b77029a-8ec1-48d1-a212-6bdae51ad843",
+        "event_name": "DescribeInstanceConnectEndpoints",
+        "event_time": "2026-06-16T11:32:44-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "DescribeInstanceConnectEndpointsRequest": {
+            "MaxResults": 50
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "4ba43461-2c39-4ffa-ac65-36613694e01d",
+        "event_name": "DescribeSecurityGroups",
+        "event_time": "2026-06-16T11:32:44-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": 1000,
+          "securityGroupSet": {},
+          "securityGroupIdSet": {},
+          "filterSet": {
+            "items": [
+              {
+                "name": "vpc-id",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "vpc-02bd3326419a94b5d"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "5a8ebfe1-72a6-4492-bdb8-1ece1b7d0a50",
+        "event_name": "DescribeSubnets",
+        "event_time": "2026-06-16T11:32:44-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": 100,
+          "subnetSet": {},
+          "filterSet": {
+            "items": [
+              {
+                "name": "vpc-id",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "vpc-02bd3326419a94b5d"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "764c7c8a-3e87-4bbc-96d9-8772dce085ee",
+        "event_name": "DescribeSecurityGroups",
+        "event_time": "2026-06-16T11:32:44-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "securityGroupSet": {},
+          "securityGroupIdSet": {
+            "items": [
+              {
+                "groupId": "sg-0762630b3e9730f8b"
+              }
+            ]
+          },
+          "filterSet": {}
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "8e36c980-0f41-4caa-8e74-bf42006e77f0",
+        "event_name": "DescribeVpcs",
+        "event_time": "2026-06-16T11:32:44-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": 100,
+          "vpcSet": {},
+          "filterSet": {
+            "items": [
+              {
+                "name": "vpc-id",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "vpc-02bd3326419a94b5d"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "90fa2361-d5f6-4f08-b781-06180480fad2",
+        "event_name": "DescribeRouteTables",
+        "event_time": "2026-06-16T11:32:44-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "routeTableIdSet": {},
+          "filterSet": {
+            "items": [
+              {
+                "name": "association.subnet-id",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "subnet-0f515ddcbff422ab7"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "93d1463d-1d43-4f14-b995-b4544179c97f",
+        "event_name": "DescribeInstanceStatus",
+        "event_time": "2026-06-16T11:32:44-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [
+          "i-003242303a22425b7"
+        ],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "instancesSet": {
+            "items": [
+              {
+                "instanceId": "i-003242303a22425b7"
+              }
+            ]
+          },
+          "filterSet": {},
+          "includeAllInstances": false
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "f18cf23a-e680-4523-96a9-be149435e9e9",
+        "event_name": "DescribeRouteTables",
+        "event_time": "2026-06-16T11:32:44-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "routeTableIdSet": {},
+          "filterSet": {
+            "items": [
+              {
+                "name": "association.main",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "name": "vpc-id",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "vpc-02bd3326419a94b5d"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "f3da07bd-4482-44ce-9245-3c08fb780ff7",
+        "event_name": "DescribeImages",
+        "event_time": "2026-06-16T11:32:44-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "executableBySet": {},
+          "imagesSet": {
+            "items": [
+              {
+                "imageId": "ami-0152204c1a187337c"
+              }
+            ]
+          },
+          "ownersSet": {},
+          "filterSet": {}
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "54ed9f32-d535-42dd-8cfa-85c4c6057c9d",
+        "event_name": "DescribeMetricFilters",
+        "event_time": "2026-06-16T11:32:37-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "User: arn:aws:iam::170304182618:user/aditya_nair_not_root is not authorized to perform: logs:DescribeMetricFilters on resource: arn:aws:logs:us-east-1:170304182618:log-group:null:log-stream: because no identity-based policy allows the logs:DescribeMetricFilters action",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "8c084364-2953-4094-bb98-98f6135aa0fd",
+        "event_name": "DescribeMetricFilters",
+        "event_time": "2026-06-16T11:32:37-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "User: arn:aws:iam::170304182618:user/aditya_nair_not_root is not authorized to perform: logs:DescribeMetricFilters on resource: arn:aws:logs:us-east-1:170304182618:log-group:null:log-stream: because no identity-based policy allows the logs:DescribeMetricFilters action",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "9fd23f56-db15-49a5-8cc7-9193fa32f2c9",
+        "event_name": "DescribeMetricFilters",
+        "event_time": "2026-06-16T11:32:37-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "User: arn:aws:iam::170304182618:user/aditya_nair_not_root is not authorized to perform: logs:DescribeMetricFilters on resource: arn:aws:logs:us-east-1:170304182618:log-group:null:log-stream: because no identity-based policy allows the logs:DescribeMetricFilters action",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "a731910c-3a4c-4ac6-98f2-8aadfdd905d4",
+        "event_name": "DescribeMetricFilters",
+        "event_time": "2026-06-16T11:32:37-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "User: arn:aws:iam::170304182618:user/aditya_nair_not_root is not authorized to perform: logs:DescribeMetricFilters on resource: arn:aws:logs:us-east-1:170304182618:log-group:null:log-stream: because no identity-based policy allows the logs:DescribeMetricFilters action",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "1a64524a-3105-4414-91f8-7cc8503b66eb",
+        "event_name": "ListNotificationHubs",
+        "event_time": "2026-06-16T11:32:31-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "notifications.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "55b286e1-cf17-4d7b-8f36-071c6bf92e1a",
+        "event_name": "ListManagedNotificationEvents",
+        "event_time": "2026-06-16T11:32:31-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "notifications.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": "100",
+          "locale": "en_US"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "7784a304-d5d5-4fa6-80d8-ab4848a40ed4",
+        "event_name": "GetAccountPlanState",
+        "event_time": "2026-06-16T11:32:31-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "freetier.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "User: arn:aws:iam::170304182618:user/aditya_nair_not_root is not authorized to perform: freetier:GetAccountPlanState on resource: arn:aws:freetier:us-east-1:170304182618:/GetAccountPlanState because no identity-based policy allows the freetier:GetAccountPlanState action",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "5a43f364-bdb2-4768-8284-92e79298a343",
+        "event_name": "GetAccountInformation",
+        "event_time": "2026-06-16T11:32:29-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "account.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "7ff7230d-5eee-4b30-8cde-ce6c989ddfec",
+        "event_name": "SendSSHPublicKey",
+        "event_time": "2026-06-16T11:32:29-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2-instance-connect.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "User: arn:aws:iam::170304182618:user/aditya_nair_not_root is not authorized to perform: ec2-instance-connect:SendSSHPublicKey on resource: arn:aws:ec2:us-east-1:170304182618:instance/i-003242303a22425b7 because no identity-based policy allows the ec2-instance-connect:SendSSHPublicKey action",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "ad0d8741-8fbb-44b5-ab0f-727a2ee0ada2",
+        "event_name": "DescribeInstances",
+        "event_time": "2026-06-16T11:32:29-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [
+          "i-003242303a22425b7"
+        ],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "instancesSet": {
+            "items": [
+              {
+                "instanceId": "i-003242303a22425b7"
+              }
+            ]
+          },
+          "filterSet": {}
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "dd90e348-f3b8-438a-9757-49fe96c47353",
+        "event_name": "GetAccountColor",
+        "event_time": "2026-06-16T11:32:29-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "uxc.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "d7d530e2-c116-484b-b61e-3197824dd9fe",
+        "event_name": "DescribeInstanceStatus",
+        "event_time": "2026-06-16T11:32:26-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [
+          "i-003242303a22425b7"
+        ],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "instancesSet": {
+            "items": [
+              {
+                "instanceId": "i-003242303a22425b7"
+              }
+            ]
+          },
+          "filterSet": {},
+          "includeAllInstances": false
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "f2986229-93bb-4af4-b55c-25d14fa75c64",
+        "event_name": "DescribeInstanceProperties",
+        "event_time": "2026-06-16T11:32:26-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ssm.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "User: arn:aws:iam::170304182618:user/aditya_nair_not_root is not authorized to perform: ssm:DescribeInstanceProperties on resource: arn:aws:ssm:us-east-1:170304182618:* because no identity-based policy allows the ssm:DescribeInstanceProperties action",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "0ae5a2ff-4bf0-4887-968d-588c44e0e605",
+        "event_name": "DescribeVolumes",
+        "event_time": "2026-06-16T11:32:25-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "volumeSet": {
+            "items": [
+              {
+                "volumeId": "vol-0e2f76db5bda2df16"
+              }
+            ]
+          },
+          "filterSet": {}
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "0d681291-9f4d-4d00-a15d-c84b44e5c4d8",
+        "event_name": "DescribeInstanceAttribute",
+        "event_time": "2026-06-16T11:32:25-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [
+          "i-003242303a22425b7"
+        ],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "instanceId": "i-003242303a22425b7",
+          "attribute": "disableApiStop"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "1079f42d-1772-433f-95af-8c8899ce5ffd",
+        "event_name": "DescribeInstances",
+        "event_time": "2026-06-16T11:32:25-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [
+          "i-003242303a22425b7"
+        ],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "instancesSet": {
+            "items": [
+              {
+                "instanceId": "i-003242303a22425b7"
+              }
+            ]
+          },
+          "filterSet": {}
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "28b016a3-bbc5-4d6d-a163-eacc76726112",
+        "event_name": "DescribeAddresses",
+        "event_time": "2026-06-16T11:32:25-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "publicIpsSet": {},
+          "filterSet": {
+            "items": [
+              {
+                "name": "instance-id",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "i-003242303a22425b7"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "allocationIdsSet": {}
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "345281e8-0a61-4bcd-ae2f-55fbf225a2af",
+        "event_name": "DescribeReplaceRootVolumeTasks",
+        "event_time": "2026-06-16T11:32:25-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "DescribeReplaceRootVolumeTasksRequest": {
+            "Filter": {
+              "Value": {
+                "tag": 1,
+                "content": "i-003242303a22425b7"
+              },
+              "tag": 1,
+              "Name": "instance-id"
+            },
+            "MaxResults": 50
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "6d621456-36bd-4859-bb80-ef0444e4adaa",
+        "event_name": "GetEnrollmentStatus",
+        "event_time": "2026-06-16T11:32:25-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "compute-optimizer.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "User: arn:aws:iam::170304182618:user/aditya_nair_not_root is not authorized to perform: compute-optimizer:GetEnrollmentStatus on resource: * because no identity-based policy allows the compute-optimizer:GetEnrollmentStatus action",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "76e83543-4774-49ea-8da4-39d92dc03663",
+        "event_name": "DescribeInstanceAttribute",
+        "event_time": "2026-06-16T11:32:25-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [
+          "i-003242303a22425b7"
+        ],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "instanceId": "i-003242303a22425b7",
+          "attribute": "disableApiTermination"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "9f0bca51-c315-4cc3-9e4a-4bac9325ff51",
+        "event_name": "DescribeNetworkInterfaces",
+        "event_time": "2026-06-16T11:32:25-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "networkInterfaceIdSet": {},
+          "filterSet": {
+            "items": [
+              {
+                "name": "attachment.instance-id",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "i-003242303a22425b7"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "ca270537-bb54-4e99-989f-a3c9567319c1",
+        "event_name": "DescribeNetworkInterfaces",
+        "event_time": "2026-06-16T11:32:25-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "networkInterfaceIdSet": {},
+          "filterSet": {
+            "items": [
+              {
+                "name": "attachment.instance-id",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "i-003242303a22425b7"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "d2c24f0f-5572-4df2-87df-86978d3964ff",
+        "event_name": "DescribeInstanceInformation",
+        "event_time": "2026-06-16T11:32:25-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ssm.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "User: arn:aws:iam::170304182618:user/aditya_nair_not_root is not authorized to perform: ssm:DescribeInstanceInformation on resource: arn:aws:ssm:us-east-1:170304182618:* because no identity-based policy allows the ssm:DescribeInstanceInformation action",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "e3a156b3-e332-4430-9eab-87dca997efa8",
+        "event_name": "DescribeEvents",
+        "event_time": "2026-06-16T11:32:25-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "health.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "User: arn:aws:iam::170304182618:user/aditya_nair_not_root is not authorized to perform: health:DescribeEvents on resource: * because no identity-based policy allows the health:DescribeEvents action",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "fc4ee98c-81b0-4090-8a13-214dfcf1cf85",
+        "event_name": "DescribeInstanceCreditSpecifications",
+        "event_time": "2026-06-16T11:32:25-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "DescribeInstanceCreditSpecificationsRequest": {
+            "InstanceId": {
+              "tag": 1,
+              "content": "i-003242303a22425b7"
+            }
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "59f76a64-4c44-4cd0-9603-048d249daa9a",
+        "event_name": "DescribeRouteTables",
+        "event_time": "2026-06-16T11:32:14-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "routeTableIdSet": {},
+          "filterSet": {
+            "items": [
+              {
+                "name": "association.subnet-id",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "subnet-0f515ddcbff422ab7"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "c8ef5069-9fb3-4953-ba46-80b31f960082",
+        "event_name": "DescribeRouteTables",
+        "event_time": "2026-06-16T11:32:14-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "routeTableIdSet": {},
+          "filterSet": {
+            "items": [
+              {
+                "name": "association.main",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "name": "vpc-id",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "vpc-02bd3326419a94b5d"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "fec9fb5c-12d3-4289-8a2a-4ff2cc0b1e00",
+        "event_name": "DescribeInstanceStatus",
+        "event_time": "2026-06-16T11:32:14-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [
+          "i-003242303a22425b7"
+        ],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "instancesSet": {
+            "items": [
+              {
+                "instanceId": "i-003242303a22425b7"
+              }
+            ]
+          },
+          "filterSet": {},
+          "includeAllInstances": false
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "04ec6b87-2fec-4ffa-9270-d3598b5382df",
+        "event_name": "DescribeInstanceInformation",
+        "event_time": "2026-06-16T11:32:10-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ssm.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "User: arn:aws:iam::170304182618:user/aditya_nair_not_root is not authorized to perform: ssm:DescribeInstanceInformation on resource: arn:aws:ssm:us-east-1:170304182618:* because no identity-based policy allows the ssm:DescribeInstanceInformation action",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "372056d9-a139-4cbf-ad12-57d09cd43a2d",
+        "event_name": "DescribeInstanceProperties",
+        "event_time": "2026-06-16T11:32:10-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ssm.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "User: arn:aws:iam::170304182618:user/aditya_nair_not_root is not authorized to perform: ssm:DescribeInstanceProperties on resource: arn:aws:ssm:us-east-1:170304182618:* because no identity-based policy allows the ssm:DescribeInstanceProperties action",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "3f68ccb9-5fab-4e4f-964c-ae55c279749b",
+        "event_name": "GetServiceSetting",
+        "event_time": "2026-06-16T11:32:10-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ssm.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "User: arn:aws:iam::170304182618:user/aditya_nair_not_root is not authorized to perform: ssm:GetServiceSetting on resource: arn:aws:ssm:us-east-1:170304182618:servicesetting/ssm/managed-instance/default-ec2-instance-management-role because no identity-based policy allows the ssm:GetServiceSetting action",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "41830cce-8ab5-4a19-b61d-b2ce19def8c3",
+        "event_name": "GetConnectionStatus",
+        "event_time": "2026-06-16T11:32:10-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ssm.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "User: arn:aws:iam::170304182618:user/aditya_nair_not_root is not authorized to perform: ssm:GetConnectionStatus on resource: arn:aws:ec2:us-east-1:170304182618:instance/i-003242303a22425b7 because no identity-based policy allows the ssm:GetConnectionStatus action",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "2a90825b-b10d-4647-a123-355fd4184d18",
+        "event_name": "DescribeInstanceProperties",
+        "event_time": "2026-06-16T11:32:07-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ssm.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "User: arn:aws:iam::170304182618:user/aditya_nair_not_root is not authorized to perform: ssm:DescribeInstanceProperties on resource: arn:aws:ssm:us-east-1:170304182618:* because no identity-based policy allows the ssm:DescribeInstanceProperties action",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "2b3b9fdf-3155-40e0-b690-6e1291e66b21",
+        "event_name": "DescribeInstanceStatus",
+        "event_time": "2026-06-16T11:32:07-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [
+          "i-003242303a22425b7"
+        ],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "instancesSet": {
+            "items": [
+              {
+                "instanceId": "i-003242303a22425b7"
+              }
+            ]
+          },
+          "filterSet": {},
+          "includeAllInstances": false
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "2d52f531-975c-4c26-92e5-e9bd154d81a3",
+        "event_name": "DescribeSecurityGroups",
+        "event_time": "2026-06-16T11:32:07-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": 1000,
+          "securityGroupSet": {},
+          "securityGroupIdSet": {},
+          "filterSet": {
+            "items": [
+              {
+                "name": "vpc-id",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "vpc-02bd3326419a94b5d"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "3b79fdc7-32d3-49b4-8c67-8a2f281a8a4b",
+        "event_name": "DescribeVpcs",
+        "event_time": "2026-06-16T11:32:07-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": 100,
+          "vpcSet": {},
+          "filterSet": {
+            "items": [
+              {
+                "name": "vpc-id",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "vpc-02bd3326419a94b5d"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "99322c1a-7e32-4463-94ec-8772e5ff93ce",
+        "event_name": "DescribeImages",
+        "event_time": "2026-06-16T11:32:07-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "executableBySet": {},
+          "imagesSet": {
+            "items": [
+              {
+                "imageId": "ami-0152204c1a187337c"
+              }
+            ]
+          },
+          "ownersSet": {},
+          "filterSet": {}
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "a6033900-bb6d-48ce-8337-7dfa8c24c9eb",
+        "event_name": "DescribeSubnets",
+        "event_time": "2026-06-16T11:32:07-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": 100,
+          "subnetSet": {},
+          "filterSet": {
+            "items": [
+              {
+                "name": "vpc-id",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "vpc-02bd3326419a94b5d"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "bd21f7cf-c2b5-4070-b077-4b41db63f43b",
+        "event_name": "DescribeInstanceConnectEndpoints",
+        "event_time": "2026-06-16T11:32:07-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "DescribeInstanceConnectEndpointsRequest": {
+            "MaxResults": 50
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "d73166fe-feeb-4585-8731-a4284c04f14d",
+        "event_name": "DescribeSecurityGroups",
+        "event_time": "2026-06-16T11:32:07-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "securityGroupSet": {},
+          "securityGroupIdSet": {
+            "items": [
+              {
+                "groupId": "sg-0762630b3e9730f8b"
+              }
+            ]
+          },
+          "filterSet": {}
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "e9d1d26b-1e0d-45da-b97a-d5388167a983",
+        "event_name": "DescribeRouteTables",
+        "event_time": "2026-06-16T11:32:07-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "routeTableIdSet": {},
+          "filterSet": {
+            "items": [
+              {
+                "name": "association.main",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "name": "vpc-id",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "vpc-02bd3326419a94b5d"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "f2e76fec-64fb-4ff5-8dab-168d88a7cb38",
+        "event_name": "DescribeRouteTables",
+        "event_time": "2026-06-16T11:32:07-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "routeTableIdSet": {},
+          "filterSet": {
+            "items": [
+              {
+                "name": "association.subnet-id",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "subnet-0f515ddcbff422ab7"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "00c00c50-132d-45bc-9824-bac147e94b55",
+        "event_name": "DescribeVolumes",
+        "event_time": "2026-06-16T11:32:06-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "volumeSet": {
+            "items": [
+              {
+                "volumeId": "vol-0e2f76db5bda2df16"
+              }
+            ]
+          },
+          "filterSet": {}
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "04706364-9c53-4837-be0c-8c9f3b974e16",
+        "event_name": "DescribeImages",
+        "event_time": "2026-06-16T11:32:06-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "executableBySet": {},
+          "imagesSet": {
+            "items": [
+              {
+                "imageId": "ami-0152204c1a187337c"
+              }
+            ]
+          },
+          "ownersSet": {},
+          "filterSet": {}
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "095ffc32-724c-4ba8-be98-bdf3bc90edea",
+        "event_name": "DescribeInstanceCreditSpecifications",
+        "event_time": "2026-06-16T11:32:06-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "DescribeInstanceCreditSpecificationsRequest": {
+            "InstanceId": {
+              "tag": 1,
+              "content": "i-003242303a22425b7"
+            }
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "098d1ce6-65ed-47ea-897e-b45f332af7e3",
+        "event_name": "DescribeVpcs",
+        "event_time": "2026-06-16T11:32:06-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "vpcSet": {
+            "items": [
+              {
+                "vpcId": "vpc-02bd3326419a94b5d"
+              }
+            ]
+          },
+          "filterSet": {}
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "1ce8e7da-6666-4d02-9459-9f732bfd5d60",
+        "event_name": "DescribeReplaceRootVolumeTasks",
+        "event_time": "2026-06-16T11:32:06-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "DescribeReplaceRootVolumeTasksRequest": {
+            "Filter": {
+              "Value": {
+                "tag": 1,
+                "content": "i-003242303a22425b7"
+              },
+              "tag": 1,
+              "Name": "instance-id"
+            },
+            "MaxResults": 50
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "231e5d04-238f-46d9-9d1f-a2c2d7b15332",
+        "event_name": "DescribeEvents",
+        "event_time": "2026-06-16T11:32:06-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "health.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "User: arn:aws:iam::170304182618:user/aditya_nair_not_root is not authorized to perform: health:DescribeEvents on resource: * because no identity-based policy allows the health:DescribeEvents action",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "319bea7b-df9d-4396-89a5-3a68f4fb5c72",
+        "event_name": "DescribeInstanceAttribute",
+        "event_time": "2026-06-16T11:32:06-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [
+          "i-003242303a22425b7"
+        ],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "instanceId": "i-003242303a22425b7",
+          "attribute": "disableApiStop"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "342555dc-6fdb-4edf-900e-77b0a7895f6a",
+        "event_name": "DescribeInstanceInformation",
+        "event_time": "2026-06-16T11:32:06-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ssm.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "User: arn:aws:iam::170304182618:user/aditya_nair_not_root is not authorized to perform: ssm:DescribeInstanceInformation on resource: arn:aws:ssm:us-east-1:170304182618:* because no identity-based policy allows the ssm:DescribeInstanceInformation action",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "375ad217-9130-4877-9613-9d0e03885fa5",
+        "event_name": "DescribeInstanceImageMetadata",
+        "event_time": "2026-06-16T11:32:06-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "DescribeInstanceImageMetadataRequest": {
+            "InstanceId": {
+              "tag": 1,
+              "content": "i-003242303a22425b7"
+            }
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "3ce54b94-edab-4df3-b1f5-f11048fca5e8",
+        "event_name": "DescribeSubnets",
+        "event_time": "2026-06-16T11:32:06-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "subnetSet": {
+            "items": [
+              {
+                "subnetId": "subnet-0f515ddcbff422ab7"
+              }
+            ]
+          },
+          "filterSet": {}
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "5cac3bcc-3f05-4a1c-943d-1eea219328e1",
+        "event_name": "DescribeInstances",
+        "event_time": "2026-06-16T11:32:06-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [
+          "i-003242303a22425b7"
+        ],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "instancesSet": {
+            "items": [
+              {
+                "instanceId": "i-003242303a22425b7"
+              }
+            ]
+          },
+          "filterSet": {}
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "63d6dd4f-4715-40db-b288-203ccd220de6",
+        "event_name": "DescribeInstanceAttribute",
+        "event_time": "2026-06-16T11:32:06-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [
+          "i-003242303a22425b7"
+        ],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "instanceId": "i-003242303a22425b7",
+          "attribute": "disableApiTermination"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "95633842-c1a2-41eb-a806-1907e3fe6452",
+        "event_name": "GetEnrollmentStatus",
+        "event_time": "2026-06-16T11:32:06-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "compute-optimizer.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "User: arn:aws:iam::170304182618:user/aditya_nair_not_root is not authorized to perform: compute-optimizer:GetEnrollmentStatus on resource: * because no identity-based policy allows the compute-optimizer:GetEnrollmentStatus action",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "97638577-1c93-423b-8194-cfee393f4ef5",
+        "event_name": "DescribeInstanceStatus",
+        "event_time": "2026-06-16T11:32:06-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [
+          "i-003242303a22425b7"
+        ],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "instancesSet": {
+            "items": [
+              {
+                "instanceId": "i-003242303a22425b7"
+              }
+            ]
+          },
+          "filterSet": {},
+          "includeAllInstances": false
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "af211e34-43c3-4671-a38e-07fefe674f44",
+        "event_name": "DescribeNetworkInterfaces",
+        "event_time": "2026-06-16T11:32:06-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "networkInterfaceIdSet": {},
+          "filterSet": {
+            "items": [
+              {
+                "name": "attachment.instance-id",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "i-003242303a22425b7"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "e63cf99f-0c28-4a49-8f40-80f044c47fe8",
+        "event_name": "DescribeNetworkInterfaces",
+        "event_time": "2026-06-16T11:32:06-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "networkInterfaceIdSet": {},
+          "filterSet": {
+            "items": [
+              {
+                "name": "attachment.instance-id",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "i-003242303a22425b7"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "ec404e1d-7ceb-4b5c-9f5a-6a0fbcaa311f",
+        "event_name": "DescribeAddresses",
+        "event_time": "2026-06-16T11:32:06-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "publicIpsSet": {},
+          "filterSet": {
+            "items": [
+              {
+                "name": "instance-id",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "i-003242303a22425b7"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "allocationIdsSet": {}
+        },
+        "response_elements": null
+      }
+    ],
+    "rule_based_findings": [
+      {
+        "category": "EC2 running state",
+        "severity": "Low",
+        "finding": "The instance is running, and CloudTrail recorded a matching StartInstances action.",
+        "confidence": 0.98,
+        "evidence": "DescribeInstances reports state=running. CloudTrail recorded StartInstances at 2026-06-16T11:11:50-05:00 by aditya_nair_not_root.",
+        "recommendation": "Continue monitoring CloudWatch metrics, logs and recent configuration changes."
+      }
+    ],
+    "relevant_logs": [],
+    "limitations": [
+      "The AI receives summarized metrics rather than every raw datapoint.",
+      "Only selected CloudWatch log groups are included.",
+      "CloudTrail LookupEvents history is limited by AWS.",
+      "The model must not claim facts not present in this feed."
+    ]
+  },
+  "ai_rca": {
+    "incident_summary": "EC2 instance i-003242303a22425b7 (my-app-test) in us-east-1 is running and currently healthy. No operational incident or performance degradation is detected. Recent activity is limited to read-only API calls and access-denied events from IAM user aditya_nair_not_root.",
+    "health_status": "Healthy",
+    "affected_resource": {
+      "resource_type": "EC2",
+      "resource_id": "i-003242303a22425b7",
+      "region": "us-east-1"
+    },
+    "most_likely_root_cause": {
+      "category": "No active incident",
+      "description": "The instance is running with a health score of 100. CPU utilization is low (latest 0.19%), network activity is present, and all status checks are passing. No anomalous metrics, no application logs, and no operationally important configuration changes are present. The only notable activity is a series of Describe* and Get* API calls and AccessDenied errors from IAM user aditya_nair_not_root, which are not impacting instance health.",
+      "status": "Inconclusive",
+      "confidence_score": 0
+    },
+    "detected_anomalies": [
+      {
+        "signal": "CloudTrail API activity",
+        "observation": "IAM user aditya_nair_not_root generated many AccessDenied errors while attempting actions including SendSSHPublicKey, DescribeMetricFilters, DescribeInstanceProperties, DescribeInstanceInformation, GetConnectionStatus, GetServiceSetting, GetEnrollmentStatus, DescribeEvents, and others.",
+        "severity": "Low"
+      },
+      {
+        "signal": "CloudTrail API activity",
+        "observation": "Multiple read-only Describe* API calls were recorded against the instance and related resources from aditya_nair_not_root.",
+        "severity": "Low"
+      }
+    ],
+    "supporting_evidence": [
+      {
+        "source": "EC2",
+        "observation": "Instance i-003242303a22425b7 is running in us-east-1d with private IP 172.31.43.28 and public IP 3.81.6.180.",
+        "significance": "Confirms the target resource is operational and reachable."
+      },
+      {
+        "source": "CloudWatch",
+        "observation": "CPUUtilization latest value is 0.19%, with average 1.93% and maximum 75.38%.",
+        "significance": "Indicates the instance is not under sustained CPU stress."
+      },
+      {
+        "source": "CloudWatch",
+        "observation": "StatusCheckFailed, StatusCheckFailed_Instance, and StatusCheckFailed_System are all 0.0.",
+        "significance": "No instance or system-level status check failures detected."
+      },
+      {
+        "source": "CloudTrail",
+        "observation": "Recent events are dominated by DescribeInstances, DescribeInstanceStatus, DescribeNetworkInterfaces, DescribeRouteTables, DescribeSecurityGroups, DescribeVpcs, DescribeSubnets, DescribeVolumes, DescribeImages, and similar read-only calls.",
+        "significance": "No recent write or configuration-changing API activity affecting the instance."
+      },
+      {
+        "source": "CloudTrail",
+        "observation": "AccessDenied errors recorded for user aditya_nair_not_root across multiple services.",
+        "significance": "Suggests IAM policy gaps for that user, but no impact on instance health is evident."
+      },
+      {
+        "source": "Rule Engine",
+        "observation": "EC2 running state rule reports instance is running with matching StartInstances action.",
+        "significance": "Supports the conclusion that the instance started normally and remains running."
+      }
+    ],
+    "incident_timeline": [
+      {
+        "timestamp": "2026-06-16T11:11:50-05:00",
+        "event": "CloudTrail recorded StartInstances action for i-003242303a22425b7 by aditya_nair_not_root."
+      },
+      {
+        "timestamp": "2026-06-16T11:32:06-05:00",
+        "event": "CloudTrail recorded multiple read-only Describe* and Get* API calls related to the instance and VPC resources."
+      },
+      {
+        "timestamp": "2026-06-16T11:32:06-05:00",
+        "event": "AccessDenied errors recorded for user aditya_nair_not_root on SSM, CloudWatch Logs, EC2 Instance Connect, Health, FreeTier, Compute Optimizer, and other services."
+      },
+      {
+        "timestamp": "2026-06-16T16:11:50+00:00",
+        "event": "Instance launch_time recorded, indicating when the current instance lifecycle began."
+      },
+      {
+        "timestamp": "2026-06-16T16:35:24.440356+00:00",
+        "event": "Telemetry feed last refreshed with all metrics and events current."
+      }
+    ],
+    "possible_impact": [
+      "No current operational impact detected.",
+      "If IAM user aditya_nair_not_root requires operational access, repeated AccessDenied errors may indicate a need for policy updates.",
+      "No application-level logs were available to assess workload-specific impact."
+    ],
+    "immediate_remediation": [
+      {
+        "priority": "P3",
+        "action": "Review IAM policies for user aditya_nair_not_root and grant least-privilege permissions if operational access is required.",
+        "automation_safe": false,
+        "approval_required": true
+      },
+      {
+        "priority": "P3",
+        "action": "Confirm whether the high volume of Describe* and Get* calls from aditya_nair_not_root is expected behavior or a misconfigured script/job.",
+        "automation_safe": false,
+        "approval_required": true
+      }
+    ],
+    "long_term_prevention": [
+      "Implement least-privilege IAM policies and periodic access reviews for human users.",
+      "Add monitoring or alerting for repeated AccessDenied patterns if they indicate misconfiguration or unwanted behavior.",
+      "Enable application and system log ingestion for deeper workload-level visibility.",
+      "Consider restricting public IP exposure if public access is not required."
+    ],
+    "missing_evidence": [
+      "No CloudWatch Logs or application log content was provided.",
+      "No detailed OS-level or application-level health signals were available.",
+      "No raw metric datapoints were provided, only summarized statistics.",
+      "No historical incident context beyond the included CloudTrail window was available."
+    ],
+    "analyst_notes": "Based on the supplied telemetry, the instance is healthy and no incident root cause is established. The only signals of note are IAM access-denied events and read-only API activity from aditya_nair_not_root, which do not indicate a current operational issue affecting the instance. If the requester is investigating unauthorized access or permission issues, further IAM and CloudTrail analysis outside this instance-centric feed is recommended."
+  }
+}

@@ -1,19 +1,27 @@
 import json
 import os
-from datetime import datetime, timedelta, timezone
+from datetime import (
+    datetime,
+    timedelta,
+    timezone,
+)
 
 import pandas as pd
 import plotly.express as px
 import streamlit as st
 from dotenv import load_dotenv
-from streamlit_autorefresh import st_autorefresh
+from streamlit_autorefresh import (
+    st_autorefresh,
+)
 
 from ai.ai_client import (
     AIConfigurationError,
     AIResponseError,
     generate_ai_rca,
 )
-from ai.prompt_builder import build_ai_rca_prompt
+from ai.prompt_builder import (
+    build_ai_rca_prompt,
+)
 from collectors.cloudtrail_collector import (
     lookup_infra_events,
     lookup_instance_lifecycle_events,
@@ -26,12 +34,19 @@ from collectors.ec2_collector import (
 )
 from collectors.logs_collector import (
     list_log_groups,
+    list_log_streams,
     query_log_feed,
 )
 from rca.feed_builder import build_ai_feed
-from rca.health_score import calculate_health_score
-from rca.incident_store import save_incident_report
-from rca.rules_engine import generate_rule_based_findings
+from rca.health_score import (
+    calculate_health_score,
+)
+from rca.incident_store import (
+    save_incident_report,
+)
+from rca.rules_engine import (
+    generate_rule_based_findings,
+)
 
 
 load_dotenv()
@@ -39,46 +54,284 @@ load_dotenv()
 
 METRIC_HISTORY_DAYS = 30
 CLOUDTRAIL_HISTORY_DAYS = 90
-LOG_HISTORY_HOURS = 24
-LIVE_LOG_LIMIT = 200
+
+# Seven days during testing.
+LOG_HISTORY_HOURS = 168
+
+LIVE_LOG_LIMIT = 500
+
+import re
+from typing import Any
+
+
+def extract_source_destination(
+    message: str,
+) -> dict[str, str]:
+    """
+    Extract source and destination information from:
+    1. JSON application logs
+    2. VPC Flow Logs
+    3. Common text-based IP formats
+    """
+    result = {
+        "source": "Unknown",
+        "destination": "Unknown",
+        "source_port": "",
+        "destination_port": "",
+        "protocol": "",
+        "action": "",
+    }
+
+    if not message:
+        return result
+
+    clean_message = message.strip()
+
+    # -------------------------------------------------
+    # 1. JSON log parsing
+    # -------------------------------------------------
+    try:
+        parsed = json.loads(clean_message)
+
+        if isinstance(parsed, dict):
+            source_keys = [
+                "source",
+                "src",
+                "srcaddr",
+                "source_ip",
+                "sourceIp",
+                "client_ip",
+                "clientIp",
+                "remote_addr",
+            ]
+
+            destination_keys = [
+                "destination",
+                "dst",
+                "dstaddr",
+                "destination_ip",
+                "destinationIp",
+                "server_ip",
+                "serverIp",
+                "host",
+            ]
+
+            source_port_keys = [
+                "srcport",
+                "source_port",
+                "sourcePort",
+            ]
+
+            destination_port_keys = [
+                "dstport",
+                "destination_port",
+                "destinationPort",
+                "port",
+            ]
+
+            for key in source_keys:
+                if parsed.get(key) is not None:
+                    result["source"] = str(
+                        parsed[key]
+                    )
+                    break
+
+            for key in destination_keys:
+                if parsed.get(key) is not None:
+                    result["destination"] = str(
+                        parsed[key]
+                    )
+                    break
+
+            for key in source_port_keys:
+                if parsed.get(key) is not None:
+                    result["source_port"] = str(
+                        parsed[key]
+                    )
+                    break
+
+            for key in destination_port_keys:
+                if parsed.get(key) is not None:
+                    result["destination_port"] = str(
+                        parsed[key]
+                    )
+                    break
+
+            result["protocol"] = str(
+                parsed.get(
+                    "protocol",
+                    parsed.get("proto", ""),
+                )
+            )
+
+            result["action"] = str(
+                parsed.get(
+                    "action",
+                    parsed.get("status", ""),
+                )
+            )
+
+            if (
+                result["source"] != "Unknown"
+                or result["destination"] != "Unknown"
+            ):
+                return result
+
+    except (
+        json.JSONDecodeError,
+        TypeError,
+    ):
+        pass
+
+    # -------------------------------------------------
+    # 2. VPC Flow Log parsing
+    #
+    # Default format:
+    # version account-id interface-id srcaddr dstaddr
+    # srcport dstport protocol packets bytes start end
+    # action log-status
+    # -------------------------------------------------
+    fields = clean_message.split()
+
+    if len(fields) >= 14:
+        first_field = fields[0]
+
+        if first_field.isdigit():
+            possible_source = fields[3]
+            possible_destination = fields[4]
+
+            ip_pattern = re.compile(
+                r"^(?:\d{1,3}\.){3}\d{1,3}$"
+                r"|^[0-9a-fA-F:]+$"
+            )
+
+            if (
+                ip_pattern.match(possible_source)
+                and ip_pattern.match(
+                    possible_destination
+                )
+            ):
+                result["source"] = (
+                    possible_source
+                )
+
+                result["destination"] = (
+                    possible_destination
+                )
+
+                result["source_port"] = (
+                    fields[5]
+                )
+
+                result["destination_port"] = (
+                    fields[6]
+                )
+
+                result["protocol"] = (
+                    fields[7]
+                )
+
+                result["action"] = (
+                    fields[12]
+                )
+
+                return result
+
+    # -------------------------------------------------
+    # 3. Text formats such as:
+    # src=10.0.1.10 dst=10.0.2.20
+    # source_ip: 10.0.1.10
+    # destination_ip: 10.0.2.20
+    # -------------------------------------------------
+    source_patterns = [
+        r"\bsrc(?:addr|_ip|ip)?[=:]\s*([0-9a-fA-F:.]+)",
+        r"\bsource(?:_ip|Ip)?[=:]\s*([0-9a-fA-F:.]+)",
+        r"\bclient(?:_ip|Ip)?[=:]\s*([0-9a-fA-F:.]+)",
+    ]
+
+    destination_patterns = [
+        r"\bdst(?:addr|_ip|ip)?[=:]\s*([0-9a-fA-F:.]+)",
+        r"\bdestination(?:_ip|Ip)?[=:]\s*([0-9a-fA-F:.]+)",
+        r"\bserver(?:_ip|Ip)?[=:]\s*([0-9a-fA-F:.]+)",
+    ]
+
+    for pattern in source_patterns:
+        match = re.search(
+            pattern,
+            clean_message,
+            flags=re.IGNORECASE,
+        )
+
+        if match:
+            result["source"] = match.group(1)
+            break
+
+    for pattern in destination_patterns:
+        match = re.search(
+            pattern,
+            clean_message,
+            flags=re.IGNORECASE,
+        )
+
+        if match:
+            result["destination"] = (
+                match.group(1)
+            )
+            break
+
+    return result
 
 
 st.set_page_config(
-    page_title="AWS AIOps Insights Dashboard",
+    page_title=(
+        "AWS AIOps Insights Dashboard"
+    ),
     page_icon="📊",
     layout="wide",
 )
 
 
-st.title("AWS AIOps Insights Dashboard")
+st.title(
+    "AWS AIOps Insights Dashboard"
+)
 
 st.caption(
-    "Live AWS infrastructure monitoring with "
-    "CloudWatch, CloudTrail, CloudWatch Logs and "
-    "on-demand OpenRouter RCA."
+    "Live AWS monitoring with EC2, "
+    "CloudWatch, CloudTrail, CloudWatch "
+    "Logs and on-demand OpenRouter RCA."
 )
 
 
 SESSION_DEFAULTS = {
     "dashboard_data": None,
     "logs": [],
+    "logs_error": None,
+    "logs_query_status": None,
+    "logs_group_summaries": [],
+    "log_groups_error": None,
+    "selected_log_groups": [],
+    "debug_log_streams": [],
+    "debug_log_streams_error": None,
     "ai_rca_result": None,
     "ai_rca_report_path": None,
     "ai_rca_model": None,
-    "selected_log_groups": [],
 }
 
 
-for key, default_value in SESSION_DEFAULTS.items():
+for key, default_value in (
+    SESSION_DEFAULTS.items()
+):
     if key not in st.session_state:
-        st.session_state[key] = default_value
+        st.session_state[key] = (
+            default_value
+        )
 
 
 def merge_cloudtrail_events(
     general_events: list[dict],
     lifecycle_events: list[dict],
 ) -> list[dict]:
-    merged_events_by_id: dict[str, dict] = {}
+    merged_events: dict[str, dict] = {}
 
     for event in (
         general_events
@@ -92,12 +345,10 @@ def merge_cloudtrail_events(
             )
         )
 
-        merged_events_by_id[
-            event_key
-        ] = event
+        merged_events[event_key] = event
 
     events = list(
-        merged_events_by_id.values()
+        merged_events.values()
     )
 
     events.sort(
@@ -158,7 +409,9 @@ def load_aws_telemetry(
     cloudtrail_result = (
         lookup_infra_events(
             region=region,
-            start_time=cloudtrail_start_time,
+            start_time=(
+                cloudtrail_start_time
+            ),
             end_time=end_time,
             instance_id=instance_id,
             max_events=500,
@@ -168,7 +421,9 @@ def load_aws_telemetry(
     lifecycle_result = (
         lookup_instance_lifecycle_events(
             region=region,
-            start_time=cloudtrail_start_time,
+            start_time=(
+                cloudtrail_start_time
+            ),
             end_time=end_time,
             instance_id=instance_id,
         )
@@ -186,20 +441,28 @@ def load_aws_telemetry(
 
     events = merge_cloudtrail_events(
         general_events=general_events,
-        lifecycle_events=lifecycle_events,
+        lifecycle_events=(
+            lifecycle_events
+        ),
     )
 
     cloudtrail_errors = [
         error
         for error in [
-            cloudtrail_result.get("error"),
-            lifecycle_result.get("error"),
+            cloudtrail_result.get(
+                "error"
+            ),
+            lifecycle_result.get(
+                "error"
+            ),
         ]
         if error
     ]
 
     cloudtrail_error = (
-        " | ".join(cloudtrail_errors)
+        " | ".join(
+            cloudtrail_errors
+        )
         if cloudtrail_errors
         else None
     )
@@ -210,10 +473,12 @@ def load_aws_telemetry(
         events=events,
     )
 
-    findings = generate_rule_based_findings(
-        instance=instance,
-        metrics=metrics,
-        events=events,
+    findings = (
+        generate_rule_based_findings(
+            instance=instance,
+            metrics=metrics,
+            events=events,
+        )
     )
 
     return {
@@ -240,9 +505,12 @@ def load_aws_telemetry(
             metric_start_time.isoformat()
         ),
         "cloudtrail_start_time": (
-            cloudtrail_start_time.isoformat()
+            cloudtrail_start_time
+            .isoformat()
         ),
-        "end_time": end_time.isoformat(),
+        "end_time": (
+            end_time.isoformat()
+        ),
         "last_refreshed": (
             end_time.isoformat()
         ),
@@ -252,9 +520,20 @@ def load_aws_telemetry(
 def load_cloudwatch_logs(
     region: str,
     log_group_names: list[str],
-) -> list[dict]:
+) -> dict:
     if not log_group_names:
-        return []
+        return {
+            "logs": [],
+            "error": (
+                "Select at least one "
+                "CloudWatch log group."
+            ),
+            "query_status": (
+                "NotStarted"
+            ),
+            "log_count": 0,
+            "group_summaries": [],
+        }
 
     end_time = datetime.now(
         timezone.utc
@@ -269,10 +548,36 @@ def load_cloudwatch_logs(
 
     return query_log_feed(
         region=region,
-        log_group_names=log_group_names,
+        log_group_names=(
+            log_group_names
+        ),
         start_time=start_time,
         end_time=end_time,
         limit=LIVE_LOG_LIMIT,
+    )
+
+
+def save_log_result(
+    result: dict,
+) -> None:
+    st.session_state.logs = (
+        result.get("logs")
+        or []
+    )
+
+    st.session_state.logs_error = (
+        result.get("error")
+    )
+
+    st.session_state.logs_query_status = (
+        result.get("query_status")
+    )
+
+    st.session_state.logs_group_summaries = (
+        result.get(
+            "group_summaries"
+        )
+        or []
     )
 
 
@@ -301,11 +606,12 @@ with st.sidebar:
 
     instance_id = st.text_input(
         "EC2 Instance ID",
-        placeholder="i-0123456789abcdef0",
+        placeholder=(
+            "i-0123456789abcdef0"
+        ),
     )
 
     st.divider()
-
     st.header("Live feed")
 
     auto_refresh_enabled = st.toggle(
@@ -313,13 +619,20 @@ with st.sidebar:
         value=True,
     )
 
-    refresh_interval_seconds = st.selectbox(
-        "Refresh interval",
-        options=[30, 60, 120, 300],
-        index=1,
-        format_func=lambda value: (
-            f"{value} seconds"
-        ),
+    refresh_interval_seconds = (
+        st.selectbox(
+            "Refresh interval",
+            options=[
+                30,
+                60,
+                120,
+                300,
+            ],
+            index=1,
+            format_func=lambda value: (
+                f"{value} seconds"
+            ),
+        )
     )
 
     manual_refresh = st.button(
@@ -339,7 +652,6 @@ with st.sidebar:
     )
 
     st.divider()
-
     st.header("OpenRouter")
 
     default_model = os.getenv(
@@ -347,7 +659,7 @@ with st.sidebar:
         "openai/gpt-4.1-mini",
     )
 
-    common_models = [
+    model_options = [
         "openai/gpt-4.1-mini",
         "openai/gpt-4.1",
         "anthropic/claude-sonnet-4",
@@ -357,23 +669,28 @@ with st.sidebar:
         "meta-llama/llama-3.3-70b-instruct",
     ]
 
-    if default_model not in common_models:
-        common_models.insert(
+    if (
+        default_model
+        not in model_options
+    ):
+        model_options.insert(
             0,
             default_model,
         )
 
     selected_model = st.selectbox(
         "AI model",
-        options=common_models,
-        index=common_models.index(
+        options=model_options,
+        index=model_options.index(
             default_model
         ),
     )
 
     custom_model = st.text_input(
         "Custom model ID",
-        placeholder="provider/model-name",
+        placeholder=(
+            "provider/model-name"
+        ),
     )
 
     active_model = (
@@ -383,7 +700,8 @@ with st.sidebar:
     )
 
     st.caption(
-        f"Active model: {active_model}"
+        f"Active model: "
+        f"{active_model}"
     )
 
 
@@ -393,7 +711,9 @@ if auto_refresh_enabled:
             refresh_interval_seconds
             * 1000
         ),
-        key="aws_aiops_live_refresh",
+        key=(
+            "aws_aiops_live_refresh"
+        ),
     )
 
 
@@ -413,7 +733,9 @@ if load_dashboard:
         instance_id.strip()
     )
 
-    clean_region = region.strip()
+    clean_region = (
+        region.strip()
+    )
 
     if not clean_instance_id:
         st.error(
@@ -431,22 +753,24 @@ if load_dashboard:
         with st.spinner(
             "Loading AWS telemetry..."
         ):
-            st.session_state.dashboard_data = (
-                load_aws_telemetry(
-                    instance_id=(
-                        clean_instance_id
-                    ),
-                    region=clean_region,
-                )
+            (
+                st.session_state
+                .dashboard_data
+            ) = load_aws_telemetry(
+                instance_id=(
+                    clean_instance_id
+                ),
+                region=clean_region,
             )
 
             st.session_state.ai_rca_result = (
                 None
             )
 
-            st.session_state.ai_rca_report_path = (
-                None
-            )
+            (
+                st.session_state
+                .ai_rca_report_path
+            ) = None
 
             st.session_state.ai_rca_model = (
                 None
@@ -454,13 +778,16 @@ if load_dashboard:
 
     except Exception as error:
         st.error(
-            f"Dashboard loading failed: "
+            "Dashboard loading failed: "
             f"{error}"
         )
         st.stop()
 
 
-data = st.session_state.dashboard_data
+data = (
+    st.session_state
+    .dashboard_data
+)
 
 
 if data and (
@@ -489,9 +816,10 @@ if data and (
                 )
             )
 
-            st.session_state.dashboard_data = (
-                refreshed_data
-            )
+            (
+                st.session_state
+                .dashboard_data
+            ) = refreshed_data
 
             data = refreshed_data
 
@@ -502,7 +830,7 @@ if data and (
             )
 
             if selected_groups:
-                st.session_state.logs = (
+                result = (
                     load_cloudwatch_logs(
                         region=(
                             current_region
@@ -513,20 +841,27 @@ if data and (
                     )
                 )
 
+                save_log_result(
+                    result
+                )
+
         except Exception as error:
             st.warning(
-                f"Live refresh failed: "
+                "Live refresh failed: "
                 f"{error}"
             )
 
 
-data = st.session_state.dashboard_data
+data = (
+    st.session_state
+    .dashboard_data
+)
 
 
 if not data:
     st.info(
-        "Enter an EC2 instance ID and "
-        "click 'Load dashboard'."
+        "Enter an EC2 instance ID "
+        "and click 'Load dashboard'."
     )
     st.stop()
 
@@ -547,7 +882,9 @@ events = (
 )
 
 lifecycle_events = (
-    data.get("lifecycle_events")
+    data.get(
+        "lifecycle_events"
+    )
     or []
 )
 
@@ -562,7 +899,7 @@ findings = (
 )
 
 
-available_log_groups = (
+log_group_result = (
     list_log_groups(
         region=data.get(
             "region",
@@ -571,16 +908,46 @@ available_log_groups = (
     )
 )
 
+available_log_groups = (
+    log_group_result.get(
+        "log_groups"
+    )
+    or []
+)
+
+st.session_state.log_groups_error = (
+    log_group_result.get(
+        "error"
+    )
+)
+
 
 with st.sidebar:
     st.divider()
+    st.header(
+        "CloudWatch Logs"
+    )
 
-    st.header("CloudWatch Logs")
+    if (
+        st.session_state
+        .log_groups_error
+    ):
+        st.error(
+            "Unable to list log groups: "
+            f"{st.session_state.log_groups_error}"
+        )
+
+    st.caption(
+        "Log groups found: "
+        f"{len(available_log_groups)}"
+    )
 
     selected_log_groups = (
         st.multiselect(
             "Log groups included in feed",
-            options=available_log_groups,
+            options=(
+                available_log_groups
+            ),
             default=[
                 item
                 for item in (
@@ -595,29 +962,38 @@ with st.sidebar:
         )
     )
 
-    st.session_state.selected_log_groups = (
-        selected_log_groups
-    )
+    (
+        st.session_state
+        .selected_log_groups
+    ) = selected_log_groups
 
     load_logs_button = st.button(
         "Load log feed",
         use_container_width=True,
     )
 
+    st.caption(
+        "Log history queried: "
+        f"{LOG_HISTORY_HOURS} hours"
+    )
+
 
 if load_logs_button:
     with st.spinner(
-        "Querying CloudWatch Logs..."
+        "Reading CloudWatch "
+        "log events..."
     ):
-        st.session_state.logs = (
-            load_cloudwatch_logs(
-                region=data.get(
-                    "region"
-                ),
-                log_group_names=(
-                    selected_log_groups
-                ),
-            )
+        result = load_cloudwatch_logs(
+            region=data.get(
+                "region"
+            ),
+            log_group_names=(
+                selected_log_groups
+            ),
+        )
+
+        save_log_result(
+            result
         )
 
 
@@ -637,9 +1013,9 @@ st.caption(
 )
 
 
-status_col1, status_col2, status_col3, status_col4 = (
-    st.columns(4)
-)
+status_col1, status_col2, (
+    status_col3
+), status_col4 = st.columns(4)
 
 
 status_col1.metric(
@@ -675,30 +1051,13 @@ status_col4.metric(
 )
 
 
-if health.get("status") == "Healthy":
-    st.success(
-        "No major infrastructure "
-        "issue detected."
-    )
-
-elif health.get("status") == "Degraded":
-    st.warning(
-        "The resource is degraded."
-    )
-
-elif health.get("status") == "Critical":
-    st.error(
-        "The resource is in a "
-        "critical state."
-    )
-
-
-st.subheader("Resource overview")
-
-
-resource_col1, resource_col2, resource_col3 = (
-    st.columns(3)
+st.subheader(
+    "Resource overview"
 )
+
+resource_col1, resource_col2, (
+    resource_col3
+) = st.columns(3)
 
 
 with resource_col1:
@@ -792,10 +1151,12 @@ if lifecycle_events:
                         "Unknown",
                     )
                 ),
-                "Instance IDs": ", ".join(
-                    event.get(
-                        "referenced_instance_ids",
-                        [],
+                "Instance IDs": (
+                    ", ".join(
+                        event.get(
+                            "referenced_instance_ids",
+                            [],
+                        )
                     )
                 ),
                 "Error": str(
@@ -807,39 +1168,20 @@ if lifecycle_events:
             }
         )
 
-    lifecycle_df = pd.DataFrame(
-        lifecycle_rows
-    )
-
-    for column in lifecycle_df.columns:
-        lifecycle_df[column] = (
-            lifecycle_df[column]
-            .fillna("Unknown")
-            .astype(str)
-        )
-
     st.dataframe(
-        lifecycle_df,
+        pd.DataFrame(
+            lifecycle_rows
+        )
+        .fillna("Unknown")
+        .astype(str),
         use_container_width=True,
         hide_index=True,
     )
 
 else:
     st.warning(
-        "No matching EC2 lifecycle events "
-        "were found in CloudTrail."
-    )
-
-
-cloudtrail_error = data.get(
-    "cloudtrail_error"
-)
-
-
-if cloudtrail_error:
-    st.error(
-        f"CloudTrail query issue: "
-        f"{cloudtrail_error}"
+        "No matching EC2 lifecycle "
+        "events were found."
     )
 
 
@@ -858,42 +1200,13 @@ if metrics:
         metrics.keys(),
     ):
         metric_data = (
-            metrics.get(metric_name)
+            metrics.get(
+                metric_name
+            )
             or {}
         )
 
         with tab:
-            metric_col1, metric_col2, metric_col3 = (
-                st.columns(3)
-            )
-
-            metric_col1.metric(
-                "Average",
-                format_metric_value(
-                    metric_data.get(
-                        "average"
-                    )
-                ),
-            )
-
-            metric_col2.metric(
-                "Maximum",
-                format_metric_value(
-                    metric_data.get(
-                        "maximum"
-                    )
-                ),
-            )
-
-            metric_col3.metric(
-                "Minimum",
-                format_metric_value(
-                    metric_data.get(
-                        "minimum"
-                    )
-                ),
-            )
-
             datapoints = (
                 metric_data.get(
                     "datapoints"
@@ -904,8 +1217,10 @@ if metrics:
             rows = []
 
             for point in datapoints:
-                timestamp = point.get(
-                    "Timestamp"
+                timestamp = (
+                    point.get(
+                        "Timestamp"
+                    )
                 )
 
                 if hasattr(
@@ -929,14 +1244,16 @@ if metrics:
                     }
                 )
 
-            chart_data = pd.DataFrame(
-                rows
+            chart_data = (
+                pd.DataFrame(rows)
             )
 
             if not chart_data.empty:
-                chart_data[
-                    "Timestamp"
-                ] = pd.to_datetime(
+                (
+                    chart_data[
+                        "Timestamp"
+                    ]
+                ) = pd.to_datetime(
                     chart_data[
                         "Timestamp"
                     ],
@@ -957,7 +1274,9 @@ if metrics:
                         chart_data,
                         x="Timestamp",
                         y="Average",
-                        title=metric_name,
+                        title=(
+                            metric_name
+                        ),
                     )
 
                     st.plotly_chart(
@@ -965,239 +1284,343 @@ if metrics:
                         use_container_width=True,
                     )
 
-            else:
-                st.info(
-                    "No metric datapoints "
-                    "were returned."
+
+st.subheader("CloudWatch Logs feed")
+
+logs_error = (
+st.session_state.logs_error
+)
+
+logs_query_status = (
+st.session_state.logs_query_status
+)
+
+group_summaries = (
+st.session_state.logs_group_summaries
+or []
+)
+
+summary_col1, summary_col2, summary_col3 = (
+st.columns(3)
+)
+
+summary_col1.metric(
+"Selected log groups",
+len(selected_log_groups),
+)
+
+summary_col2.metric(
+"Log events returned",
+len(logs),
+)
+
+summary_col3.metric(
+"Query status",
+logs_query_status
+or "Not started",
+)
+
+if logs_error:
+st.error(
+"CloudWatch Logs retrieval issue: "
+f"{logs_error}"
+)
+
+if group_summaries:
+with st.expander(
+"Log-group retrieval summary",
+expanded=False,
+):
+st.dataframe(
+pd.DataFrame(
+group_summaries
+)
+.fillna("")
+.astype(str),
+use_container_width=True,
+hide_index=True,
+)
+
+if not selected_log_groups:
+st.info(
+"Select one or more CloudWatch "
+"log groups from the sidebar."
+)
+
+elif logs:
+log_rows = []
+
+```
+for log in logs:
+    message = str(
+        log.get(
+            "message",
+            "",
+        )
+    )
+
+    network_details = (
+        extract_source_destination(
+            message
+        )
+    )
+
+    source = network_details.get(
+        "source",
+        "Unknown",
+    )
+
+    destination = (
+        network_details.get(
+            "destination",
+            "Unknown",
+        )
+    )
+
+    source_port = (
+        network_details.get(
+            "source_port",
+            "",
+        )
+    )
+
+    destination_port = (
+        network_details.get(
+            "destination_port",
+            "",
+        )
+    )
+
+    protocol = (
+        network_details.get(
+            "protocol",
+            "",
+        )
+    )
+
+    action = network_details.get(
+        "action",
+        "",
+    )
+
+    source_display = source
+
+    if (
+        source_port
+        and source != "Unknown"
+    ):
+        source_display = (
+            f"{source}:{source_port}"
+        )
+
+    destination_display = (
+        destination
+    )
+
+    if (
+        destination_port
+        and destination
+        != "Unknown"
+    ):
+        destination_display = (
+            f"{destination}:"
+            f"{destination_port}"
+        )
+
+    log_rows.append(
+        {
+            "Timestamp": str(
+                log.get(
+                    "timestamp",
+                    "Unknown",
                 )
-
-
-st.subheader(
-    "CloudTrail event feed"
-)
-
-
-st.caption(
-    f"Events retrieved: "
-    f"{len(events)} | "
-    f"Lifecycle events for instance: "
-    f"{len(lifecycle_events)}"
-)
-
-
-if events:
-    show_instance_only = st.toggle(
-        "Show only events related to this EC2 instance",
-        value=False,
+            ),
+            "Source": source_display,
+            "Destination": (
+                destination_display
+            ),
+            "Protocol": (
+                protocol
+                or "Unknown"
+            ),
+            "Action": (
+                action
+                or "Unknown"
+            ),
+            "Log group": str(
+                log.get(
+                    "log_group",
+                    "Unknown",
+                )
+            ),
+            "Log stream": str(
+                log.get(
+                    "log_stream",
+                    "Unknown",
+                )
+            ),
+            "Message": message,
+        }
     )
 
-    show_important_only = st.toggle(
-        "Show only operationally important events",
-        value=False,
+logs_df = pd.DataFrame(
+    log_rows
+)
+
+for column in logs_df.columns:
+    logs_df[column] = (
+        logs_df[column]
+        .fillna("Unknown")
+        .astype(str)
     )
 
-    filtered_events = events
-
-    if show_instance_only:
-        filtered_events = [
-            event
-            for event in filtered_events
-            if event.get(
-                "is_instance_related",
-                False,
+st.dataframe(
+    logs_df,
+    use_container_width=True,
+    hide_index=True,
+    height=550,
+    column_config={
+        "Timestamp": (
+            st.column_config
+            .TextColumn(
+                "Timestamp",
+                width="medium",
             )
-        ]
-
-    if show_important_only:
-        filtered_events = [
-            event
-            for event in filtered_events
-            if event.get(
-                "is_operationally_important",
-                False,
+        ),
+        "Source": (
+            st.column_config
+            .TextColumn(
+                "Source",
+                width="medium",
             )
-        ]
+        ),
+        "Destination": (
+            st.column_config
+            .TextColumn(
+                "Destination",
+                width="medium",
+            )
+        ),
+        "Protocol": (
+            st.column_config
+            .TextColumn(
+                "Protocol",
+                width="small",
+            )
+        ),
+        "Action": (
+            st.column_config
+            .TextColumn(
+                "Action",
+                width="small",
+            )
+        ),
+        "Log group": (
+            st.column_config
+            .TextColumn(
+                "Log group",
+                width="medium",
+            )
+        ),
+        "Log stream": (
+            st.column_config
+            .TextColumn(
+                "Log stream",
+                width="medium",
+            )
+        ),
+        "Message": (
+            st.column_config
+            .TextColumn(
+                "Message",
+                width="large",
+            )
+        ),
+    },
+)
+```
 
-    event_rows = []
+elif selected_log_groups:
+st.warning(
+"The selected log groups exist, "
+"but no log events were returned "
+f"for the previous "
+f"{LOG_HISTORY_HOURS} hours."
+)
 
-    for event in filtered_events:
-        resources = (
-            event.get("resources")
+with st.expander(
+"CloudWatch log-stream diagnostics",
+expanded=False,
+):
+if available_log_groups:
+debug_group = st.selectbox(
+"Inspect streams in log group",
+options=available_log_groups,
+key="log_stream_debug_group",
+)
+
+    inspect_streams = st.button(
+        "Inspect log streams"
+    )
+
+    if inspect_streams:
+        stream_result = (
+            list_log_streams(
+                region=data.get(
+                    "region"
+                ),
+                log_group_name=(
+                    debug_group
+                ),
+                limit=100,
+            )
+        )
+
+        st.session_state.debug_log_streams = (
+            stream_result.get(
+                "log_streams"
+            )
             or []
         )
 
-        resource_text = "; ".join(
-            (
-                f"{resource.get('resource_type', 'Unknown')}: "
-                f"{resource.get('resource_name', 'Unknown')}"
-            )
-            for resource in resources
+        (
+            st.session_state
+            .debug_log_streams_error
+        ) = stream_result.get(
+            "error"
         )
 
-        event_rows.append(
-            {
-                "Time": str(
-                    event.get(
-                        "event_time",
-                        "Unknown",
-                    )
-                ),
-                "Event": str(
-                    event.get(
-                        "event_name",
-                        "Unknown",
-                    )
-                ),
-                "Service": str(
-                    event.get(
-                        "event_source",
-                        "Unknown",
-                    )
-                ),
-                "Actor": str(
-                    event.get(
-                        "username",
-                        "Unknown",
-                    )
-                ),
-                "Source IP": str(
-                    event.get(
-                        "source_ip",
-                        "Unknown",
-                    )
-                ),
-                "Instance related": str(
-                    event.get(
-                        "is_instance_related",
-                        False,
-                    )
-                ),
-                "Error": str(
-                    event.get(
-                        "error_code",
-                        "",
-                    )
-                ),
-                "Resources": (
-                    resource_text
-                    or "None listed"
-                ),
-            }
+    if (
+        st.session_state
+        .debug_log_streams_error
+    ):
+        st.error(
+            st.session_state
+            .debug_log_streams_error
         )
 
-    if event_rows:
-        events_df = pd.DataFrame(
-            event_rows
-        )
+    debug_streams = (
+        st.session_state
+        .debug_log_streams
+        or []
+    )
 
-        for column in events_df.columns:
-            events_df[column] = (
-                events_df[column]
-                .fillna("Unknown")
-                .astype(str)
-            )
-
+    if debug_streams:
         st.dataframe(
-            events_df,
+            pd.DataFrame(
+                debug_streams
+            )
+            .fillna("Unknown")
+            .astype(str),
             use_container_width=True,
             hide_index=True,
-            height=500,
         )
 
     else:
-        st.warning(
-            "No events match the "
-            "selected filters."
+        st.caption(
+            "Choose a log group and "
+            "click 'Inspect log streams'."
         )
-
-else:
-    st.warning(
-        "No CloudTrail events were "
-        "returned."
-    )
-
-
-st.subheader(
-    "CloudWatch Logs feed"
-)
-
-
-if not selected_log_groups:
-    st.info(
-        "Select CloudWatch log groups "
-        "from the sidebar."
-    )
-
-elif logs:
-    log_rows = []
-
-    for log in logs:
-        message = str(
-            log.get(
-                "message",
-                "",
-            )
-        )
-
-        lowered = message.lower()
-
-        if any(
-            keyword in lowered
-            for keyword in (
-                "error",
-                "failed",
-                "failure",
-                "critical",
-                "exception",
-            )
-        ):
-            level = "ERROR"
-
-        elif any(
-            keyword in lowered
-            for keyword in (
-                "warn",
-                "warning",
-                "timeout",
-            )
-        ):
-            level = "WARN"
-
-        else:
-            level = "INFO"
-
-        log_rows.append(
-            {
-                "Time": str(
-                    log.get(
-                        "timestamp",
-                        "Unknown",
-                    )
-                ),
-                "Level": level,
-                "Log stream": str(
-                    log.get(
-                        "log_stream",
-                        "Unknown",
-                    )
-                ),
-                "Message": message,
-            }
-        )
-
-    st.dataframe(
-        pd.DataFrame(
-            log_rows
-        ).astype(str),
-        use_container_width=True,
-        hide_index=True,
-        height=400,
-    )
-
-else:
-    st.info(
-        "No log records were returned."
-    )
 
 
 st.subheader(
@@ -1226,11 +1649,6 @@ for finding in findings:
         )
 
         st.write(
-            f"**Confidence:** "
-            f"{int(finding.get('confidence', 0) * 100)}%"
-        )
-
-        st.write(
             f"**Evidence:** "
             f"{finding.get('evidence', 'Unavailable')}"
         )
@@ -1242,17 +1660,8 @@ for finding in findings:
 
 
 st.divider()
-
 st.subheader(
     "AI feed analysis"
-)
-
-
-st.caption(
-    "OpenRouter receives the current "
-    "EC2 state, lifecycle events, "
-    "CloudTrail feed, metric summaries, "
-    "rule findings and selected logs."
 )
 
 
@@ -1269,24 +1678,29 @@ if analyze_feed_button:
             logs=logs,
         )
 
-        prompt = build_ai_rca_prompt(
-            ai_feed
+        prompt = (
+            build_ai_rca_prompt(
+                ai_feed
+            )
         )
 
         with st.spinner(
-            f"Analyzing telemetry with "
-            f"{active_model}..."
+            "Analyzing telemetry..."
         ):
-            ai_result = generate_ai_rca(
-                prompt=prompt,
-                model=active_model,
+            ai_result = (
+                generate_ai_rca(
+                    prompt=prompt,
+                    model=active_model,
+                )
             )
 
             report_path = (
                 save_incident_report(
-                    instance_id=data.get(
-                        "instance_id",
-                        "unknown-instance",
+                    instance_id=(
+                        data.get(
+                            "instance_id",
+                            "unknown-instance",
+                        )
                     ),
                     region=data.get(
                         "region",
@@ -1302,9 +1716,10 @@ if analyze_feed_button:
             ai_result
         )
 
-        st.session_state.ai_rca_report_path = (
-            report_path
-        )
+        (
+            st.session_state
+            .ai_rca_report_path
+        ) = report_path
 
         st.session_state.ai_rca_model = (
             active_model
@@ -1322,54 +1737,18 @@ if analyze_feed_button:
 
     except Exception as error:
         st.error(
-            f"AI feed analysis failed: "
+            "AI feed analysis failed: "
             f"{error}"
         )
 
 
 ai_result = (
-    st.session_state.ai_rca_result
+    st.session_state
+    .ai_rca_result
 )
 
 
 if ai_result:
-    root_cause = (
-        ai_result.get(
-            "most_likely_root_cause"
-        )
-        or {}
-    )
-
-    result_col1, result_col2, result_col3 = (
-        st.columns(3)
-    )
-
-    result_col1.metric(
-        "AI health status",
-        ai_result.get(
-            "health_status",
-            "Inconclusive",
-        ),
-    )
-
-    result_col2.metric(
-        "RCA determination",
-        root_cause.get(
-            "status",
-            "Inconclusive",
-        ),
-    )
-
-    result_col3.metric(
-        "Confidence",
-        f"{root_cause.get('confidence_score', 0)}%",
-    )
-
-    st.caption(
-        f"Model: "
-        f"{st.session_state.ai_rca_model}"
-    )
-
     st.markdown(
         "### Incident summary"
     )
@@ -1377,133 +1756,6 @@ if ai_result:
     st.write(
         ai_result.get(
             "incident_summary",
-            "Unavailable",
-        )
-    )
-
-    st.markdown(
-        "### Most likely root cause"
-    )
-
-    st.write(
-        f"**Category:** "
-        f"{root_cause.get('category', 'Unknown')}"
-    )
-
-    st.write(
-        f"**Description:** "
-        f"{root_cause.get('description', 'Unavailable')}"
-    )
-
-    st.markdown(
-        "### Supporting evidence"
-    )
-
-    evidence_rows = []
-
-    for item in (
-        ai_result.get(
-            "supporting_evidence"
-        )
-        or []
-    ):
-        evidence_rows.append(
-            {
-                "Source": item.get(
-                    "source",
-                    "Unknown",
-                ),
-                "Observation": item.get(
-                    "observation",
-                    "Unavailable",
-                ),
-                "Significance": item.get(
-                    "significance",
-                    "Unavailable",
-                ),
-            }
-        )
-
-    if evidence_rows:
-        st.dataframe(
-            pd.DataFrame(
-                evidence_rows
-            ).astype(str),
-            use_container_width=True,
-            hide_index=True,
-        )
-
-    st.markdown(
-        "### Incident timeline"
-    )
-
-    timeline_rows = (
-        ai_result.get(
-            "incident_timeline"
-        )
-        or []
-    )
-
-    if timeline_rows:
-        st.dataframe(
-            pd.DataFrame(
-                timeline_rows
-            ).astype(str),
-            use_container_width=True,
-            hide_index=True,
-        )
-
-    st.markdown(
-        "### Immediate remediation"
-    )
-
-    remediation_rows = (
-        ai_result.get(
-            "immediate_remediation"
-        )
-        or []
-    )
-
-    if remediation_rows:
-        st.dataframe(
-            pd.DataFrame(
-                remediation_rows
-            ).astype(str),
-            use_container_width=True,
-            hide_index=True,
-        )
-
-    st.markdown(
-        "### Long-term prevention"
-    )
-
-    for item in (
-        ai_result.get(
-            "long_term_prevention"
-        )
-        or []
-    ):
-        st.write(f"- {item}")
-
-    st.markdown(
-        "### Missing evidence"
-    )
-
-    for item in (
-        ai_result.get(
-            "missing_evidence"
-        )
-        or []
-    ):
-        st.write(f"- {item}")
-
-    st.markdown(
-        "### Analyst notes"
-    )
-
-    st.write(
-        ai_result.get(
-            "analyst_notes",
             "Unavailable",
         )
     )
@@ -1523,12 +1775,3 @@ if ai_result:
         ),
         mime="application/json",
     )
-
-    if (
-        st.session_state
-        .ai_rca_report_path
-    ):
-        st.caption(
-            "Saved locally: "
-            f"{st.session_state.ai_rca_report_path}"
-        )

@@ -1,0 +1,2994 @@
+{
+  "report_metadata": {
+    "report_id": "RCA-i-003242303a22425b7-20260616T161046Z",
+    "created_at": "2026-06-16T16:10:46.434212+00:00",
+    "instance_id": "i-003242303a22425b7",
+    "region": "us-east-1",
+    "ai_provider": "OpenRouter",
+    "ai_model": "openrouter/owl-alpha"
+  },
+  "evidence": {
+    "feed_metadata": {
+      "region": "us-east-1",
+      "instance_id": "i-003242303a22425b7",
+      "last_refreshed": "2026-06-16T16:09:28.960338+00:00",
+      "metric_history_start": "2026-05-17T16:09:28.960338+00:00",
+      "cloudtrail_history_start": "2026-03-18T16:09:28.960338+00:00",
+      "feed_type": "Live dashboard telemetry and historical summary"
+    },
+    "resource": {
+      "instance_id": "i-003242303a22425b7",
+      "name": "my-app-test",
+      "state": "stopped",
+      "instance_type": "t3.micro",
+      "private_ip": "172.31.43.28",
+      "public_ip": null,
+      "vpc_id": "vpc-02bd3326419a94b5d",
+      "subnet_id": "subnet-0f515ddcbff422ab7",
+      "availability_zone": "us-east-1d",
+      "security_groups": [
+        "launch-wizard-1"
+      ],
+      "launch_time": "2026-06-14T19:54:44+00:00",
+      "platform": "Linux/UNIX",
+      "architecture": "x86_64"
+    },
+    "health_assessment": {
+      "score": 50,
+      "status": "Critical",
+      "reasons": [
+        "Instance state is stopped."
+      ]
+    },
+    "metric_summary": {
+      "CPUUtilization": {
+        "average": 4.56,
+        "maximum": 75.38,
+        "minimum": 0.0,
+        "latest": 0.1292943535508315,
+        "datapoint_count": 3,
+        "collector_error": null
+      },
+      "NetworkIn": {
+        "average": 172485.29,
+        "maximum": 4639084.0,
+        "minimum": 360.0,
+        "latest": 456.0,
+        "datapoint_count": 3,
+        "collector_error": null
+      },
+      "NetworkOut": {
+        "average": 4428.55,
+        "maximum": 102807.0,
+        "minimum": 204.0,
+        "latest": 456.0,
+        "datapoint_count": 3,
+        "collector_error": null
+      },
+      "StatusCheckFailed": {
+        "average": 0.0,
+        "maximum": 0.0,
+        "minimum": 0.0,
+        "latest": 0.0,
+        "datapoint_count": 2,
+        "collector_error": null
+      },
+      "StatusCheckFailed_Instance": {
+        "average": 0.0,
+        "maximum": 0.0,
+        "minimum": 0.0,
+        "latest": 0.0,
+        "datapoint_count": 2,
+        "collector_error": null
+      },
+      "StatusCheckFailed_System": {
+        "average": 0.0,
+        "maximum": 0.0,
+        "minimum": 0.0,
+        "latest": 0.0,
+        "datapoint_count": 2,
+        "collector_error": null
+      }
+    },
+    "recent_change_events": [
+      {
+        "event_id": "23ae3c96-4c2e-48f3-b622-24695cccd04f",
+        "event_name": "ListArchives",
+        "event_time": "2026-06-16T10:36:47-05:00",
+        "username": "resource-explorer-2",
+        "event_source": "events.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "limit": 100
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "8c985a1a-5d49-3ed1-8a23-026098da959a",
+        "event_name": "AssumeRole",
+        "event_time": "2026-06-16T10:36:47-05:00",
+        "username": "Unknown",
+        "event_source": "sts.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [
+          {
+            "resource_type": "AWS::IAM::AccessKey",
+            "resource_name": "ASIASPJXLTFNCNOFVN55"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::IAM::Role",
+            "resource_name": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer"
+          }
+        ],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "roleArn": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer",
+          "roleSessionName": "resource-explorer-2"
+        },
+        "response_elements": {
+          "credentials": {
+            "accessKeyId": "ASIASPJXLTFNCNOFVN55",
+            "sessionToken": "IQoJb3JpZ2luX2VjELD//////////wEaCXVzLWVhc3QtMSJHMEUCIFzyiPeEr+d//jRGxIPwJ7vzChW1cnEvPuv6mmJqNOARAiEAtbYlA+lWnKaHJvEuJ+1bt+wcurI2KbQF70WadB9aOy0q8gIIeRAAGgwxNzAzMDQxODI2MTgiDEFmfIx4ctQOB/3SmCrPAneCJcNbljm/DquQJAo/llv+3BdqCsg4V3OvIcxOp/OVAHszf7R0epdcbLBQyt9Gf9oFESUsBFE+wlU6F94ISun6h7blooQj4JZhDOupwjyIbCFmhbo0I2R3/fJhcIWnYQSD60DRds42I9J8aRj0yInYiZREiMt55s9yf+Cx46jwQjlkwwRjbWd/HRm8Q1bBpR2gTfe79bSCVtPPdE8JPSKn5vaudfF0SpeONRduyG7D6lSqaav74LyBniOKIoWUcx396reAEQXOIe9fH/q4BB8aonRQhRjSwAhwwLVtAt1Dz6denVJnof8dSFWZusw+Zy+eo9Uiswx9GMVsxkEzB0i3hizp60EpNZR1T4mWGpWE0ymYn67pqbqsh8DPLC7Jgv/iLtlJigG72na0emGobuHMO0eft9ij65t32CKfzi89Se+yjbtZELAul16HRIa3MI/bxdEGOr0BJeSdoX70vIthXA1IhxWteqHdPdNORuquDbnCDV3RP5/DLylRnicBAZIaJ03/AxT4SP+Q8BVN02cwFSF8o1W0ZZQBJ8H0OzVuiKX3fTfcDY3KD7thDRlBkTPHxZ/YYyb3KZIIO4R16NP/lW+tq0w5jQPcByxkWRCDANpgvoTrGFcHBxX34HL8c2eZJag0Qp/rMO196AbAI/Za9Goc9SKTT3wcN4RHhBeKRhgw8xATYvMH0ZEeyCqSt2RA+CrQ",
+            "expiration": "Jun 16, 2026, 4:36:47 PM"
+          },
+          "assumedRoleUser": {
+            "assumedRoleId": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2",
+            "arn": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          }
+        }
+      },
+      {
+        "event_id": "1797adcd-6403-45f4-825c-df5fda0688a0",
+        "event_name": "ListIndices",
+        "event_time": "2026-06-16T10:19:06-05:00",
+        "username": "resource-explorer-2",
+        "event_source": "kendra.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": 1
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "4838acc3-1eab-34f9-9288-1fae736f4b80",
+        "event_name": "AssumeRole",
+        "event_time": "2026-06-16T10:19:06-05:00",
+        "username": "Unknown",
+        "event_source": "sts.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [
+          {
+            "resource_type": "AWS::IAM::AccessKey",
+            "resource_name": "ASIASPJXLTFNFMQ4EFNJ"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::IAM::Role",
+            "resource_name": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer"
+          }
+        ],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "roleArn": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer",
+          "roleSessionName": "resource-explorer-2"
+        },
+        "response_elements": {
+          "credentials": {
+            "accessKeyId": "ASIASPJXLTFNFMQ4EFNJ",
+            "sessionToken": "IQoJb3JpZ2luX2VjELD//////////wEaCXVzLWVhc3QtMSJGMEQCIF9iDloS9DCMgaqdmp3hJ2Xc1sY/N+VqkQXpQQtwvKftAiBiQyhx3ntUbEdIot1BSkjX8Bz0OVJj4gJqLtioFb0sYCryAgh4EAAaDDE3MDMwNDE4MjYxOCIM2N+PF/VqmHmt5fflKs8C/X25lcUTQkqxQ7d1k0tyOdAuRmZT6GKLymCRWI8bM4ziNkpqRLpDhF+qOC2FYUK4swynMhL9PEM8lyNV0IlRXoyGAO1dHcEMgsSwm5dzqVgVjv+f/HRiBwk0AeDgq51ifdLSG/QpduM/4WVzlnZK4Q9Lp6eM0Mg8HZOKICuPxXUP5ZPlYkBSJgrajGyFrLnZzXw5Mdqq7rk7QRVi7IyLG1Vm+gLwZ7kXr/0/ecr1vGTRC5oJznFF9EQ184HY9Up45gt6rAJPZIDgvGgv7GYli3eiajzJs4erufD8ieo1fwsGnXf89eNg52IHgXR3MS4X65ZLirzzCrqHyqskOuYU8YrqbzKdAoc5wOUEPuZE1y/21ZVzCHUBTReotbq7EJ1IVS2nJEtHDVvKMg0AGGgxkR1PIR7wI4/FByker9/xGDJfgL1Y9kIDqeptx9Zb7Oow6tLF0QY6vgFwKPpOFndDOVk68KLROlt4G3wUcRimDt15BXbEbqyrJ1/6IrLkT5VI27Q25+yheUx/PVs6NksdxewZQ/RYOy9/22fcZ8ADi1FaXxj6PKTKcUwLZJtPxFzteYFFCo71mC9LQWLn80e/5mvUIwoegIwXNVohrKbNrkMEiuMrhESpIoiw8uyDxt1KsVQufmb7dr6UK1WbOTlfrD00jC6ueHD4+WrpB7xKY/llHZu5PrI9IZZGfIOmFdXYihQvNr4i",
+            "expiration": "Jun 16, 2026, 4:19:06 PM"
+          },
+          "assumedRoleUser": {
+            "assumedRoleId": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2",
+            "arn": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          }
+        }
+      },
+      {
+        "event_id": "50348fe9-9039-3c6d-bb62-d679bb5d95d6",
+        "event_name": "AssumeRole",
+        "event_time": "2026-06-16T08:04:49-05:00",
+        "username": "Unknown",
+        "event_source": "sts.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [
+          {
+            "resource_type": "AWS::IAM::AccessKey",
+            "resource_name": "ASIASPJXLTFNAMFOLX3O"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::IAM::Role",
+            "resource_name": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer"
+          }
+        ],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "roleArn": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer",
+          "roleSessionName": "resource-explorer-2"
+        },
+        "response_elements": {
+          "credentials": {
+            "accessKeyId": "ASIASPJXLTFNAMFOLX3O",
+            "sessionToken": "IQoJb3JpZ2luX2VjEK7//////////wEaCXVzLWVhc3QtMSJHMEUCIQDODB4/FIm9yaB8tYP/XVPgN4p4kTGH12kIhsCjpb5DZQIgCwv+9fN5lSY/NJjVolOXM3cq+zaCzgg+gcM45Us9h5oq8gIIdhAAGgwxNzAzMDQxODI2MTgiDJ0ZE1ETaG9sUr2qPirPAp4Y3dAZkVjSEgUHOcgqQo91NSvCbv7pxfm497rSQfh3e04/y6p3H5+u3yckZDBSnHj3C+XNqQ5RSxAFS6KoJpxNgC+MZ01B1oZPkbDkf1bs+SoFIVAHAk2M+89FgqGfSQalsARIJQdCnoZ1K1aAzytslpfutqBDZDuIWwQqZ56Jchh15pkMR3q9CAc0y/h6DYeaRb+FI8miAXU+gLOH30gBd4OVAB1wq8f2paOK0cti2wNwh24aZkD0HwUTuWN6rVl5HE4nseQYakrYUVTBDz2FDsTAuU7SzzVpxebrJ6itBZHmqt3g+YpnjTo4U1fLetgrfckGGGGuU+Aslmkr0L5vFTLv1qnW//gWm6/tUUWD0bYfDBrYAmCwAVsDxEauuahmhIlIjvCAB2UKrAFpv5UJXaz6S1BcfoptR6Xp08hC+pxLLLhZLshOfSuw3fd8MPGTxdEGOr0BZbtU46+U7NgGqxqKwisRkSFPD0P89zqPXsyikNIehM4COsWkU7hq2orG6EikE17kbU2VCmKNviMTV7/0Y+Q9O4ZgGabLWooP0xO1UYIhGhRz+GrUiKGAAtMS79iTretyupvNJ+lJyxBWqlHMyDPbAISnTkgRj9KcThNNl43T22zz4mHElt3a6vzrnLpzxEb/iKop2vujv8ZX40BmNTEMDyIDq84brfG+5Ez48VtCluh2tkrUkCoIBS47nahG",
+            "expiration": "Jun 16, 2026, 2:04:49 PM"
+          },
+          "assumedRoleUser": {
+            "assumedRoleId": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2",
+            "arn": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          }
+        }
+      },
+      {
+        "event_id": "688d4c86-5ce0-4541-b093-ca9dcf89ac8d",
+        "event_name": "GetDatabases",
+        "event_time": "2026-06-16T08:04:49-05:00",
+        "username": "resource-explorer-2",
+        "event_source": "glue.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": 1,
+          "attributesToGet": [
+            "NAME"
+          ]
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "021e0286-20b9-30e1-9fb0-b388d7efa027",
+        "event_name": "AssumeRole",
+        "event_time": "2026-06-16T08:00:12-05:00",
+        "username": "Unknown",
+        "event_source": "sts.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [
+          {
+            "resource_type": "AWS::IAM::AccessKey",
+            "resource_name": "ASIASPJXLTFNG4HRSXKH"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::IAM::Role",
+            "resource_name": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer"
+          }
+        ],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "roleArn": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer",
+          "roleSessionName": "resource-explorer-2"
+        },
+        "response_elements": {
+          "credentials": {
+            "accessKeyId": "ASIASPJXLTFNG4HRSXKH",
+            "sessionToken": "IQoJb3JpZ2luX2VjEK3//////////wEaCXVzLWVhc3QtMSJIMEYCIQDz5xpN9z/nDju3OlAdqQq0rWvb9Jw9C3xgCNb8rQLk7QIhAOfxd0KxQ+93i3VerYFRZhHJkShmC2rdWe+EImmHug7XKvICCHYQABoMMTcwMzA0MTgyNjE4IgwoSGIvBv+jyEcGG7IqzwIniyGvlhNiNlGhLCI9+3LzT8I6U7VldvKarxrZjfwZfUZJFTn2VxAMLcU2vHmU4raKLFtxtIdW+TVcp94lP0R95MiIrvy7HBE901+MLYOE4q6NiAWEga+90EH0/3B63v1HKlGhur4+SQTMIUKuBdaPUhEQNfXQnRwAsFgZJJWoXkAgZnl4ZtPkgRk4cxvaKW7RJm2TOwS6N0JSErZ4xnu96pnHkdr6DTG3Z5FX4Geh1Df4ekEwOoMFwnPfsnv1dZKty72wvCxTdUkCmpknRwKSSAQogdPHaRvKWYSu0fQbrdRiSJ0muM6T/ZKtN3Q5VD4x1QjT/7Z9yvjT1UFhQiHXXs+ItO4vBAM8LGDtAA/H+dSrT9PsiwL5G57TyGqHsO6VHOQVfoXQar+3AJfXfGOExorW8Iwv3tVCNWxH264SEnWDqJZVlINN1B/KAoeVNzDckcXRBjq8Abni50mVbtLT8bbjC+YE5SYVP1Id43rpMJuQ5rHB8sWO4WQ35qvxAmlpX+6SEwu+ZfEYH87n8Z//d9m6cj/RoobYBlMNRbLKMdJ3wV4j3bYuAe2INNfW+4YUivuXyDGlSSgg1Kaj8iOvhlNyLA4so8VjAVrOHealbEDuhw5EQiYa7T45EkWK/mgUzsvzfDx2x3dWqe9oHXPVTBXIsanKvo2y0TEL2RbUBBxjU3yPYp18m3J5GdPO6QyHeZ4G",
+            "expiration": "Jun 16, 2026, 2:00:12 PM"
+          },
+          "assumedRoleUser": {
+            "assumedRoleId": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2",
+            "arn": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          }
+        }
+      },
+      {
+        "event_id": "deb29895-eb54-4bfa-bd03-f6e7cc1f14d8",
+        "event_name": "ListRealtimeLogConfigs",
+        "event_time": "2026-06-16T08:00:12-05:00",
+        "username": "resource-explorer-2",
+        "event_source": "cloudfront.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxItems": "100"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "4f0a48cd-921e-34d3-a595-dcaa95eb5501",
+        "event_name": "AssumeRole",
+        "event_time": "2026-06-16T02:50:40-05:00",
+        "username": "Unknown",
+        "event_source": "sts.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [
+          {
+            "resource_type": "AWS::IAM::AccessKey",
+            "resource_name": "ASIASPJXLTFNKIMBOC56"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::IAM::Role",
+            "resource_name": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer"
+          }
+        ],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "roleArn": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer",
+          "roleSessionName": "resource-explorer-2"
+        },
+        "response_elements": {
+          "credentials": {
+            "accessKeyId": "ASIASPJXLTFNKIMBOC56",
+            "sessionToken": "IQoJb3JpZ2luX2VjEKj//////////wEaCXVzLWVhc3QtMSJGMEQCIGAvJ8SGDUOJRKUWHBvO8mzJbQjjJ9zgwAvlpdsI6jPqAiBW12Zx+lo4y/rIvUiGLVgr1cuDTWkygq/hKhvJlGzySiryAghxEAAaDDE3MDMwNDE4MjYxOCIMthSGcncbqTmxc7RUKs8CV/gantQ46xZHMx4z/8y0XHBwSzUCAkKu+TUiC4MO97fA91l+wQUL6bzaLOPjiazybZjx4hOD5CLWm1Sl+aB8SgtN7z9Krp76czJ336oJfs4hVAVx5VJ53Bv9WHEA4a1kOvgu0BfxQqPCGGEadGwexXV8mXKBQ7mB9lb1gRdrR18KTi5M4pxUh+WY0PKY96TQ4M8GxxaKLYUSCcCjn4tJdt8Z6LbfbCtGwb8v4JzkJalo62GCoH/iI2b4NBl/24LeYkt7P5cpmxUrRH9ZiUD6bI4aF9Uns2GLA0oiUqMbh478qjPKp7wbzYqFYAkL9xKLM0NziC6KVbnKDzaI7bl5fVavdvvlbU7PhxvsxOwKhi595eS/pV72UcxTBaOYf6uViLx42ZKw5DNJ6JhJOsMztNWoCE8CVFe+E1qa3VXmG31cJpxmEhirlmxiUh2mYN4w0IDE0QY6vgE9dyDGfmcI3TXB0/3aLrUVxqsH9ZBjmqbj6sgUDJe8VnbBfX36kN2N/shyl4etAfOLRipMBAgPaSpzWQC2MSZcV2Wi10/KqpmWG7Bw8YsEfIzyRPY4f93sjHNT1B8gn7xJI2ZodW1DuPu6rWMjhoGNRSnt7NOwmkEecukNjZSDJfjYJhRPV15v4vKXipZisU4bBSliCBVETcUtAgUDynR8hQq4mMmpGvMDIMOSmOqGCeq/CPipaGo0YqIv5l9x",
+            "expiration": "Jun 16, 2026, 8:50:40 AM"
+          },
+          "assumedRoleUser": {
+            "assumedRoleId": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2",
+            "arn": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          }
+        }
+      },
+      {
+        "event_id": "acbcb05e-b008-45b8-859a-8c552baf5194",
+        "event_name": "ListDashboards",
+        "event_time": "2026-06-16T02:50:40-05:00",
+        "username": "resource-explorer-2",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "7f3e1243-5202-3a50-a774-8c239599062e",
+        "event_name": "AssumeRole",
+        "event_time": "2026-06-16T02:40:58-05:00",
+        "username": "Unknown",
+        "event_source": "sts.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [
+          {
+            "resource_type": "AWS::IAM::AccessKey",
+            "resource_name": "ASIASPJXLTFNLRE4IFMP"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::IAM::Role",
+            "resource_name": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer"
+          }
+        ],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "roleArn": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer",
+          "roleSessionName": "resource-explorer-2"
+        },
+        "response_elements": {
+          "credentials": {
+            "accessKeyId": "ASIASPJXLTFNLRE4IFMP",
+            "sessionToken": "IQoJb3JpZ2luX2VjEKj//////////wEaCXVzLWVhc3QtMSJIMEYCIQDcMZXneElmkOMxdw7tHvJ9RZqmNfKPPPZ2CjW21SXvwgIhAIjP+EjGjfKhCkDUbypMSxnSFnQtOeS7SpWGv3pByyQnKvICCHEQABoMMTcwMzA0MTgyNjE4IgzCPr/JT2RFvR8+mmUqzwLf+XoBNB+al+t3p93LagdpHKY1rBqhF4S4kbgqnsfxFh7Sy2qPPwRn2zzknZxAlQS9lyzpLaLHY0V2nwofhhKArIujVZjFIGntYTRlAvse7NPdQzkqfBSpYrEHHomd3x1A3Rost/2Y+Cu2rpm+hSrO9vz8wgODL2AiT8Uo2tHeIpdpmaBW0fGi8PKItvlXC6grw3+nZ8fdvMGehiwLtLTdDsWKgPUJwQWOsfIDGiEeiGYM6XJ8sANfy19rV3eddcgWsyDVTORtPSxXi6OCHoD8ogTplBzudP1u4QMK39rwZd3BfJMjN68O82HoSs82Ht0CWffYzvlRx9Q39yXlSsm/kVnBnCzrFLsAaFP75fBhpiDJmXTLrv9xz1wVwgP9QT3EN1URwP4g5rjPQV1F9HFVqnhDH+lnYoXID4S+CZ2g30jhByN2EZ5T94SnjoupejCK/MPRBjq8ASmYODoewPrh9/j9zfB2HBY1mlHvScOMEBf1GFs6HDWxPSmObEGULyTvd2b2Gyql9GJNRZOyBZbVBQiOwnqabj7gEvahZYxFocuAlDFnYfH4Nfs2lEBQMlHNNZLjk82rn1RIILIP3cPN1Nwcy/UFfjKWlOW2FShYxmPn5XB1TvqOwXhvVhTmhtfuFc3LTQors8d+ynTTQdRbftTLYzVtslfePnKfJx3kEbHQz/fkwaTqIFp4krJeKyNGjU7c",
+            "expiration": "Jun 16, 2026, 8:40:58 AM"
+          },
+          "assumedRoleUser": {
+            "assumedRoleId": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2",
+            "arn": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          }
+        }
+      },
+      {
+        "event_id": "a34333fc-a58e-4065-a1cf-f64f7ff2cb62",
+        "event_name": "ListFieldLevelEncryptionProfiles",
+        "event_time": "2026-06-16T02:40:58-05:00",
+        "username": "resource-explorer-2",
+        "event_source": "cloudfront.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "18925d63-43cf-4910-af82-4f4ffecfeaf3",
+        "event_name": "ListStorageLensConfigurations",
+        "event_time": "2026-06-16T00:43:03-05:00",
+        "username": "resource-explorer-2",
+        "event_source": "s3.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "Host": "170304182618.s3-control.us-east-1.amazonaws.com"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "b5d41a46-dcd6-3356-979c-bfc127cbeb48",
+        "event_name": "AssumeRole",
+        "event_time": "2026-06-16T00:43:03-05:00",
+        "username": "Unknown",
+        "event_source": "sts.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [
+          {
+            "resource_type": "AWS::IAM::AccessKey",
+            "resource_name": "ASIASPJXLTFNFYREUTCR"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::IAM::Role",
+            "resource_name": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer"
+          }
+        ],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "roleArn": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer",
+          "roleSessionName": "resource-explorer-2"
+        },
+        "response_elements": {
+          "credentials": {
+            "accessKeyId": "ASIASPJXLTFNFYREUTCR",
+            "sessionToken": "IQoJb3JpZ2luX2VjEKb//////////wEaCXVzLWVhc3QtMSJHMEUCIQD2UUXj3VpGsK8a4xd/j12aJrmABDlolV6b8lINhaemOwIgVLf7uUMezFzinkzXGp9A4itz/Vih+r5G297Xxqycea0q8gIIbxAAGgwxNzAzMDQxODI2MTgiDCgpsP6BSHgKZ0n+hyrPAvfAHHtC0/FkhhjFLtL4xqQyMRTjn2S5mCnMR6RJp0mBoTB2C9O+zYGjKnzQJlub0JJIMSniuq2CMd/6f2L2revqP81lefcKb8yqTBNPh5MKjHxmzWfmv/6Q68O23v3hPonyjl8mn05DWM7ecMPK/l8BwSb7Id2YPzJBX4uExYO5H/bT4a04uuyN6Hc4S9q1sXvXJlt7bq09Ovpodi4ufa3QJ6q8sXhx9qyy0B0uwTYVaADtYYhsOthqeKINPUZzOqIDKEeYHZY90N4GsFXQ2TgGYOjiG5ofwxmwY6IPuL/NCEPi0cv74Dm5cEz7HUQCna6kx4dhehit0YWdDu5Dewo+IyopTmwwrWfOl/XqothPsi88F8lpDCKwZ+4XyZUAupe+Pm3UkHoIKGis95oTIo7sNMCUCjjqTPBsttDLoGILpX9/gEYCphRQdTLGdDw7MOfEw9EGOr0BKzHfA/SNyC7j0I+vqZz0J/c5T0mNQKZ2W4zouRF9Av3KkUMlMNUjDg+r4CVknlBgF/nu4ye1qv2/v78kxCi1Si2to5eizI77kiZizCZ3bZEWO9T74Zuo308Six3SeaVBvMDVMakvpwtnlDQJwFvVqtWAWDOhol8viHuptPz3LiQPqYZS5kZODo1+GuwsLGrfWlfm/nLvqReSwkC71/Vif/UKwkyzyomwxQlAkJo9wzlih38sUBRy7Kebs7v4",
+            "expiration": "Jun 16, 2026, 6:43:03 AM"
+          },
+          "assumedRoleUser": {
+            "assumedRoleId": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2",
+            "arn": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          }
+        }
+      },
+      {
+        "event_id": "c1783c35-f108-3acb-9916-e914037e503c",
+        "event_name": "AssumeRole",
+        "event_time": "2026-06-15T22:09:49-05:00",
+        "username": "Unknown",
+        "event_source": "sts.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [
+          {
+            "resource_type": "AWS::IAM::AccessKey",
+            "resource_name": "ASIASPJXLTFNKZKPJ7JC"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::IAM::Role",
+            "resource_name": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer"
+          }
+        ],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "roleArn": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer",
+          "roleSessionName": "resource-explorer-2"
+        },
+        "response_elements": {
+          "credentials": {
+            "accessKeyId": "ASIASPJXLTFNKZKPJ7JC",
+            "sessionToken": "IQoJb3JpZ2luX2VjEKT//////////wEaCXVzLWVhc3QtMSJIMEYCIQCaCsxrb4zQy9laX0tP3jtN45D+5u+i5jhTV0Zw2naHdgIhAJCU61rj60sO8GOA+qHHP9qCFA1sWNnIep1ZPfzU5fYOKvICCGwQABoMMTcwMzA0MTgyNjE4IgyvSxnoQH1Yxkwl7OwqzwLH1Zfj2MhbaB4SavnnI5NyAdLzobTERVZmQxIcgPsCM9TALG+dJdm9bOJ0fkMiQ8U96eaSW5r372e/krzRQpZriOhJ68yHfEIwYZk0aCXWFZ84RVgVrXc9gifoCOZ2ZFEjgEvYVVhH/QvJQYfv1KtuWKebdV6DNA1K358iBzCyxnp+tWB5stoLbqJ930227iVjXcVrFcuYfMD5YEpcQvOwMz2CYZBUbDGVO1YfizCQDCndroLBFJwbmm6DV7Cf2gYBLGjnJI87tv0tlUVTz1BJQ+DM11RdA3ot/Kp5rgQQWc9ImmD+WWGp1PPi8FpDMqU1mj20Qm1k6MTXkzI1QAoF167m2n0WJa4D+t3mMJjcGVoHqWeUVPZf/ezBdlVLCOsFhO6aNovPXXigcC6IVKpyWUzPjwEu4BHx/OjUdsBcse5d8ezHgeF3LBTr2cmEpjD9/MLRBjq8AV9z43sOdKkYag9TgT6mBg1qPtgrly+x0+OX15YKB1arxgJ3IAGU9LvInsxLl/+kO2daRKtb3YAsIf1jpBWO+t+L9I+hki6DtcNfbRePhqKX0rsHRWgZM/3JyQ4R77PFiOIsqQLy/29wiMoQAuQZ161LldLtK2RxJPfQ90q+1EHhp0n/5VkeX/luJpKMJ3T/29OFp7GHfmz2nYOdd1rjOLViz+Aq0j+ZI6Sx2ADhHiTy2l1SaDGbo1icR1Rd",
+            "expiration": "Jun 16, 2026, 4:09:49 AM"
+          },
+          "assumedRoleUser": {
+            "assumedRoleId": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2",
+            "arn": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          }
+        }
+      },
+      {
+        "event_id": "f333fe1d-e9e7-48a3-9c27-9905f52d6c11",
+        "event_name": "ListForecastExportJobs",
+        "event_time": "2026-06-15T22:09:49-05:00",
+        "username": "resource-explorer-2",
+        "event_source": "forecast.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "cc220760-bcb2-4fdd-bf1f-8acce66af65a",
+        "event_name": "DescribeSecurityGroupRules",
+        "event_time": "2026-06-15T21:07:25-05:00",
+        "username": "resource-explorer-2",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "DescribeSecurityGroupRulesRequest": {
+            "NextToken": "eyJ2IjoiMSIsInMiOjEsImMiOiJ0MkR1ZUJoVFI5SGNxTUZITUxSYkFqWGx3LVE5REwzUGdqZ2M0S0VCd1UwSVlGOWw4UXBUN0hKeEJPNDlmUHNKSWo1S3VIaVhENG45bzJaMzNzMERvajBCb3lJaHl5S25Oa3Z1Z1hrbS1sYWpZd1MtNHVmVmRreWtZeGxTRDh5bkdtM2JYRy1jd2FDalI1M0ZuTXBZWlROR1kyNjktdFhaX2NucjFaY1ZIZjFUY3dyRUJqdUdqd1RHUEliQWxfb0R3RVh2MUF3cXNZSzFMNGVxQVJpSGdiUDBsWWhHeHZGV0lmOWpwWWtUTXlTaTN1ZEpURFJ5ZWdoZjZXeEYyX0liUGJPcWc3QlJ6ZGdVS00tQWZjdW8yNjhXdzNXbW45aEhJdmVXUTNUWVlLYkFoMEtnUXZ3X1BidndsNWp5TWlfV19fZk5vOS1IM0l4Nnc5bWxGaTZjcEIxcWRGMGM1ZngwbFEifQ=="
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "600685eb-ad26-4010-a4aa-c75bc052df9d",
+        "event_name": "DescribeSecurityGroupRules",
+        "event_time": "2026-06-15T21:07:24-05:00",
+        "username": "resource-explorer-2",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "DescribeSecurityGroupRulesRequest": {
+            "NextToken": "eyJ2IjoiMSIsInMiOjEsImMiOiIxc0FiNlBNUTM2QjE3SnZpMGJFSmlSazY4aXRDOVRJNmFLVk9pOXN5THN0Z1ZER194YTRmU0dqYmFtSDhjTlU3dXJUTFBPUUZ5ZnZMNXRjNXotSXJIWkFWWHRrTF85cTJCZGNjbzYxc1F0ZmwzNkRsdFNxYXlkcDMwMWs4UEQtaGtOZm8xVHJkNV9ac0lhVHlqQ0NoOVFXTTFvb3Y1RThaNkVsTDVwdFpSRmlPdXB5Ym1pMlVkRlEtTXBWNnhQNzBCVi1sMEhhWXhnS1hfV3hkTGdWS2dpaVpMVU0wMENrdFlSUDI4RVZnUTF6RGZOekdwekVOcjVULVA2d1FjZWFZUTZOQnhZdEQzQzBXR2JXR2VaVHg2a3F5VkNqTVpIUFgyVkc0Z1VaS3A0WFF0azBVbU5oTVJfcDhkUnpqb2dqdnVMeWZkdVJfQ0M5UFFaSzI4Zk5nRldZUlM5RXdocEhLdk1FIn0="
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "aa159370-0908-4ef4-b8a8-28e0bdfe3638",
+        "event_name": "DescribeSecurityGroupRules",
+        "event_time": "2026-06-15T21:07:24-05:00",
+        "username": "resource-explorer-2",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "DescribeSecurityGroupRulesRequest": ""
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "cbb767be-66f2-48c0-b423-003c5ba5c7e5",
+        "event_name": "DescribeSecurityGroupRules",
+        "event_time": "2026-06-15T21:07:24-05:00",
+        "username": "resource-explorer-2",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "DescribeSecurityGroupRulesRequest": {
+            "NextToken": "eyJ2IjoiMSIsInMiOjEsImMiOiIzTVp3amI4YmM0MW50TFl5LXR6cFk5MTUwbmVlX0F1RFE1cnJtZU1mTGxjODRVWFEyVUlmYmE1MFRuYjFvRGZrOUEzdG9OVGVBakVGWUJST0lMZ0xyTnZ3dExqdjZ0ZU84TEgycl9UbTRzTEs0eUZHcDJmNHBhR29Xb21vVXNBTXRPd3JtN3ltYXVEN2R6dm5nT2NNb0I5cWZFUnhYTklWQWlpT2xPemc2WFMyRGlyTnpDT3M4emEyellwMlI0cjJlbjZybmdaNGRwZnZVNlRDaDExOTN4OURTYnZKWUlpZ0JvNzdoTGVoSGhXQ2NKQXV5azlZanl2QXltZV91SWVEVlB2NFFRZmhQa2kxaU41NU5ZakJTdDBEeEZQSFVyM1VFSmxJdWZpbmlLemo3ZG9xcmRQamFkVTVIclJ1SGFVVVlCOC1CSUp6R3VRV1ZWbnFjdnNDdTB1Vk1zcDBCaFRPNVdybGt3V1ZsdmNDRXBUUVNNVVozTlc5T3BCOHBvWFd6cUhJZGZuVHNheXBhN05jenV3dVRzLU5HU2RoTTAxVTVyczBMUGp3RnAxUDhtMjRrUSJ9"
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "e8d6a81a-cdae-43fb-aaae-b9a96374ef3a",
+        "event_name": "DescribeSecurityGroupRules",
+        "event_time": "2026-06-15T21:07:24-05:00",
+        "username": "resource-explorer-2",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "DescribeSecurityGroupRulesRequest": {
+            "NextToken": "eyJ2IjoiMSIsInMiOjEsImMiOiJORTgybUFFRUhyQVBBV0k0dWQ5Q1RRSTY3dzRwZ0RjQzVwcWRlN1FScm1CSlFScm83eXk0eTItX0g2WVJET29KOEpoQ2t0cWNhVHhVUWtqUktKT3hyZ0JkNXBQeVVuY2dfdWszdDdIQWx5YWRsekZ6R1Z0cXc0aVd4M3Y5Y3pmcnJ1SjdzNkx3dlNybWRhczdiQ2Fwa0FFUTBJRlFESU5GSVNuVDdEbUxDQVR5UUFmSHRCMlR1YUFhaDU1ZU15Y0txejF3aGhpZEQ4LUxpUHUxaWY0TDQtYnBQcEZUcXgySkMzRG5IQnE1RzlpU0FyckxCeUpId19uUjdRVWZtd2xyMG9Pa2ZzR2pLSnhkdDhpQWxYN3EzTG5fRUh4YjFuTFpLUlNRLTY0S0g4b2RUaWtKNTdvMHU1bDljdjJBM0JfQ0lodzJVd1ZPSUtrUF96dUZvdWkxQmtEQk9hMlJ4VWMtU2U2X3J4T3RsVGdtcThFMzRyb1hCUjF6Z1pTZ3pCWWNQaFJob3pxV05ER0hPZ2tIenRkS3NNWVhxSDNxNDFtNGs3anYifQ=="
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "4c30e08a-6e96-3c5b-84b0-4f3529505d8d",
+        "event_name": "AssumeRole",
+        "event_time": "2026-06-15T21:07:23-05:00",
+        "username": "Unknown",
+        "event_source": "sts.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [
+          {
+            "resource_type": "AWS::IAM::AccessKey",
+            "resource_name": "ASIASPJXLTFNC7E7WURS"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::IAM::Role",
+            "resource_name": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer"
+          }
+        ],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "roleArn": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer",
+          "roleSessionName": "resource-explorer-2"
+        },
+        "response_elements": {
+          "credentials": {
+            "accessKeyId": "ASIASPJXLTFNC7E7WURS",
+            "sessionToken": "IQoJb3JpZ2luX2VjEKP//////////wEaCXVzLWVhc3QtMSJHMEUCIF72eDvaopvJ+0Fj8B6swBfpY2VYjanSdTZQL3NLgHEoAiEAmBBtbnitU9cUPtUi4LlYM2aPL+pW452VYN2m+bo/mcYq8gIIaxAAGgwxNzAzMDQxODI2MTgiDGo51wokGyTC05VuNyrPAg5TcnzmA2K3gOvHBE8jv4aKmwKrrKnC9F26dCQHErP9Fcjo8ugYPgGTHRt71EbMuVOOMSfGlRoDkHZljSuVOkQUFxpt6RLinvi84QlMBGyViYYf8BILC3fZorDN56LvHqpkSqLyI2dY7VC3o2c/se3fOMSWc7s6ySjgRvU5+Cxg9Incpf57HhSJKNl8oFQdZJbkV2F+LtZdzb37x1hddMYss2o9qmuWUinckbxmb47KH7atyHDVnDKooWvsjV9MAjrUVHy1+noJf8LraP1uWZu3wkBVeGK2kkbNRF51pzGjBDT3Yd3Fl1bC9M2n13jqjRLbYfjpZRIbosTkNE6N0x8vn+WT3NecEH2Ye3ZP6qEA9dtYq2zruMJ1b4jkrRHTYkBEthrUhk14LztgSAsaAOWJq199rPa5VGHBwLu4fLM8CFEJfBJwjOsYUWMnbbhtMNvfwtEGOr0BpdhsENU4dLshJQLl0TVhvZcrzYDDst0vJmHmAXuO4GZ05UlWuoE8EAPbCr954XYnSfWs71oCX2DvDFZiu7iPGIwX2c7tTta28KpmmOIjbJmMiVGenubOubQBGTSPPPHBYBRQ8O+fTaMIZhb8z/29M5s4JiZv/7VlP2Jqdq9wcqGMHsMktGWM+JCo1W7Bl29NXBXSN/nJY952a7OGq1Cea8N9sxpVnd4CNbWRoj9ix43WJ6TYBBp36N7ACcBJ",
+            "expiration": "Jun 16, 2026, 3:07:23 AM"
+          },
+          "assumedRoleUser": {
+            "assumedRoleId": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2",
+            "arn": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          }
+        }
+      },
+      {
+        "event_id": "4262eb11-f6fd-3eb1-b8d4-eca8fa646d62",
+        "event_name": "AssumeRole",
+        "event_time": "2026-06-15T19:11:36-05:00",
+        "username": "Unknown",
+        "event_source": "sts.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [
+          {
+            "resource_type": "AWS::IAM::AccessKey",
+            "resource_name": "ASIASPJXLTFNLZ6JIRFF"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::IAM::Role",
+            "resource_name": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer"
+          }
+        ],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "roleArn": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer",
+          "roleSessionName": "resource-explorer-2"
+        },
+        "response_elements": {
+          "credentials": {
+            "accessKeyId": "ASIASPJXLTFNLZ6JIRFF",
+            "sessionToken": "IQoJb3JpZ2luX2VjEKH//////////wEaCXVzLWVhc3QtMSJGMEQCIDa4mhYTvWk2S+ht7XfZ+p0bDjNTh8t8WtS75VyxH0gYAiBJjrSmsiEf1Yoy8dgqbBMEl1yngpb3Ua39ciCNsyhccSryAghpEAAaDDE3MDMwNDE4MjYxOCIM+XwtC38ZFUjIYJW+Ks8Ca2T53UbgFq4z+w46YbaO7gf34ZMms4M965y3nOORGhfAo4FOyLFHlzWmJiCdaGJ+jLO52sGLNKbpGjBGghwHA5tfkTT6BJzg9me5gJiIYemNMvO25+FIOYR2ljb+kPLFJ3zKXT9gYdap112uTxayhnmlHc/LpG4V10tfUB1aABPVtkgl1kxaetrY8vhL+niV+RfTLE0Rfpf67xlpuSv/LSZUBGwFEICdNxpDoj9sgB1uK6Sz3yCgtUHqCfM30QwsBDs2vQLiMTKqabhbmtRAkPemGPhdYsKnz1v/pxZfkEJAS1Te6XFkwOj1VAlA2GNDBRh6HYwNEwJD1KWXkUncnzvTfv8KjNcSEzVQsb85L622C53P/tuGF344d5pRHiLVZNwDiKph58QFhzbbh83VcpAmt69mxP+5aoEj0Kqt5UwdcAn5+deAX5VFvKhPU3EwuKnC0QY6vgG3nbMZdBpfGNp8o6c0zDeysFBnFVq9V9mpCFZsQuJCf3zCo03IBENwFuEkwUzyqWRBTyLXVbJAuFB5hwX5LLjgLrKq+Pr15IDs3ZbrIUHEVM3Um/reGYJP8uGxE5Lj42zu1yfJqPcJxPv1WDKXNukIl+8miegyawijWl/W5l/vBjVzGsOGm+U73nZNZdU4dvRZxS1IeG5A6RDuR8EzqwQy3l8A8+fFCC3ZRg6D+Ub1S1LWZEYsqFyOxmQWGK/7",
+            "expiration": "Jun 16, 2026, 1:11:36 AM"
+          },
+          "assumedRoleUser": {
+            "assumedRoleId": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2",
+            "arn": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          }
+        }
+      },
+      {
+        "event_id": "fe40ccd4-fab3-42db-96f2-8543d8807967",
+        "event_name": "ListWorkflows",
+        "event_time": "2026-06-15T19:11:36-05:00",
+        "username": "resource-explorer-2",
+        "event_source": "transfer.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": 1000
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "c4661fc0-d65b-4992-9b57-91216f8ec082",
+        "event_name": "ListEksAnywhereSubscriptions",
+        "event_time": "2026-06-15T19:11:11-05:00",
+        "username": "resource-explorer-2",
+        "event_source": "eks.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "cf13b792-2a65-321b-b974-458ee93045ec",
+        "event_name": "AssumeRole",
+        "event_time": "2026-06-15T19:11:11-05:00",
+        "username": "Unknown",
+        "event_source": "sts.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [
+          {
+            "resource_type": "AWS::IAM::AccessKey",
+            "resource_name": "ASIASPJXLTFNH43WAJJ7"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::IAM::Role",
+            "resource_name": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer"
+          }
+        ],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "roleArn": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer",
+          "roleSessionName": "resource-explorer-2"
+        },
+        "response_elements": {
+          "credentials": {
+            "accessKeyId": "ASIASPJXLTFNH43WAJJ7",
+            "sessionToken": "IQoJb3JpZ2luX2VjEKH//////////wEaCXVzLWVhc3QtMSJHMEUCIQCsHStuwbTEoLkYFg0vdVOk2iDIet6ek6p8mfnkUl3kFwIgZFWpbWCymLF6qLe4II5VsTzV2cqCqHKemMy64a3hPVAq8gIIaRAAGgwxNzAzMDQxODI2MTgiDNrFaMM2Wbm7hulAoSrPAhnbMwaey9XjIso3Qipbk1eWWB0xqVIz3ImsPsnqDmrNqDWA0w21LzI3SpKSvKyrfjRm7wWLSERvZ7UtX67QUgh0YpgJYFn1lb64F8MUD4KXB6BZ7ZTCniileAGhwZ22OW1VhsGQCo/QHnpczVE4ipqVtU8Tb7QsFGEAi6kTGROedOj4bVTl1lowhIZBL7joeWucYO0fBzV+TKmDw3bQchAyTo5v38BgV0hXH7lAjqslTOYaCqHDh9wt9Nr7E0k1K0eE3/N+XtSxMS4P9xV7xHxMDuQDzOVNYt88ZkghW0UyZzML1Ah1vjQbz6tWkBjzHOesCGOMDWt5sMzum7cXOBJnGsIv9Dz11JPeVt2qUNOcCrZyE5L3JKuj/8vgGWDkzokoZYa97uFyCgT97l+chNM/YQ6DMJS3fVz93GlKW771BbaHYOuu5yQvRJhk4y++MJ+pwtEGOr0BmByk0E14UBYxDpIARDvZvrRtZn7ofzzezI52rgmDMdvcNJbA5nHFh5dRqHuaSHNrHY1exauzej+yU3vfQ7mbUw0ZnwdFFd+n0mNnpNqZ0GoBTPo0wuzSeUaLziy4TuiPe8phJNPp6PCtkqw5GoERRrzcpTiWs6L6YDortKPkfAwa34nPuIBA/yGzsxuFk0+1jHmpD51aa3Q8FnFlgOfivA05n8AGIje+F2FbO+SC95lhKtG4XM791haHEnJL",
+            "expiration": "Jun 16, 2026, 1:11:11 AM"
+          },
+          "assumedRoleUser": {
+            "assumedRoleId": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2",
+            "arn": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          }
+        }
+      },
+      {
+        "event_id": "48e1423e-2e8f-3a07-91bd-623e5444c5af",
+        "event_name": "AssumeRole",
+        "event_time": "2026-06-15T18:37:49-05:00",
+        "username": "Unknown",
+        "event_source": "sts.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [
+          {
+            "resource_type": "AWS::IAM::AccessKey",
+            "resource_name": "ASIASPJXLTFNFXRTRMQK"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::IAM::Role",
+            "resource_name": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer"
+          }
+        ],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "roleArn": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer",
+          "roleSessionName": "resource-explorer-2"
+        },
+        "response_elements": {
+          "credentials": {
+            "accessKeyId": "ASIASPJXLTFNFXRTRMQK",
+            "sessionToken": "IQoJb3JpZ2luX2VjEKD//////////wEaCXVzLWVhc3QtMSJHMEUCIAfagPMp9zTiMAg0X3gK2EnFyFqnjs6cvXQ731OBjB6OAiEAiVkKiKBRuEbPgZKCaAxMDEK2Uy6CFnF4WTrIxg5cLEIq8gIIaRAAGgwxNzAzMDQxODI2MTgiDGaqRHKW3jdl0gsGEyrPAvRCzvRNsRNEJV9M1y7l5jD2T+Ye3VZx5nfjYbdiRU4tEa4y5sAn1TSOPBr7PcAr7gJVbySePHRxLLE2yfcNnam6432NEpa9+tZd49OQAhUa5Vz4zFZxECuuWjtYW9Lerj7bQlApPhJa6h6C6AkqA62Gsyl5ihoKlOaGqk6kJMxq2J+hcfxLbPDkHI7XoB1JfOXszZFXuJ/+pPd/QnsqvL2qn3aXHGeZ9jJXt8UmC4zD0JwGJOLhlW+7dLp1oei3D/7N0cviXP5mswY9+JlADfWtoRj5tpaasp6J6iJ/yWzv4YBG1NAASpG8wOK6vP94a9hep99txc3Dy/y7osheAEYkHzFGy1P2f9vhJqs1Z1gPxTh9RMd4aqCasd2Td3ltfVlOxhn1vOd0zSDg93NF9OhR+kfyaUlOi7fSE7RXPdjnbhnPKBsnPt7vdnvVnh5AMM2ZwtEGOr0B1YyN/ZpskUsdOcfdjFXTCQP1Wud0AL5Utl7paBmMPPSRT1/0ypMlWa18lKYB632aeqBYSyxAZiICqf+SjDRb7/rXMid70c2jIUz/kzAxGPXRhHXDgSMa9Cj5FUoqQ7+77JBVP/oAd5ZkCjsJqUqt7ikkzkGtYVtE22M1b6p5ICS6f2LoAoN3TtBOdbu+Y/U8lVCiWhklT+AdF7+mJPzWaX7d+3FRTQYUayDpklnk9+Fwl3pH+hrQSjypiyVG",
+            "expiration": "Jun 16, 2026, 12:37:49 AM"
+          },
+          "assumedRoleUser": {
+            "assumedRoleId": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2",
+            "arn": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          }
+        }
+      },
+      {
+        "event_id": "93f58e84-1f44-4b93-947f-e8dc2d09c556",
+        "event_name": "ListFlows",
+        "event_time": "2026-06-15T18:37:49-05:00",
+        "username": "resource-explorer-2",
+        "event_source": "bedrock.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": "1"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "04e7e2b5-0f78-4b7a-b84a-a8720f6481e8",
+        "event_name": "ListKeys",
+        "event_time": "2026-06-15T18:25:53-05:00",
+        "username": "resource-explorer-2",
+        "event_source": "kms.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "limit": 1000
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "c1b21b84-6ea4-3047-9b4e-901a2848845f",
+        "event_name": "AssumeRole",
+        "event_time": "2026-06-15T18:25:53-05:00",
+        "username": "Unknown",
+        "event_source": "sts.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [
+          {
+            "resource_type": "AWS::IAM::AccessKey",
+            "resource_name": "ASIASPJXLTFNPXACHGYM"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::IAM::Role",
+            "resource_name": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer"
+          }
+        ],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "roleArn": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer",
+          "roleSessionName": "resource-explorer-2"
+        },
+        "response_elements": {
+          "credentials": {
+            "accessKeyId": "ASIASPJXLTFNPXACHGYM",
+            "sessionToken": "IQoJb3JpZ2luX2VjEKD//////////wEaCXVzLWVhc3QtMSJIMEYCIQC2rcETsbqFi5wtxGZMgs8yMjzY82k4N6wfH+xJXDGVPQIhAL3oT4V0FZgRCT1weNsvFQay5WtG2nJou5RGvQAGuQSFKvICCGkQABoMMTcwMzA0MTgyNjE4IgxSmQHPuBJ4EEPh/dUqzwKnXtyf9+A/xbQnIcrHBrAQi40ALyOLySGxsLxpmNbTnLU42Nxqkzh96NHbYfYY+CN0f70G4GLJqunlwvi/sn6OqiVM136zy47EGOMYlZLSvuInD3F1UfvLkWmNFtBv2u/qKbITiNFzvbiqqJEYAJAxTCGwqrSqND+kj3GJyqX2gjIAuNUAGHVgzBkR0k575h5OeK6P792gpcX53LJNUBmLuDvvBhOm2PqUYTOFFDfv3SuIUDH5rw5R0sQVDLtkMmtLNLhfe+VtUu1W09LW+lTPUfu8YFjlzps90hw5O4Km3+o+VniIHGb4a0A49tRI9LNWOo4NP0+6zNkpOAZyN73hAkmHnB0kDjXvkYqhG1VzQ2ZOwy6syUMLzVrx3GwpkQ3VI2S/x3NksVvPLjWAR0Q4Nr/rcqsWPGf/AWR+0Sg/SbhFLpTEBoE3P9DygSsfWTCBlMLRBjq8Af1oRr09tMfE8VEE2NBTyucRfoiGe9Y/Q2TNmzh1/6AiU0n8Bz2nRRL7YB3HTUBG1WNJT0JDYd6PwfdHtjJJDST5eRTeFZuDuy/nSFYp49ZDMxzDYQZaXmU8eBtFqSSFWxnBGmaHlVSdr1XPgG+uoAfTuq2P9oxCJ/cYbTRrrHxTMRruAPQqworOkjzPYxReRz47h/rx7F0Mhy+3zrUtRvRUxGjPNi/cKsqHiGtYbjLxKnrz1rLabXLHQymj",
+            "expiration": "Jun 16, 2026, 12:25:53 AM"
+          },
+          "assumedRoleUser": {
+            "assumedRoleId": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2",
+            "arn": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          }
+        }
+      },
+      {
+        "event_id": "da44811f-3bfb-4fb5-a0ee-182f7377f5a6",
+        "event_name": "DescribeSubnets",
+        "event_time": "2026-06-15T17:38:28-05:00",
+        "username": "resource-explorer-2",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": 1000,
+          "subnetSet": {},
+          "filterSet": {}
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "e9bd14e1-6596-3c0f-935e-c4eb8104c77f",
+        "event_name": "AssumeRole",
+        "event_time": "2026-06-15T17:38:28-05:00",
+        "username": "Unknown",
+        "event_source": "sts.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [
+          {
+            "resource_type": "AWS::IAM::AccessKey",
+            "resource_name": "ASIASPJXLTFNHJRGB6YZ"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::IAM::Role",
+            "resource_name": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer"
+          }
+        ],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "roleArn": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer",
+          "roleSessionName": "resource-explorer-2"
+        },
+        "response_elements": {
+          "credentials": {
+            "accessKeyId": "ASIASPJXLTFNHJRGB6YZ",
+            "sessionToken": "IQoJb3JpZ2luX2VjEJ///////////wEaCXVzLWVhc3QtMSJHMEUCIH4ctyPCgSwzQeT8/Bp6ll3ODlW3g7c6eJxS/xGB+WD6AiEA+iockiDlopjwm0m1RTHaf11ji5/HgvYlnyofYx4BsZsq8gIIaBAAGgwxNzAzMDQxODI2MTgiDPh8ZvufKgZ6f2F8ESrPAo5aha/YXa2MFe6uhxxIK9k2XdapGyjL3TV9MMXTgLiXlW9exqnOAZI5j5w19EKAVp6PZ3Oq8uJkf3dAgYePWasj9YZd0BKu4arzR+zvgdMmSxQdrfiszWDWuQ3kgSBQbSdCMn3feZu1C+koVacS61jxGiOjdbNiE+9n8NNLxx4+9W7pKZY3iJktZDk8lA9wqzlQy0MBMRy8Y32UScwIyiz+kDOolQEXA8dnk5oQ3OT48FmCl8D3PbaSNyVqEDRHhuH3seHE6zTql5isZTUadNN+BKkn5/gm4vA52R4qRQatYuGwzzOy8Yn0ugJ/o+6aVjAkHiYouqcGnCWx+LGUbHSeqyX9c3WxLtn/gZbqGTODd74MP2hPVrOl7m6ipIL38faXqrQu1G+C0b7SuyxupW3I3ATKhz9+JelJgju1TAVNDOD68iL7tldKD7QUATF+MOT9wdEGOr0Bsjurvpped+3V26X/CSGhWJ5yDtiaE1x+8X+bz92DwT6h3PRC/+Kxg5e6tt/n0Ju2ywsb8+UDvawTXND48TO8qtnkSa/cQRTbiHtZJhwXwNV5wowd+UE4Wb7kwWjqqI7+Uaw2U3T85kINGbljnTxquVlFzNakeLp7C612n8Z3kYWKfJbup21OWnUMfJakMZ6Wvd0qVUBtiDvfIW0WDBy1ktbeurZpADsLYCW4lZQHpDsUH/bSK8G1m+IZ6MYD",
+            "expiration": "Jun 15, 2026, 11:38:28 PM"
+          },
+          "assumedRoleUser": {
+            "assumedRoleId": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2",
+            "arn": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          }
+        }
+      },
+      {
+        "event_id": "4fec7dd8-d92e-3372-aa81-8d86e395ad23",
+        "event_name": "AssumeRole",
+        "event_time": "2026-06-15T14:25:25-05:00",
+        "username": "Unknown",
+        "event_source": "sts.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [
+          {
+            "resource_type": "AWS::IAM::AccessKey",
+            "resource_name": "ASIASPJXLTFNO5CENIMP"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::IAM::Role",
+            "resource_name": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer"
+          }
+        ],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "roleArn": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer",
+          "roleSessionName": "resource-explorer-2"
+        },
+        "response_elements": {
+          "credentials": {
+            "accessKeyId": "ASIASPJXLTFNO5CENIMP",
+            "sessionToken": "IQoJb3JpZ2luX2VjEJz//////////wEaCXVzLWVhc3QtMSJHMEUCIQDmYKoOPGuqoKKEbyZOjTdCp1aZifi8OV8ktaxSMg8zQAIgMJfl+C2DlDlsdB2D6GpfOdohBDxWt/Abp7FAVVlQcV0q8gIIZRAAGgwxNzAzMDQxODI2MTgiDGPW9R//ehFuR9fqAirPAqKMUqnKk4nvKAt2DWsmi9WLAN3uPzCvo9Rn50x4Vj7DLqU/rjyEPy1pUx6F9RO7+iVo3oU2fQgOoMabjxHTA5JuGvuxNdF+zIWdY8j4wnBICuD/+yTlPUWIVmvC2S+z3+vPsxVG2Z/lQwgqcWdNFaJVIPbAv5Vdv8roGQmM3/G0r4p7HHSIoXNoR5WTp9mAdLog6mk7bjAmMoNpA3QP2TGijgXNQ4CCoc105Fv+iLltiIbIo/3iqDJ2dufxgK6Nm/tQK+g1MU9cRLgDZNt/vXdQNfc8AEXNAJxFspJoomI/c+eLhfRBSgxZ+B73Jatwmv02jLxd3xdvyIQ6evS2MFCu/rCYvKvJ1A4d96qWNVrU8Qv89iUgudMhd4ulekKPfyAkPRV3ege0dFp+OpuQq8VnEWCVFkHNQpaE3HHN85riVUVaYEmfe8tpTYGizTbhMKWjwdEGOr0BWaEgwQjiSbNmLlLR0m3YkSIkGw4sR/eLrFFMw9GqK8tdUM40/Pl6KU7fcMVhn1E20Zzl7YUERsLc1kBMnqqnw/O4xUc7WyeMITc18gvVk4KVFbhfd3Bxg2bPcy3sbbqCgU2SodbzfEKM6ckB5lF7V8I7xjdFMpC/c27QbxFnkia8cHF+RRVaYuMWLU64r/KiInH08+XCintqVmkI4SfPyqDCfjerUGWa2eTfpFXeEU5ec8yLlCmm1Q9Pibv0",
+            "expiration": "Jun 15, 2026, 8:25:25 PM"
+          },
+          "assumedRoleUser": {
+            "assumedRoleId": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2",
+            "arn": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          }
+        }
+      },
+      {
+        "event_id": "ee3e74e9-c04a-40fd-9d29-88d27fc1d826",
+        "event_name": "DescribeUsers",
+        "event_time": "2026-06-15T14:25:25-05:00",
+        "username": "resource-explorer-2",
+        "event_source": "elasticache.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "05d641bc-9009-3ee2-b594-e13e2384e856",
+        "event_name": "AssumeRole",
+        "event_time": "2026-06-15T14:23:50-05:00",
+        "username": "Unknown",
+        "event_source": "sts.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [
+          {
+            "resource_type": "AWS::IAM::AccessKey",
+            "resource_name": "ASIASPJXLTFNDBXJ5U2Y"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::IAM::Role",
+            "resource_name": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer"
+          }
+        ],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "roleArn": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer",
+          "roleSessionName": "resource-explorer-2"
+        },
+        "response_elements": {
+          "credentials": {
+            "accessKeyId": "ASIASPJXLTFNDBXJ5U2Y",
+            "sessionToken": "IQoJb3JpZ2luX2VjEJz//////////wEaCXVzLWVhc3QtMSJIMEYCIQD+upYujo1JSYqhHzfZR4PkG4J80Hqs8MjwHqCutQHI3wIhAMyUwA2GWpGveFxzDbeILuSoseOJ2RehpUbLI1qnTraBKvICCGUQABoMMTcwMzA0MTgyNjE4IgwoPObokh57x+DmQIoqzwIpUvpYf88+ArDldPNYPCBvNgYb3xDB71ZOkatRtEoqoAN1cAZEC8BM8Jbrp4h2NYzKa/6gVbWtt0imyTyUD3sSqGUbzOhuUeLiEE1At/5lM2AqYVc9OxX9VJbmTP8Z62mmgFHu011cxi4SjSa6rE7X6hXN0EFlN0eyO4hrfgJT8nvZ+JDyLdOEdmOZrrOdcfjAekdFzZeAPzJ8I0aRS7dnC5nBdpaL2KwBXqx9wp3ZP6EZPNEdk2gj2fPF506T4MxKNL1k5jNp6zSPJO9IHkpzuPe+B9X2KRw3g6hDC/VAgMDWckzVUQcE9E68fIicIdh7wOXttPvp+kz9S6UWQac19J4tTtxKVll5bTEMv1l7sBN51TBeCmDgw39NFMKPR/5+P/q+S2/fqFAfrEQLGiTF8pVoRF/Vi6FMh284up0u1KTeG6QPUHBQ//xwzV1ciDDGosHRBjq8ASw5PcrKykQJzF7zKVTut8U+oYmU1jlBPr35grtsHjHD7xs7U/JqA/Hsr8Z1W4lZQfW9J2rf9MMMlqfr5YWlrDLqL8uNadpFRghrRHSArZNSPijiKxnbGt/xdc4c4od6jSpjs5e7lc1Lkfwy411iGzEvKIpkIB3cuhnnmvf0Sb5AZ9cD/JSjXroh6FeNik/FkBPkPZOeIB4adxrZFSznluvDJcizcolbrS/XYsmidiTAxYN8hXcsGHNFtJh0",
+            "expiration": "Jun 15, 2026, 8:23:50 PM"
+          },
+          "assumedRoleUser": {
+            "assumedRoleId": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2",
+            "arn": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          }
+        }
+      },
+      {
+        "event_id": "da379fe4-754c-4556-8662-df64d638831d",
+        "event_name": "ListAutoScalingConfigurations",
+        "event_time": "2026-06-15T14:23:50-05:00",
+        "username": "resource-explorer-2",
+        "event_source": "apprunner.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "latestOnly": false
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "3c7ef8d8-cfa3-40ac-a3d2-f4b795362985",
+        "event_name": "ListAppInstances",
+        "event_time": "2026-06-15T14:07:15-05:00",
+        "username": "resource-explorer-2",
+        "event_source": "chime.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": 1
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "6a3a2037-05f1-3b7d-9140-a1142ae34ecb",
+        "event_name": "AssumeRole",
+        "event_time": "2026-06-15T14:07:15-05:00",
+        "username": "Unknown",
+        "event_source": "sts.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [
+          {
+            "resource_type": "AWS::IAM::AccessKey",
+            "resource_name": "ASIASPJXLTFNNX534TIW"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::IAM::Role",
+            "resource_name": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer"
+          }
+        ],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "roleArn": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer",
+          "roleSessionName": "resource-explorer-2"
+        },
+        "response_elements": {
+          "credentials": {
+            "accessKeyId": "ASIASPJXLTFNNX534TIW",
+            "sessionToken": "IQoJb3JpZ2luX2VjEJz//////////wEaCXVzLWVhc3QtMSJGMEQCIGcj5Tj6nSU3AZNzGz/BHYCOPjr28Q7YzcbTzQ9+p4oZAiBcP9FO1tp1iepM9/XFCBqTFXQjOlKDmb90GXC+yPPNISryAghkEAAaDDE3MDMwNDE4MjYxOCIMl1lpEN3ku/H4XmK8Ks8CwaZgPCqmyRGq6gMRarsLyA4IJBvOM385W7mszEbDpnFf1papU+CcMfRNavSySDfxKFNxmI2mTiM8v3VKC7ajNfHu2dYnNoqPdtzf1xz+IXI3+wYqAJ2DrZURf0Kpx6AU8WKEO2h56pvwmpamLXB3iyYMV3VmoG2rVMYPyxEOZm2TF8V6wdx20aAvRoC8QTZLUzczx4nt4j0C649FHBdIbX8eGjrOHYTof2AumWmiXOymZWyePTtIEkOg2/y/ftK41vSofPVayS6+BLHpQxPic3gGc+Q7ZtvobynNHJNvDdu3hJPMY2fC5DhhqOcyyXssPnaRVNm3BH78WjhWsuoGdccrOI9v7LznGow5SYZ2YujT7kpwgzYTfZtXA1PC+Cc0jBjlC9cEPO3e9/0XrS3B1NJAaflF79vWB1u7lbf1i3aAUFPiAvt9SEo5XKlhGAUw45rB0QY6vgF/4Ik0ycpA6GP8qphfS0+2aQ3712ZirsNuBp1k6k596gKOEe0XYfTrnrDWxvdSCqhnedydteqOUcRaSIF1gZZKDwzoW9y+GVGccI/wqACw1oHEGeQqAD04iyiBZDDue3G6mWr3+U3m9z1rE9xpjFXbwdKyN50TaPP6HJmg8VCFOjFjMuFT6VwChyDMexrNAcP6oQQoBVwfnseshiCAjEjGX/eYV4xiJ+5RESSxfilqudibKOuVHYxfwxPnoBS0",
+            "expiration": "Jun 15, 2026, 8:07:15 PM"
+          },
+          "assumedRoleUser": {
+            "assumedRoleId": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2",
+            "arn": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          }
+        }
+      },
+      {
+        "event_id": "761385fa-806f-3680-9003-74319a388e3e",
+        "event_name": "AssumeRole",
+        "event_time": "2026-06-15T12:59:51-05:00",
+        "username": "Unknown",
+        "event_source": "sts.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [
+          {
+            "resource_type": "AWS::IAM::AccessKey",
+            "resource_name": "ASIASPJXLTFNJ4JVO2AP"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::IAM::Role",
+            "resource_name": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer"
+          }
+        ],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "roleArn": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer",
+          "roleSessionName": "resource-explorer-2"
+        },
+        "response_elements": {
+          "credentials": {
+            "accessKeyId": "ASIASPJXLTFNJ4JVO2AP",
+            "sessionToken": "IQoJb3JpZ2luX2VjEJr//////////wEaCXVzLWVhc3QtMSJGMEQCIFnglVXknYz00+CfwgNn795RCksVRpnVPmPHtjD9CHN0AiBe7Eb7NAuCFn5xbGVkwVO7+pRLHKxggJqvKiqrz712zSryAghjEAAaDDE3MDMwNDE4MjYxOCIM1gtjeSnemW+L+Qv3Ks8Ce3amZiUK2v4o4D8QCfwoZIG8IHdukI5Us5ToxVzGVY04yTsEwoKEd9J+uAwI2baR6La1qyvJcDo0AXMWwzVWByImTR7JHtWCkbtzCM2tCgVp7BThsv3nK/WkPxYybKE+XID8SEt2Wg1qFLM8ixumiixuVepstYMUPIQNHRrjYOFa01MWKwgS43aXnE2EGavCEqP/wqO5nt5Vt8vdHUccEZ3npTCT01wr6LmefH7i/vCa/lg8bUqPzyZ2TTkhjmgXFpjjMkDcVUKvrFGdZVur+mYTXhnpdEawcaibqMQ6DNYtQQJwRFiv/GcFy2QZkQYq4lQtsvale4f3R4/MT+MCvOJy2JOkL3IvUEKbD79/Wh0BaY6ws+bExa+4rJfv8mMjVq2Fs3pLb0qCObqtpgSxteEHqkJ/IzaY6Ny9vqAxysL3GxH9QpL9QpMkYegqLPswl/vA0QY6vgGtOELLI4yZbOldEP5WTA3Z5gF/UE/rJ4nG+i4akIwPIygu681ZQ83lXryPYzPmLjcPqGlshoql6Sb73OeOpmlVt1uwuQ+Y7o/u0kaRnWYbnkJOULN7tDH9VlIG8g2Z/gkFhCu/f5dipIaC7jbeqQXfPcyHmft/R/LOB+AqRCBknQplD5ZVVV5Fl0whDsuM04bhhN2IUHi1KoVDkjAf8WaXaw4u1d6BeX2Da0GUwL2x9mHuOLG4pjGtQEK2KAKH",
+            "expiration": "Jun 15, 2026, 6:59:51 PM"
+          },
+          "assumedRoleUser": {
+            "assumedRoleId": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2",
+            "arn": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          }
+        }
+      },
+      {
+        "event_id": "c3f4e70b-ba5e-46aa-bf31-3009d52cd452",
+        "event_name": "ListPlaybackKeyPairs",
+        "event_time": "2026-06-15T12:59:51-05:00",
+        "username": "resource-explorer-2",
+        "event_source": "ivs.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "4d39d81c-faf2-36d0-9960-d88634557dd8",
+        "event_name": "AssumeRole",
+        "event_time": "2026-06-15T12:41:05-05:00",
+        "username": "Unknown",
+        "event_source": "sts.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [
+          {
+            "resource_type": "AWS::IAM::AccessKey",
+            "resource_name": "ASIASPJXLTFNPBKPW4Q6"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::IAM::Role",
+            "resource_name": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer"
+          }
+        ],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "roleArn": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer",
+          "roleSessionName": "resource-explorer-2"
+        },
+        "response_elements": {
+          "credentials": {
+            "accessKeyId": "ASIASPJXLTFNPBKPW4Q6",
+            "sessionToken": "IQoJb3JpZ2luX2VjEJr//////////wEaCXVzLWVhc3QtMSJGMEQCIF3PL8rde6qXfArsIGiiuM0SGdN6Bw297hR+MkTCn5P3AiBaLjJgZYueJK+n3BsYcSf+KKzcea37mMSAEH0bfTNDESryAghjEAAaDDE3MDMwNDE4MjYxOCIMcLdHJqx/ZUDgNOIKKs8CUMBAbzJifNruQehAIrLd/1Yxq1ZLC/Y2AiSgtcOh9YDgpnP3vlbOjPFpNEc3RW+gEfogOVD586hn25R+VmzBYjwL/4R1h1zqONjHRgzZEwEShaDSy9hRIsfRhRjBcA2N69VFqt6rwiHnCNyRNZbqke61P8XLgde4t8QwDVKNzk/lzKvkwxY75p+Z+9iN3ui6LAgtG4pvp/J2NDSfntp8dAtzHp1Lr2wOzDpAmbZOqOWHb/p5m1z3wWfYQxUbEy+ehnuRU3gzcBca6rdrCprni6BtniZBLzuZ1KJ8DJpmQkaIIcXwd35i8R/mIR0Y7h+lF2PWKcKT55z1WHd+lD2ScDU49gDrh5/YKqCUj5mGjw11uFtzmX9/zwOA95NZ19RLxvImkymxhhCQGL7L0P80Z99IJZgczeEizZz176L5qnn99nQIH95Hn+fLJ9nDsgYwsfLA0QY6vgEB52il6eqjaytoOlPBO/XiZkrtu1VWjgNR/kM10NQvrnWyIqo5BwNoW7NQFdBjwSiQbtxyOTDA9A19rp38OvllDWAPaTxnNHrXU8B57Dv94004F2rHEqe1x99ef/Qht6KARMqkRUVnQZwK7yMMevc78aPbTEyIhC++xOaOkFpBrjA7tQBtS+oUzHnJCmWM/PGiKuR5qUHDhnATScOxzrs5ffFdlsl9ZB4Jbo8t3ygOnSayO2kgrbL4kutXnkbI",
+            "expiration": "Jun 15, 2026, 6:41:05 PM"
+          },
+          "assumedRoleUser": {
+            "assumedRoleId": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2",
+            "arn": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          }
+        }
+      },
+      {
+        "event_id": "cda880a9-529f-4475-a027-3002cc7999e2",
+        "event_name": "GetDatabases",
+        "event_time": "2026-06-15T12:41:05-05:00",
+        "username": "resource-explorer-2",
+        "event_source": "glue.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "attributesToGet": [
+            "NAME"
+          ]
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "eb7c78a5-db7a-4307-bdfc-b080f2cf8304",
+        "event_name": "ListManagedNotificationEvents",
+        "event_time": "2026-06-15T12:34:43-05:00",
+        "username": "root",
+        "event_source": "notifications.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": "100",
+          "locale": "en_US"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "54fb723c-540b-4cbc-8d3c-2d85f5481a2c",
+        "event_name": "ListManagedNotificationEvents",
+        "event_time": "2026-06-15T12:30:43-05:00",
+        "username": "root",
+        "event_source": "notifications.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": "100",
+          "locale": "en_US"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "f74ac540-a119-4846-9918-f41d14160f3b",
+        "event_name": "ListManagedNotificationEvents",
+        "event_time": "2026-06-15T12:26:43-05:00",
+        "username": "root",
+        "event_source": "notifications.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": "100",
+          "locale": "en_US"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "f5deedda-fd4e-4567-bc42-5101983892d5",
+        "event_name": "ListManagedNotificationEvents",
+        "event_time": "2026-06-15T12:22:43-05:00",
+        "username": "root",
+        "event_source": "notifications.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": "100",
+          "locale": "en_US"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "397b60be-582f-46a0-b5b5-ea7de0ad0fb5",
+        "event_name": "ListManagedNotificationEvents",
+        "event_time": "2026-06-15T12:18:44-05:00",
+        "username": "root",
+        "event_source": "notifications.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": "100",
+          "locale": "en_US"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "3e30aa81-ddf0-4bab-99b0-f5679be15d2e",
+        "event_name": "ListManagedNotificationEvents",
+        "event_time": "2026-06-15T12:14:43-05:00",
+        "username": "root",
+        "event_source": "notifications.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": "100",
+          "locale": "en_US"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "a4829fba-ced7-4d19-a84f-8358cdb09e49",
+        "event_name": "DescribeLogGroups",
+        "event_time": "2026-06-15T12:14:09-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "limit": 50
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "735a02c8-c8bf-491a-ada5-e79542b771d0",
+        "event_name": "DescribeLogGroups",
+        "event_time": "2026-06-15T12:14:07-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "limit": 50
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "32a8a2f2-3ab0-4d91-879a-28cae9914dc9",
+        "event_name": "DescribeLogGroups",
+        "event_time": "2026-06-15T12:14:05-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "limit": 50
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "3b6cd923-3d94-4e53-81d0-de6b376c0e64",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:14:04-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "lookupAttributes": [
+            {
+              "attributeKey": "EventName",
+              "attributeValue": "TerminateInstances"
+            }
+          ],
+          "startTime": "2026-03-17T17:13:57Z",
+          "endTime": "2026-06-15T17:13:57Z",
+          "maxResults": 50
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "4e1f2be7-62b9-4184-b62d-244e0f8e7225",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:14:04-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "lookupAttributes": [
+            {
+              "attributeKey": "EventName",
+              "attributeValue": "StopInstances"
+            }
+          ],
+          "startTime": "2026-03-17T17:13:57Z",
+          "endTime": "2026-06-15T17:13:57Z",
+          "maxResults": 50
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "55f4039b-05f4-45f0-a16c-1e7616bfca49",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:14:04-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "lookupAttributes": [
+            {
+              "attributeKey": "EventName",
+              "attributeValue": "RebootInstances"
+            }
+          ],
+          "startTime": "2026-03-17T17:13:57Z",
+          "endTime": "2026-06-15T17:13:57Z",
+          "maxResults": 50
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "ba721a2b-12ef-4273-b974-7df10054932c",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:14:04-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "lookupAttributes": [
+            {
+              "attributeKey": "EventName",
+              "attributeValue": "RunInstances"
+            }
+          ],
+          "startTime": "2026-03-17T17:13:57Z",
+          "endTime": "2026-06-15T17:13:57Z",
+          "maxResults": 50
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "ceac449e-477f-4ab9-a7fb-dc004aa71090",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:14:04-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "lookupAttributes": [
+            {
+              "attributeKey": "EventName",
+              "attributeValue": "StartInstances"
+            }
+          ],
+          "startTime": "2026-03-17T17:13:57Z",
+          "endTime": "2026-06-15T17:13:57Z",
+          "maxResults": 50
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "095c10ae-91ad-4bb6-9cba-07a9d1f94e4a",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:14:03-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T17:13:57Z",
+          "endTime": "2026-06-15T17:13:57Z",
+          "maxResults": 50,
+          "nextToken": "syZeKDmax2cG/nyeICajK8FYwvxl6ayocMfw4e5a+kowKITZXOJ7qIRFFaS73V68"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "24fac468-4d4d-46f3-9dab-2ed90db2e847",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:14:03-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T17:13:57Z",
+          "endTime": "2026-06-15T17:13:57Z",
+          "maxResults": 50,
+          "nextToken": "uDbrEctlNgqNIpBKs8ZuBXVCb5cuJP9oW7rvz/NLKKFshtw6I3RDUomXfbAJFEap"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "2de7a0d2-87a5-4760-9979-ed6d693ae155",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:14:03-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T17:13:57Z",
+          "endTime": "2026-06-15T17:13:57Z",
+          "maxResults": 50,
+          "nextToken": "7PeQH/lnBsad6oK13BWAFbI+dUT/EXqW2x7gEPbk1X/Uj3e6iHUz3mRIv3Q34/1V"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "4bc8ab53-7428-49b9-9bd4-a748f722093f",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:14:03-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T17:13:57Z",
+          "endTime": "2026-06-15T17:13:57Z",
+          "maxResults": 50,
+          "nextToken": "zsa65c4/jFMY+9a1sIQBi0bb5zAydLXBJrYvrLY9fzhziNvtEz+1h8qsgLZGXb7q"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "5f3a385d-8903-4d2b-8f09-727b3f7c1a0d",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:14:03-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T17:13:57Z",
+          "endTime": "2026-06-15T17:13:57Z",
+          "maxResults": 50,
+          "nextToken": "fONbgQn8HY5Wi3FBVLfFFLM//W7MrPF57beCUzIBNGE0sr0yjmifHP7M93eVdP3g"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "c1abf1dd-9665-4643-ba7f-502de2af919c",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:14:03-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T17:13:57Z",
+          "endTime": "2026-06-15T17:13:57Z",
+          "maxResults": 50,
+          "nextToken": "Le4NWmECFs867xWixwodKAcdts/CqOOXhC1QeABRB7IcAJ2WicGbwficcdtbcXU2"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "055c0930-06a3-400f-89e6-62a0cf5a1b46",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:14:02-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T17:13:57Z",
+          "endTime": "2026-06-15T17:13:57Z",
+          "maxResults": 50,
+          "nextToken": "H3Dei8ifx4cP9PlM7ElDAdOnKCXz+LQCKASFMwTurdYdZQbLl34ruGq8Wjvt8gQV"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "131c3fc7-4b92-4a63-94cd-cf3ed42cbec7",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:14:02-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T17:13:57Z",
+          "endTime": "2026-06-15T17:13:57Z",
+          "maxResults": 50
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "7e00902e-3887-4eb9-9697-458a91362337",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:14:02-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T17:13:57Z",
+          "endTime": "2026-06-15T17:13:57Z",
+          "maxResults": 50,
+          "nextToken": "voPlq2cOFc6xKjfn5lsSEzPEPOV7gkgJ6jVo0lqa2vENnSii5hyByKgXrDx4/E7Z"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "8055436d-e9ce-4957-98c7-6d730265b03e",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:14:02-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T17:13:57Z",
+          "endTime": "2026-06-15T17:13:57Z",
+          "maxResults": 50,
+          "nextToken": "GQmXzGBNwtzaamDn9fw/izeaqtoC1K40e9MiXHXFlFA8e3rt74meoiKhhn9qFynV"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "96f4aa51-1ea8-4f1a-976e-3793a22f70d8",
+        "event_name": "DescribeInstances",
+        "event_time": "2026-06-15T12:13:58-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [
+          "i-003242303a22425b7"
+        ],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "instancesSet": {
+            "items": [
+              {
+                "instanceId": "i-003242303a22425b7"
+              }
+            ]
+          },
+          "filterSet": {}
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "bdd6c107-59c4-4ad4-b645-89a0fa38deb3",
+        "event_name": "DescribeLogGroups",
+        "event_time": "2026-06-15T12:13:33-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "limit": 50
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "56c746e1-6415-49f7-9d7a-c65949fb03d3",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:13:32-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "lookupAttributes": [
+            {
+              "attributeKey": "EventName",
+              "attributeValue": "RunInstances"
+            }
+          ],
+          "startTime": "2026-03-17T17:13:24Z",
+          "endTime": "2026-06-15T17:13:24Z",
+          "maxResults": 50
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "8600405d-e35f-43d2-935d-d585ecf50e44",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:13:32-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "lookupAttributes": [
+            {
+              "attributeKey": "EventName",
+              "attributeValue": "StopInstances"
+            }
+          ],
+          "startTime": "2026-03-17T17:13:24Z",
+          "endTime": "2026-06-15T17:13:24Z",
+          "maxResults": 50
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "aee28239-cfaa-4038-bc17-5d9b252fc752",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:13:32-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "lookupAttributes": [
+            {
+              "attributeKey": "EventName",
+              "attributeValue": "StartInstances"
+            }
+          ],
+          "startTime": "2026-03-17T17:13:24Z",
+          "endTime": "2026-06-15T17:13:24Z",
+          "maxResults": 50
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "b41fc533-6a5f-475e-9e4a-df947a351308",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:13:32-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "lookupAttributes": [
+            {
+              "attributeKey": "EventName",
+              "attributeValue": "RebootInstances"
+            }
+          ],
+          "startTime": "2026-03-17T17:13:24Z",
+          "endTime": "2026-06-15T17:13:24Z",
+          "maxResults": 50
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "f84924b5-b97b-450b-bb99-569d70e867ae",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:13:32-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "lookupAttributes": [
+            {
+              "attributeKey": "EventName",
+              "attributeValue": "TerminateInstances"
+            }
+          ],
+          "startTime": "2026-03-17T17:13:24Z",
+          "endTime": "2026-06-15T17:13:24Z",
+          "maxResults": 50
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "0248c2a9-cad2-43e7-818a-569e712c8a58",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:13:31-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T17:13:24Z",
+          "endTime": "2026-06-15T17:13:24Z",
+          "maxResults": 50,
+          "nextToken": "XBZufaiZQq5BTq7MpEYLY/e3lrRWKPSXCKX3kvqVdr+36Vk/iKHkFGaBPzwCSp6G"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "09e91e3a-7a85-4868-b872-a5cf21fe2917",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:13:31-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T17:13:24Z",
+          "endTime": "2026-06-15T17:13:24Z",
+          "maxResults": 50,
+          "nextToken": "7JGFweFTLPvromsVG4udrtA2GYm85++AMR4ct6J/UKgPC6R44JGox/f8Oywbi17X"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "1fc7d0c2-67f1-4e04-a319-522b94a60215",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:13:31-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T17:13:24Z",
+          "endTime": "2026-06-15T17:13:24Z",
+          "maxResults": 50,
+          "nextToken": "r0zVmbFoEWTlZ25iYdXAa3E+GYv4AQjfx078o1BUwaXxb4ORHgUgF1zKr0HWs65r"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "503ce3bd-84f2-4884-9960-b549cd6762e1",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:13:31-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T17:13:24Z",
+          "endTime": "2026-06-15T17:13:24Z",
+          "maxResults": 50,
+          "nextToken": "fWOggbUASVqjDhXtpMpcJYmmmfUl6MV7Ia87vb7yh+nThKIIgUo/CBBme9hGQTuw"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "6fc5f622-0002-463b-9a66-5a591535b599",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:13:31-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T17:13:24Z",
+          "endTime": "2026-06-15T17:13:24Z",
+          "maxResults": 50,
+          "nextToken": "dchRy9J/oCkhjILX5VnqpHNvJVL+AYdaOwAk6pQRE5DXRfNhNwCh7hU9HfnvbfDY"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "09899f19-be74-4bf8-9b52-88fd87aed7eb",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:13:30-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T17:13:24Z",
+          "endTime": "2026-06-15T17:13:24Z",
+          "maxResults": 50,
+          "nextToken": "zOQyxGlRjdS4ZcgLSsu8QXz7htBlYDAFeS/s1kuRCiirkNu2NWB1wWfMKpxW0dG3"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "41b84047-454f-4edf-a1d9-4ce6cae8d915",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:13:30-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T17:13:24Z",
+          "endTime": "2026-06-15T17:13:24Z",
+          "maxResults": 50,
+          "nextToken": "LZhi68fXN8Z/cxeyN/aSAsf3WRbStiaCLZWsaJxEghf7Ic7ux7FYjMKvsZRZ9Brq"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "43d82d35-05c4-4ce9-808d-3e0651fec23e",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:13:30-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T17:13:24Z",
+          "endTime": "2026-06-15T17:13:24Z",
+          "maxResults": 50,
+          "nextToken": "3VTI/FcAsHE9rKUVKysOhr+I5VH3wA+VcSZ6l7rkLPPe0Hi5AgdxMRGxPrC/jDLf"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "ed31ed3d-335b-4ee9-b14a-413e1e276318",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:13:30-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T17:13:24Z",
+          "endTime": "2026-06-15T17:13:24Z",
+          "maxResults": 50,
+          "nextToken": "SYse3vXR8hxWywbWw2lILG6UtlnCNYRww6+322lrgs0d3IoHCTHrLL98pdeFuCzV"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "dbe1eb1b-b99b-4862-9e73-549f57faa73b",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:13:29-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T17:13:24Z",
+          "endTime": "2026-06-15T17:13:24Z",
+          "maxResults": 50
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "d9085cb5-38ca-4409-901a-9e3ad5a800bf",
+        "event_name": "DescribeInstances",
+        "event_time": "2026-06-15T12:13:26-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [
+          "i-003242303a22425b7"
+        ],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "instancesSet": {
+            "items": [
+              {
+                "instanceId": "i-003242303a22425b7"
+              }
+            ]
+          },
+          "filterSet": {}
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "87fa2b43-d81b-4f06-b481-76ba3fab3efb",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:12:57-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "lookupAttributes": [
+            {
+              "attributeKey": "EventName",
+              "attributeValue": "RebootInstances"
+            }
+          ],
+          "startTime": "2026-03-17T17:12:50Z",
+          "endTime": "2026-06-15T17:12:50Z",
+          "maxResults": 50
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "a069d624-5e3d-4a7d-af7f-bf3fcfa23449",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:12:57-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "lookupAttributes": [
+            {
+              "attributeKey": "EventName",
+              "attributeValue": "TerminateInstances"
+            }
+          ],
+          "startTime": "2026-03-17T17:12:50Z",
+          "endTime": "2026-06-15T17:12:50Z",
+          "maxResults": 50
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "c94db014-a945-430a-b492-48af3dce8a83",
+        "event_name": "DescribeLogGroups",
+        "event_time": "2026-06-15T12:12:57-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "limit": 50
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "d68046e6-39e3-4b27-bbc1-5fb513da070a",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:12:57-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "lookupAttributes": [
+            {
+              "attributeKey": "EventName",
+              "attributeValue": "RunInstances"
+            }
+          ],
+          "startTime": "2026-03-17T17:12:50Z",
+          "endTime": "2026-06-15T17:12:50Z",
+          "maxResults": 50
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "e0901bfa-adcb-4a6f-89ff-f7e8a1f10c6a",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:12:57-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "lookupAttributes": [
+            {
+              "attributeKey": "EventName",
+              "attributeValue": "StopInstances"
+            }
+          ],
+          "startTime": "2026-03-17T17:12:50Z",
+          "endTime": "2026-06-15T17:12:50Z",
+          "maxResults": 50
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "fc187efd-81ea-4e1c-b604-43e7b7f75c3a",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:12:57-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "lookupAttributes": [
+            {
+              "attributeKey": "EventName",
+              "attributeValue": "StartInstances"
+            }
+          ],
+          "startTime": "2026-03-17T17:12:50Z",
+          "endTime": "2026-06-15T17:12:50Z",
+          "maxResults": 50
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "4954578d-ec4c-4178-bbef-fce9ff0b4d5a",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:12:56-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T17:12:50Z",
+          "endTime": "2026-06-15T17:12:50Z",
+          "maxResults": 50,
+          "nextToken": "14KQazWOC8Ncs4pSZQkYC6Dyb3DRXL/2PQLXNOn8udoiDVEpOnmf5ku4AAGrWXqIKKaDX3rGMtjwL4Un3JrCFA=="
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "4ea13dc0-adee-492e-836d-5a6a1239194d",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:12:56-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T17:12:50Z",
+          "endTime": "2026-06-15T17:12:50Z",
+          "maxResults": 50,
+          "nextToken": "XLHYVR/nccIKObyEPCMycqc8m5j8ItdSlkztGS12ezwISYmbpfY43Uj4dXxufs0T5L+4gxDx5Jyou518KtCtEw=="
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "99e6c7ff-04cc-4f3d-b17c-70c159bbc64b",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:12:56-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T17:12:50Z",
+          "endTime": "2026-06-15T17:12:50Z",
+          "maxResults": 50,
+          "nextToken": "ruJFdZZ1zD/CKwi3P6sBhLBtO+6blKv57Kyv9jxzDbMSNGZmS58/qYLa93QlAHJhk7wTDD5um4DO+Y3fxQ9cmA=="
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "e96c46c1-98d0-405c-8e25-73932074892b",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:12:56-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T17:12:50Z",
+          "endTime": "2026-06-15T17:12:50Z",
+          "maxResults": 50,
+          "nextToken": "mSUPqWXIIzVXTdFPnSuP6FqkITVQFuSXitfqu9KBH9im4y3a4X3EVnXzA/QqzChBNok7SEc+OVhTuj+CXhqMjA=="
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "068d79a1-7127-49fe-b2b3-79c964eaffdc",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:12:55-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T17:12:50Z",
+          "endTime": "2026-06-15T17:12:50Z",
+          "maxResults": 50,
+          "nextToken": "Y8wxKd3jX2EklP1g9LtugD00bduC1wj7yHHK+mVTodN99XGZf9XeUQ9urKRCXsNl8n4oqnZoyXCkP0ppOzp5UQ=="
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "35d99693-33c4-48a3-a331-96163323846b",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:12:55-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T17:12:50Z",
+          "endTime": "2026-06-15T17:12:50Z",
+          "maxResults": 50,
+          "nextToken": "xBBLl6qNSXPwqSy2khNxx2MYOki2dCJerZdZYTt+2tafVVsHDFg6v83+7tOHznhkzh3Vutbhv9h32VKjLCbzpQ=="
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "661f5f23-6313-4c1e-8a57-7363c523d966",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:12:55-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T17:12:50Z",
+          "endTime": "2026-06-15T17:12:50Z",
+          "maxResults": 50,
+          "nextToken": "Diwp3pKuktFia2PbIJpA0mICuvU9SK+kT+7cNz0wtqF1mq8VT3FnTDfqBjiJuR4dEvSQi5Cewv0suMFjxx0C9g=="
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "78dfff87-6d33-4937-b606-926b4ecd5b9e",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:12:55-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T17:12:50Z",
+          "endTime": "2026-06-15T17:12:50Z",
+          "maxResults": 50,
+          "nextToken": "3EbX5sIrfphvzNaD56A3MZ3nP1e7CPpKcOmhA88TCQKmidZ1aVweAcOWY/hR1lg3AqM6fQ9vM4uqQOqomladOw=="
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "b3f6a791-6007-4525-8fa7-66d8e79a6112",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:12:55-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T17:12:50Z",
+          "endTime": "2026-06-15T17:12:50Z",
+          "maxResults": 50,
+          "nextToken": "eJn4p8SK/kW7u3QckH497lBzoR3Qx7hTgEVIArGvidSW5cCeXCR/0cfoMu9VIMWUoq4v6nUlTWn15t/NfcBfgw=="
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "78168b42-f4f8-441c-8bc5-b4bf92603432",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-15T12:12:54-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,C,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-17T17:12:50Z",
+          "endTime": "2026-06-15T17:12:50Z",
+          "maxResults": 50
+        },
+        "response_elements": null
+      }
+    ],
+    "rule_based_findings": [
+      {
+        "category": "EC2 lifecycle action",
+        "severity": "High",
+        "finding": "The instance is currently stopped, and CloudTrail recorded a matching StopInstances action.",
+        "confidence": 0.99,
+        "evidence": "DescribeInstances reports state=stopped. CloudTrail recorded StopInstances at 2026-06-14T14:58:42-05:00 by aditya_nair_not_root from 216.200.97.242.",
+        "recommendation": "Confirm whether the stop action was authorized. Start the instance after approval and review the initiating IAM identity."
+      }
+    ],
+    "relevant_logs": [],
+    "limitations": [
+      "The AI receives summarized metrics rather than every raw datapoint.",
+      "Only selected CloudWatch log groups are included.",
+      "CloudTrail LookupEvents history is limited by AWS.",
+      "The model must not claim facts not present in this feed."
+    ]
+  },
+  "ai_rca": {
+    "incident_summary": "EC2 instance i-003242303a22425b7 (my-app-test) in us-east-1 is currently in a stopped state. The instance was launched on 2026-06-14T19:54:44+00:00 and subsequently stopped. CloudTrail confirms a StopInstances action was performed by user aditya_nair_not_root on 2026-06-14T14:58:42-05:00. The health assessment score is 50 with a Critical status due to the stopped state. No system or instance status check failures were recorded prior to the stop.",
+    "health_status": "Critical",
+    "affected_resource": {
+      "resource_type": "EC2",
+      "resource_id": "i-003242303a22425b7",
+      "region": "us-east-1"
+    },
+    "most_likely_root_cause": {
+      "category": "EC2 lifecycle action",
+      "description": "The instance was intentionally stopped via a StopInstances API call executed by IAM user aditya_nair_not_root from IP 216.200.97.242 at 2026-06-14T14:58:42-05:00. The instance state is confirmed as stopped by DescribeInstances. No status check failures or system-level issues were observed prior to the stop, indicating this was a deliberate administrative action rather than a failure-driven event.",
+      "status": "Confirmed",
+      "confidence_score": 0.99
+    },
+    "detected_anomalies": [
+      {
+        "signal": "EC2 instance state",
+        "observation": "Instance i-003242303a22425b7 is in stopped state",
+        "severity": "Critical"
+      },
+      {
+        "signal": "CloudTrail StopInstances event",
+        "observation": "StopInstances was invoked by aditya_nair_not_root at 2026-06-14T14:58:42-05:00 from IP 216.200.97.242",
+        "severity": "High"
+      },
+      {
+        "signal": "Health assessment score",
+        "observation": "Health score is 50 (Critical) due to instance being stopped",
+        "severity": "High"
+      },
+      {
+        "signal": "CPUUtilization",
+        "observation": "CPU utilization dropped to near zero (latest 0.13%) consistent with stopped instance",
+        "severity": "Medium"
+      },
+      {
+        "signal": "NetworkIn/NetworkOut",
+        "observation": "Network activity is minimal (latest 456 bytes each) consistent with stopped instance",
+        "severity": "Medium"
+      }
+    ],
+    "supporting_evidence": [
+      {
+        "source": "EC2",
+        "observation": "Instance i-003242303a22425b7 state is stopped, launched 2026-06-14T19:54:44+00:00, type t3.micro, in us-east-1d",
+        "significance": "Confirms the current operational state of the affected resource"
+      },
+      {
+        "source": "CloudTrail",
+        "observation": "StopInstances event recorded at 2026-06-14T14:58:42-05:00 by user aditya_nair_not_root from source IP 216.200.97.242",
+        "significance": "Identifies who performed the stop action and when"
+      },
+      {
+        "source": "Rule Engine",
+        "observation": "Rule-based finding confirms instance is stopped with matching CloudTrail StopInstances action at 0.99 confidence",
+        "significance": "Corroborates the root cause with high confidence from automated analysis"
+      },
+      {
+        "source": "CloudWatch",
+        "observation": "StatusCheckFailed, StatusCheckFailed_Instance, and StatusCheckFailed_System all show 0.0 throughout the observation period",
+        "significance": "No hardware or software failures were detected prior to the stop, supporting a deliberate administrative action"
+      },
+      {
+        "source": "CloudWatch",
+        "observation": "CPUUtilization maximum was 75.38% with average 4.56% before the instance was stopped",
+        "significance": "Instance was operational and handling workload before the stop event"
+      }
+    ],
+    "incident_timeline": [
+      {
+        "timestamp": "2026-06-14T14:58:42-05:00",
+        "event": "StopInstances API call executed by aditya_nair_not_root from IP 216.200.97.242"
+      },
+      {
+        "timestamp": "2026-06-14T19:54:44+00:00",
+        "event": "Instance i-003242303a22425b7 launch time recorded (note: launch time appears after stop event, suggesting possible data ordering or relaunch scenario)"
+      },
+      {
+        "timestamp": "2026-06-15T12:12:54-05:00",
+        "event": "User aditya_nair_not_root performed DescribeInstances and LookupEvents queries to investigate instance state"
+      },
+      {
+        "timestamp": "2026-06-15T12:13:58-05:00",
+        "event": "DescribeInstances confirmed instance i-003242303a22425b7 referenced by aditya_nair_not_root"
+      },
+      {
+        "timestamp": "2026-06-16T16:09:28.960338+00:00",
+        "event": "Feed last refreshed; instance remains in stopped state"
+      }
+    ],
+    "possible_impact": [
+      "Application or service hosted on instance i-003242303a22425b7 (my-app-test) is unavailable",
+      "Any dependent services or downstream consumers relying on this instance may be experiencing errors or timeouts",
+      "Data processing workloads on this t3.micro instance are halted",
+      "If this is a production workload, there may be SLA/SLO violations"
+    ],
+    "immediate_remediation": [
+      {
+        "priority": "P1",
+        "action": "Confirm with aditya_nair_not_root or the relevant team whether the StopInstances action was authorized and intentional",
+        "automation_safe": false,
+        "approval_required": true
+      },
+      {
+        "priority": "P1",
+        "action": "If authorized to restart, start instance i-003242303a22425b7 via StartInstances API or AWS Console after obtaining approval",
+        "automation_safe": false,
+        "approval_required": true
+      },
+      {
+        "priority": "P2",
+        "action": "Verify application health and service availability after instance restart",
+        "automation_safe": false,
+        "approval_required": true
+      },
+      {
+        "priority": "P2",
+        "action": "Review IAM policies for aditya_nair_not_root to ensure StopInstances permissions are appropriate",
+        "automation_safe": false,
+        "approval_required": true
+      }
+    ],
+    "long_term_prevention": [
+      "Implement SCPs or IAM policy conditions to restrict StopInstances actions to authorized roles only",
+      "Configure CloudWatch alarms for instance state changes to trigger immediate notifications",
+      "Use AWS Config rules to detect and alert on EC2 instance stopped states for tagged production resources",
+      "Implement automated recovery using AWS Systems Manager or Lambda to restart instances that enter stopped state unexpectedly",
+      "Tag instances with environment and ownership metadata to enable faster incident response",
+      "Establish change management procedures requiring approval before stopping production EC2 instances"
+    ],
+    "missing_evidence": [
+      "No CloudWatch Logs are available for this instance to review application-level behavior prior to the stop",
+      "The exact timestamp when the instance entered the stopped state is not directly provided in the feed (only the CloudTrail StopInstances event time is referenced in the rule finding)",
+      "No information on whether this instance was part of an Auto Scaling group that may have triggered the stop",
+      "No tags are present on the resource to determine environment (production/staging/test) or ownership",
+      "The launch_time (2026-06-14T19:54:44+00:00) appears after the StopInstances event (2026-06-14T14:58:42-05:00), which is inconsistent and requires clarification"
+    ],
+    "analyst_notes": "The root cause of this incident is confirmed as a deliberate StopInstances action performed by IAM user aditya_nair_not_root. The instance i-003242303a22425b7 (my-app-test) is a t3.micro instance in us-east-1d that has been in a stopped state since the API call at 2026-06-14T14:58:42-05:00. No underlying hardware or software failures were detected. The user aditya_nair_not_root subsequently performed investigation activities (DescribeInstances, LookupEvents) on 2026-06-15, suggesting awareness of the instance state. The instance name 'my-app-test' suggests this may be a non-production resource, but this cannot be confirmed without tags. Immediate action should focus on confirming authorization and restarting the instance if appropriate. The timeline inconsistency between the StopInstances event and the recorded launch_time warrants further investigation."
+  }
+}

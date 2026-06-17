@@ -1,0 +1,3132 @@
+{
+  "report_metadata": {
+    "report_id": "RCA-i-003242303a22425b7-20260617T182614Z",
+    "created_at": "2026-06-17T18:26:14.140684+00:00",
+    "instance_id": "i-003242303a22425b7",
+    "region": "us-east-1",
+    "ai_provider": "OpenRouter",
+    "ai_model": "openrouter/owl-alpha"
+  },
+  "evidence": {
+    "feed_metadata": {
+      "region": "us-east-1",
+      "instance_id": "i-003242303a22425b7",
+      "last_refreshed": "2026-06-17T18:24:11.841402+00:00",
+      "metric_history_start": "2026-05-18T18:24:11.841402+00:00",
+      "cloudtrail_history_start": "2026-03-19T18:24:11.841402+00:00",
+      "feed_type": "Live dashboard telemetry and historical summary"
+    },
+    "resource": {
+      "instance_id": "i-003242303a22425b7",
+      "name": "my-app-test",
+      "state": "running",
+      "instance_type": "t3.micro",
+      "private_ip": "172.31.43.28",
+      "public_ip": "35.173.252.55",
+      "vpc_id": "vpc-02bd3326419a94b5d",
+      "subnet_id": "subnet-0f515ddcbff422ab7",
+      "availability_zone": "us-east-1d",
+      "security_groups": [
+        "launch-wizard-1"
+      ],
+      "launch_time": "2026-06-17T13:42:25+00:00",
+      "platform": "Linux/UNIX",
+      "architecture": "x86_64"
+    },
+    "health_assessment": {
+      "score": 100,
+      "status": "Healthy",
+      "reasons": []
+    },
+    "metric_summary": {
+      "CPUUtilization": {
+        "average": 0.88,
+        "maximum": 75.38,
+        "minimum": 0.0,
+        "latest": 0.5479542006718028,
+        "datapoint_count": 12,
+        "collector_error": null
+      },
+      "NetworkIn": {
+        "average": 186268.05,
+        "maximum": 71542650.0,
+        "minimum": 0.0,
+        "latest": 5581.0,
+        "datapoint_count": 12,
+        "collector_error": null
+      },
+      "NetworkOut": {
+        "average": 2249.71,
+        "maximum": 210247.0,
+        "minimum": 0.0,
+        "latest": 3962.75,
+        "datapoint_count": 12,
+        "collector_error": null
+      },
+      "StatusCheckFailed": {
+        "average": 0.0,
+        "maximum": 0.0,
+        "minimum": 0.0,
+        "latest": 0.0,
+        "datapoint_count": 12,
+        "collector_error": null
+      },
+      "StatusCheckFailed_Instance": {
+        "average": 0.0,
+        "maximum": 0.0,
+        "minimum": 0.0,
+        "latest": 0.0,
+        "datapoint_count": 12,
+        "collector_error": null
+      },
+      "StatusCheckFailed_System": {
+        "average": 0.0,
+        "maximum": 0.0,
+        "minimum": 0.0,
+        "latest": 0.0,
+        "datapoint_count": 12,
+        "collector_error": null
+      }
+    },
+    "recent_change_events": [
+      {
+        "event_id": "286abb5d-8b8e-419b-b641-495979bd04bb",
+        "event_name": "ListNotificationHubs",
+        "event_time": "2026-06-17T13:23:42-05:00",
+        "username": "root",
+        "event_source": "notifications.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "a09746cd-003e-4d5d-a91c-a1488f595fa6",
+        "event_name": "GetRole",
+        "event_time": "2026-06-17T13:23:42-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "NoSuchEntityException",
+        "error_message": "The role with name ServiceRoleForCloudWatchCrossAccountV2 cannot be found.",
+        "request_parameters": {
+          "roleName": "ServiceRoleForCloudWatchCrossAccountV2"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "ff5e9d3e-cdb6-4adf-bd58-f286de9b5f7d",
+        "event_name": "GetRole",
+        "event_time": "2026-06-17T13:23:42-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "NoSuchEntityException",
+        "error_message": "The role with name AWSServiceRoleForCloudWatchCrossAccount cannot be found.",
+        "request_parameters": {
+          "roleName": "AWSServiceRoleForCloudWatchCrossAccount"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "99044791-ee6d-404f-973a-a7250375d264",
+        "event_name": "DescribeNetworkInterfaces",
+        "event_time": "2026-06-17T13:23:31-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": 5,
+          "networkInterfaceIdSet": {},
+          "filterSet": {}
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "b39360db-8bfa-42c5-ad55-8314d9bbf20e",
+        "event_name": "DescribeNetworkInterfaces",
+        "event_time": "2026-06-17T13:23:30-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "AWS Internal",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": 5,
+          "networkInterfaceIdSet": {},
+          "filterSet": {}
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "3bf7ae0b-5a3a-41ec-abb1-09f81afa0126",
+        "event_name": "DescribeNetworkAcls",
+        "event_time": "2026-06-17T13:23:26-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": 1000,
+          "networkAclIdSet": {},
+          "filterSet": {}
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "189500ac-84c5-4bd7-9870-af5bcce05682",
+        "event_name": "DescribeAddresses",
+        "event_time": "2026-06-17T13:23:25-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "publicIpsSet": {},
+          "filterSet": {},
+          "allocationIdsSet": {}
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "3b612b31-2b65-421d-8bef-9321258df402",
+        "event_name": "DescribeAddresses",
+        "event_time": "2026-06-17T13:23:25-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "publicIpsSet": {},
+          "filterSet": {},
+          "allocationIdsSet": {}
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "518474d9-4ac1-4823-b19e-ba972fee1fb3",
+        "event_name": "DescribeInternetGateways",
+        "event_time": "2026-06-17T13:23:25-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": 1000,
+          "internetGatewayIdSet": {},
+          "filterSet": {}
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "687c4a6f-455b-480e-bcdd-8051d1d3b0d0",
+        "event_name": "DescribeVpcPeeringConnections",
+        "event_time": "2026-06-17T13:23:25-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": 1000,
+          "vpcPeeringConnectionIdSet": {},
+          "filterSet": {}
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "79a2db62-d2eb-443f-8c60-19074e0d0998",
+        "event_name": "DescribeVpnConnections",
+        "event_time": "2026-06-17T13:23:25-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "vpnConnectionSet": {},
+          "filterSet": {}
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "e18fd5a0-651e-48f5-b0b1-655e29fcd66c",
+        "event_name": "DescribeEgressOnlyInternetGateways",
+        "event_time": "2026-06-17T13:23:25-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "DescribeEgressOnlyInternetGatewaysRequest": {
+            "MaxResults": 255
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "d406bd6f-da66-4e13-8b09-036125bddac0",
+        "event_name": "DescribeAlarms",
+        "event_time": "2026-06-17T13:23:18-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "monitoring.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "alarmNames": [],
+          "alarmTypes": [
+            "MetricAlarm",
+            "CompositeAlarm"
+          ],
+          "stateValue": "OK",
+          "excludeAutoscalingAlarms": false,
+          "maxRecords": 51
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "6d196c81-c3c6-383a-82d7-efbdaf122f9d",
+        "event_name": "AssumeRole",
+        "event_time": "2026-06-17T13:22:25-05:00",
+        "username": "Unknown",
+        "event_source": "sts.amazonaws.com",
+        "source_ip": "vpc-flow-logs.amazonaws.com",
+        "user_agent": "vpc-flow-logs.amazonaws.com",
+        "resources": [
+          {
+            "resource_type": "AWS::IAM::AccessKey",
+            "resource_name": "ASIASPJXLTFNO22VKIFX"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "AROASPJXLTFNLZQP6OEM6:vpc-flow-logging+170304182618"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "vpc-flow-logging+170304182618"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "arn:aws:sts::170304182618:assumed-role/VPCFlowLogsToCloudWatchPolicy/vpc-flow-logging+170304182618"
+          },
+          {
+            "resource_type": "AWS::IAM::Role",
+            "resource_name": "arn:aws:iam::170304182618:role/VPCFlowLogsToCloudWatchPolicy"
+          }
+        ],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "roleArn": "arn:aws:iam::170304182618:role/VPCFlowLogsToCloudWatchPolicy",
+          "roleSessionName": "vpc-flow-logging+170304182618",
+          "durationSeconds": 3600,
+          "externalId": "vpc-flow-logging+170304182618"
+        },
+        "response_elements": {
+          "credentials": {
+            "accessKeyId": "ASIASPJXLTFNO22VKIFX",
+            "sessionToken": "IQoJb3JpZ2luX2VjEMv//////////wEaCXVzLWVhc3QtMSJHMEUCIQCgPVFWRFJ/+cqLpIEmZIb9z8X93g3VSAKPYzZ/YUtxpAIgekUiWeak3IWPqWyXly+R6TqUFmOgMG6ZyC2uBPj1tFoq+QIIlP//////////ARAAGgwxNzAzMDQxODI2MTgiDD4FqgpMdg9hLnWk8CrNArBzDXUAgZzb6baLBhV5OkJqTJlqjIGp9GftxRwyklrivR0ExmY5GU4NFQDIdugtjXNLciFSdAnDTcKTs5ds6F8a3bb3v+h4NeyqmnWolleBratH6GI4TvSmWYuzI3RpZtHkWVxmiCKRRdHcbnUzOWniB1xlt9mUTgGl4oELt2Quvpr3I4qi0CRkcGVYdypemwbmK7UIok0/Ud0mcsMhOEpOmgvZYWR9AgPgQTXN9yBU1EUHjl0WzyRHpacaKQOFKJ7PQM6wHfYTRzKCjTNn+mlcXHIjOTWiyAQMZYVZXefxO4NBzAlKBFRjPTUSPrl+AC8NCpcSUQXUZ0hASjykLE2xqqoFuPkldD5J/hn9t5qB4/M6SeFQYkN0kGEwfWx0f4ZQaITYHy4URzmTrlh8PdDiPQcRoajHqCnb5Wt3xJku3V75fJsgPXhCcHJ0RDDhy8vRBjq9AYaNzAMV0gIOyoh/9Q5tn3ofw0c10z/ItgwxKDQKCKIobPUkUooyAYs/m/6c6glk+zR9U4f5U7QgdqLkRf522mMgcCFTbimvrnaUq7QMYWhJcBvL3HBJJBrKiq40WttbywksOe7lqdB8pNvkYXxv1KLIMI4h605oii73n0P6Ky1dusEGGZomjG/E5UYOxNol9jYtr6Ya+TSdoTTZLz0ajWSKzLErYK/Qp2ELbvEywP738vm3AYOoYUcDMG+51Q==",
+            "expiration": "Jun 17, 2026, 7:22:25 PM"
+          },
+          "assumedRoleUser": {
+            "assumedRoleId": "AROASPJXLTFNLZQP6OEM6:vpc-flow-logging+170304182618",
+            "arn": "arn:aws:sts::170304182618:assumed-role/VPCFlowLogsToCloudWatchPolicy/vpc-flow-logging+170304182618"
+          }
+        }
+      },
+      {
+        "event_id": "a1e3be81-76e5-4310-a98b-4f2b3c10eefa",
+        "event_name": "CreateLogStream",
+        "event_time": "2026-06-17T13:22:25-05:00",
+        "username": "vpc-flow-logging+170304182618",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "vpc-flow-logs.amazonaws.com",
+        "user_agent": "vpc-flow-logs.amazonaws.com",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "logGroupName": "VPC-Network-Flow-Logs",
+          "logStreamName": "eni-021e3bb027d2f3858-all"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "1bb3416f-1468-4db8-a4ae-4f5796b6d4b7",
+        "event_name": "DescribeAlarms",
+        "event_time": "2026-06-17T13:22:18-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "monitoring.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "alarmNames": [],
+          "alarmTypes": [
+            "MetricAlarm",
+            "CompositeAlarm"
+          ],
+          "stateValue": "OK",
+          "excludeAutoscalingAlarms": false,
+          "maxRecords": 51
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "3837fa28-ce48-417a-903f-5876a55445d3",
+        "event_name": "DescribeAlarms",
+        "event_time": "2026-06-17T13:22:18-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "monitoring.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "alarmNames": [],
+          "alarmTypes": [
+            "MetricAlarm",
+            "CompositeAlarm"
+          ],
+          "stateValue": "ALARM",
+          "excludeAutoscalingAlarms": false,
+          "maxRecords": 51
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "64e429de-719a-4447-9cbb-3e7c85710b41",
+        "event_name": "DescribeLogStreams",
+        "event_time": "2026-06-17T13:22:18-05:00",
+        "username": "root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "logGroupName": "VPC-Network-Flow-Logs",
+          "orderBy": "LastEventTime",
+          "descending": true,
+          "limit": 50,
+          "filterExpiredLogStreams": true
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "888eff43-ea3b-40ea-9606-f9cf83e8a140",
+        "event_name": "GetTransformer",
+        "event_time": "2026-06-17T13:22:18-05:00",
+        "username": "root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "logGroupIdentifier": "VPC-Network-Flow-Logs"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "bb456b92-766b-4c91-979a-9720b0f80bd9",
+        "event_name": "DescribeIndexPolicies",
+        "event_time": "2026-06-17T13:22:18-05:00",
+        "username": "root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "logGroupIdentifiers": [
+            "arn:aws:logs:us-east-1:170304182618:log-group:VPC-Network-Flow-Logs"
+          ]
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "bc59959c-6783-4188-bc1e-43f514eba3d6",
+        "event_name": "DescribeAlarms",
+        "event_time": "2026-06-17T13:22:18-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "monitoring.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "alarmNames": [],
+          "alarmTypes": [
+            "MetricAlarm",
+            "CompositeAlarm"
+          ],
+          "stateValue": "INSUFFICIENT_DATA",
+          "excludeAutoscalingAlarms": false,
+          "maxRecords": 51
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "d0ea1993-5445-470e-980d-ebbcf7c49e09",
+        "event_name": "DescribeAccountPolicies",
+        "event_time": "2026-06-17T13:22:18-05:00",
+        "username": "root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "policyType": "SUBSCRIPTION_FILTER_POLICY",
+          "accountIdentifiers": [
+            "170304182618"
+          ]
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "7f618c16-f103-49ea-88c3-d783a3bdd53e",
+        "event_name": "FilterLogEvents",
+        "event_time": "2026-06-17T13:22:15-05:00",
+        "username": "root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "logGroupName": "VPC-Network-Flow-Logs",
+          "filterPattern": "",
+          "limit": 200,
+          "unmask": false
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "219aa22a-7256-4af3-81e4-4148b02ff245",
+        "event_name": "DescribeIndexPolicies",
+        "event_time": "2026-06-17T13:22:10-05:00",
+        "username": "root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "logGroupIdentifiers": [
+            "arn:aws:logs:us-east-1:170304182618:log-group:VPC-Network-Flow-Logs"
+          ]
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "b17a1e7a-0972-4e4a-a99d-94b433975e6e",
+        "event_name": "DescribeInsightRules",
+        "event_time": "2026-06-17T13:22:10-05:00",
+        "username": "root",
+        "event_source": "monitoring.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "24486e7c-82bc-4e0e-a3ad-84c62c3ab245",
+        "event_name": "GetRole",
+        "event_time": "2026-06-17T13:22:09-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "NoSuchEntityException",
+        "error_message": "The role with name ServiceRoleForCloudWatchCrossAccountV2 cannot be found.",
+        "request_parameters": {
+          "roleName": "ServiceRoleForCloudWatchCrossAccountV2"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "53f3933a-2ebc-48af-a4c6-24f0abe2d50e",
+        "event_name": "DescribeAccountPolicies",
+        "event_time": "2026-06-17T13:22:09-05:00",
+        "username": "root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "policyType": "SUBSCRIPTION_FILTER_POLICY",
+          "accountIdentifiers": [
+            "170304182618"
+          ]
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "78ebdd9d-7384-4655-aece-47cebb363752",
+        "event_name": "DescribeAlarms",
+        "event_time": "2026-06-17T13:22:09-05:00",
+        "username": "root",
+        "event_source": "monitoring.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "alarmNames": [],
+          "alarmTypes": [
+            "MetricAlarm",
+            "CompositeAlarm"
+          ],
+          "stateValue": "OK",
+          "excludeAutoscalingAlarms": false,
+          "maxRecords": 51
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "afd871bd-5c86-4d95-b512-eb6fdf134705",
+        "event_name": "DescribeAlarms",
+        "event_time": "2026-06-17T13:22:09-05:00",
+        "username": "root",
+        "event_source": "monitoring.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "excludeAutoscalingAlarms": true,
+          "maxRecords": 1000
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "b6d71c46-c5cc-43f6-b7b1-2f5b1f850d2f",
+        "event_name": "DescribeLogStreams",
+        "event_time": "2026-06-17T13:22:09-05:00",
+        "username": "root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "logGroupName": "VPC-Network-Flow-Logs",
+          "orderBy": "LastEventTime",
+          "descending": true,
+          "limit": 50,
+          "filterExpiredLogStreams": true
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "c43688b2-0d27-46ef-98f8-9fefc032dc4b",
+        "event_name": "DescribeAlarms",
+        "event_time": "2026-06-17T13:22:09-05:00",
+        "username": "root",
+        "event_source": "monitoring.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "alarmNames": [],
+          "alarmTypes": [
+            "MetricAlarm",
+            "CompositeAlarm"
+          ],
+          "stateValue": "INSUFFICIENT_DATA",
+          "excludeAutoscalingAlarms": false,
+          "maxRecords": 51
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "d9b5a977-1184-45e2-b6d5-4d9b5d62d87a",
+        "event_name": "ListSyslogConfigurations",
+        "event_time": "2026-06-17T13:22:09-05:00",
+        "username": "root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": 0
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "e37e592f-9821-49dc-8657-153a188bb9ab",
+        "event_name": "DescribeAlarms",
+        "event_time": "2026-06-17T13:22:09-05:00",
+        "username": "root",
+        "event_source": "monitoring.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "alarmNames": [],
+          "alarmTypes": [
+            "MetricAlarm",
+            "CompositeAlarm"
+          ],
+          "stateValue": "ALARM",
+          "excludeAutoscalingAlarms": false,
+          "maxRecords": 51
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "0c276edd-9ba9-43b5-84d2-6fe3852c4115",
+        "event_name": "ListProblems",
+        "event_time": "2026-06-17T13:22:08-05:00",
+        "username": "root",
+        "event_source": "application-insights.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "accountId": "170304182618",
+          "maxResults": 40,
+          "visibility": "VISIBLE",
+          "activeOnly": true
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "16035481-d197-4055-ab6f-64529014fadb",
+        "event_name": "ListProblems",
+        "event_time": "2026-06-17T13:22:08-05:00",
+        "username": "root",
+        "event_source": "application-insights.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "accountId": "170304182618",
+          "maxResults": 40,
+          "visibility": "VISIBLE",
+          "activeOnly": true
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "2c9eebc7-c7c1-4bb3-9558-30703eb70b4d",
+        "event_name": "ListNotificationHubs",
+        "event_time": "2026-06-17T13:22:08-05:00",
+        "username": "root",
+        "event_source": "notifications.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "38e2a429-cb63-4e6c-9cf0-3878ce068f83",
+        "event_name": "DescribeAlarms",
+        "event_time": "2026-06-17T13:22:08-05:00",
+        "username": "root",
+        "event_source": "monitoring.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "excludeAutoscalingAlarms": true,
+          "maxRecords": 1000
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "4150550b-7b6e-41b1-97d1-a5253874dff7",
+        "event_name": "DescribeAlarms",
+        "event_time": "2026-06-17T13:22:08-05:00",
+        "username": "root",
+        "event_source": "monitoring.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "alarmNames": [],
+          "alarmTypes": [
+            "MetricAlarm",
+            "CompositeAlarm"
+          ],
+          "stateValue": "INSUFFICIENT_DATA",
+          "excludeAutoscalingAlarms": false,
+          "maxRecords": 51
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "47e0c664-57a4-4cbe-9acd-270a8b36c3f3",
+        "event_name": "DescribeAlarms",
+        "event_time": "2026-06-17T13:22:08-05:00",
+        "username": "root",
+        "event_source": "monitoring.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "alarmNames": [],
+          "alarmTypes": [
+            "MetricAlarm",
+            "CompositeAlarm"
+          ],
+          "stateValue": "INSUFFICIENT_DATA",
+          "excludeAutoscalingAlarms": false,
+          "maxRecords": 51
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "4dba2cae-64da-485b-9359-6c9fb05968f9",
+        "event_name": "DescribeAlarms",
+        "event_time": "2026-06-17T13:22:08-05:00",
+        "username": "root",
+        "event_source": "monitoring.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "alarmNames": [],
+          "alarmTypes": [
+            "MetricAlarm",
+            "CompositeAlarm"
+          ],
+          "stateValue": "OK",
+          "excludeAutoscalingAlarms": false,
+          "maxRecords": 51
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "63914ed2-966b-4e9e-9da1-f9098f9e3a4a",
+        "event_name": "ListManagedNotificationEvents",
+        "event_time": "2026-06-17T13:22:08-05:00",
+        "username": "root",
+        "event_source": "notifications.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": "100",
+          "locale": "en_US"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "65cca694-3627-4789-a683-9931fb876705",
+        "event_name": "DescribeMetricFilters",
+        "event_time": "2026-06-17T13:22:08-05:00",
+        "username": "root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "limit": 50
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "6778b92c-d4e2-44aa-8ba0-f5aec15bcc61",
+        "event_name": "DescribeAlarms",
+        "event_time": "2026-06-17T13:22:08-05:00",
+        "username": "root",
+        "event_source": "monitoring.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "alarmNames": [],
+          "alarmTypes": [
+            "MetricAlarm",
+            "CompositeAlarm"
+          ],
+          "stateValue": "OK",
+          "excludeAutoscalingAlarms": false,
+          "maxRecords": 51
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "897303aa-9cd9-41a9-ab6e-b9656a43d69a",
+        "event_name": "ListSinks",
+        "event_time": "2026-06-17T13:22:08-05:00",
+        "username": "root",
+        "event_source": "oam.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "8bab1f15-c3a2-4e8c-81f9-06c4de04d39c",
+        "event_name": "DescribeAlarms",
+        "event_time": "2026-06-17T13:22:08-05:00",
+        "username": "root",
+        "event_source": "monitoring.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "alarmNames": [],
+          "alarmTypes": [
+            "MetricAlarm",
+            "CompositeAlarm"
+          ],
+          "stateValue": "ALARM",
+          "excludeAutoscalingAlarms": false,
+          "maxRecords": 51
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "8bd771c5-3098-46eb-b1e0-ff3e9fcdca4d",
+        "event_name": "DescribeAlarms",
+        "event_time": "2026-06-17T13:22:08-05:00",
+        "username": "root",
+        "event_source": "monitoring.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "alarmNames": [],
+          "alarmTypes": [
+            "MetricAlarm",
+            "CompositeAlarm"
+          ],
+          "stateValue": "ALARM",
+          "excludeAutoscalingAlarms": false,
+          "maxRecords": 51
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "a970a7b1-7f41-4fc0-b815-f634d9a37ca1",
+        "event_name": "GetRole",
+        "event_time": "2026-06-17T13:22:08-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "NoSuchEntityException",
+        "error_message": "The role with name AWSServiceRoleForCloudWatchCrossAccount cannot be found.",
+        "request_parameters": {
+          "roleName": "AWSServiceRoleForCloudWatchCrossAccount"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "e22c5327-96fb-4c56-9230-d747971d8167",
+        "event_name": "DescribeAlarms",
+        "event_time": "2026-06-17T13:22:08-05:00",
+        "username": "root",
+        "event_source": "monitoring.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "excludeAutoscalingAlarms": true,
+          "maxRecords": 1000
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "feec6cb5-dc80-4323-b6f5-5b58299184b6",
+        "event_name": "ListProblems",
+        "event_time": "2026-06-17T13:22:08-05:00",
+        "username": "root",
+        "event_source": "application-insights.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "accountId": "170304182618",
+          "maxResults": 40,
+          "visibility": "VISIBLE",
+          "activeOnly": true
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "7784f2dc-d6aa-4bb0-9199-e19e95ebb194",
+        "event_name": "GetAccountColor",
+        "event_time": "2026-06-17T13:22:07-05:00",
+        "username": "root",
+        "event_source": "uxc.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "c2fe009d-2acf-4668-bf74-ccbd6c44f481",
+        "event_name": "GetAccountPlanState",
+        "event_time": "2026-06-17T13:22:07-05:00",
+        "username": "root",
+        "event_source": "freetier.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "ResourceNotFoundException",
+        "error_message": "Missing data for account: 170304182618",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "035e8a9c-0589-49c2-a829-483af2e347aa",
+        "event_name": "DescribeNatGateways",
+        "event_time": "2026-06-17T13:21:59-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "DescribeNatGatewaysRequest": ""
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "0e219b94-438e-491f-a4bb-f6cb276e54c8",
+        "event_name": "ListManagedNotificationEvents",
+        "event_time": "2026-06-17T13:21:35-05:00",
+        "username": "root",
+        "event_source": "notifications.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": "100",
+          "locale": "en_US"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "8726924a-a54b-411e-9e11-8f0801a85d42",
+        "event_name": "DescribeAlarms",
+        "event_time": "2026-06-17T13:21:18-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "monitoring.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "alarmNames": [],
+          "alarmTypes": [
+            "MetricAlarm",
+            "CompositeAlarm"
+          ],
+          "stateValue": "INSUFFICIENT_DATA",
+          "excludeAutoscalingAlarms": false,
+          "maxRecords": 51
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "da03d9ee-1f0f-49a0-b94f-65aaa61d81a9",
+        "event_name": "DescribeAlarms",
+        "event_time": "2026-06-17T13:21:18-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "monitoring.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "alarmNames": [],
+          "alarmTypes": [
+            "MetricAlarm",
+            "CompositeAlarm"
+          ],
+          "stateValue": "OK",
+          "excludeAutoscalingAlarms": false,
+          "maxRecords": 51
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "f5d9e771-4ee8-497a-8faf-182dbfe41db0",
+        "event_name": "DescribeAlarms",
+        "event_time": "2026-06-17T13:21:18-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "monitoring.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "alarmNames": [],
+          "alarmTypes": [
+            "MetricAlarm",
+            "CompositeAlarm"
+          ],
+          "stateValue": "ALARM",
+          "excludeAutoscalingAlarms": false,
+          "maxRecords": 51
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "96b99475-43b6-4a63-92d4-0035e4d7e43d",
+        "event_name": "ListManagedNotificationEvents",
+        "event_time": "2026-06-17T13:21:12-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "notifications.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": "100",
+          "locale": "en_US"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "0d5812f4-3d89-4f4f-aef2-4362a1476957",
+        "event_name": "DescribeVpcs",
+        "event_time": "2026-06-17T13:21:05-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "vpcSet": {
+            "items": [
+              {
+                "vpcId": "vpc-02bd3326419a94b5d"
+              }
+            ]
+          },
+          "filterSet": {}
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "10999c9f-89d3-4950-8d23-53e71568c44c",
+        "event_name": "DescribeVpcEncryptionControls",
+        "event_time": "2026-06-17T13:21:05-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "DescribeVpcEncryptionControlsRequest": {
+            "VpcId": {
+              "tag": 1,
+              "content": "vpc-02bd3326419a94b5d"
+            }
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "1291dc88-cdec-43fa-b033-c3ed6c119cc4",
+        "event_name": "DescribeVpcs",
+        "event_time": "2026-06-17T13:21:05-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "vpcSet": {
+            "items": [
+              {
+                "vpcId": "vpc-02bd3326419a94b5d"
+              }
+            ]
+          },
+          "filterSet": {}
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "1b172dcf-6cbf-4c69-a9a1-e4082a37e094",
+        "event_name": "DescribeInternetGateways",
+        "event_time": "2026-06-17T13:21:05-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "internetGatewayIdSet": {},
+          "filterSet": {
+            "items": [
+              {
+                "name": "attachment.vpc-id",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "vpc-02bd3326419a94b5d"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "45797361-6f51-465b-a434-b3966897b21b",
+        "event_name": "DescribeRouteTables",
+        "event_time": "2026-06-17T13:21:05-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": 100,
+          "routeTableIdSet": {},
+          "filterSet": {
+            "items": [
+              {
+                "name": "vpc-id",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "vpc-02bd3326419a94b5d"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "46fd044f-2d54-4bc4-aa19-1c465ce4153f",
+        "event_name": "DescribeDhcpOptions",
+        "event_time": "2026-06-17T13:21:05-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "dhcpOptionsSet": {},
+          "filterSet": {
+            "items": [
+              {
+                "name": "dhcp-options-id",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "dopt-059982077d6a7ceef"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "535f8f73-dbfe-4eee-9edb-306bcdb4f015",
+        "event_name": "DescribeSubnets",
+        "event_time": "2026-06-17T13:21:05-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "subnetSet": {},
+          "filterSet": {
+            "items": [
+              {
+                "name": "vpc-id",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "vpc-02bd3326419a94b5d"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "6d3d71cb-1e97-40fc-94da-bddcb517bae2",
+        "event_name": "DescribeInternetGateways",
+        "event_time": "2026-06-17T13:21:05-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "internetGatewayIdSet": {},
+          "filterSet": {
+            "items": [
+              {
+                "name": "attachment.vpc-id",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "vpc-02bd3326419a94b5d"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "7b5bc8cd-ce00-43e2-8e69-7e93efd6827f",
+        "event_name": "DescribeNetworkAcls",
+        "event_time": "2026-06-17T13:21:05-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": 1000,
+          "networkAclIdSet": {},
+          "filterSet": {
+            "items": [
+              {
+                "name": "default",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "name": "vpc-id",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "vpc-02bd3326419a94b5d"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "7ce4eb91-3c19-4fdd-bfad-1fbfe1fec4a2",
+        "event_name": "DescribeVpcAttribute",
+        "event_time": "2026-06-17T13:21:05-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "vpcId": "vpc-02bd3326419a94b5d"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "9c0fde31-9898-434c-ba33-5acc2e10b0a7",
+        "event_name": "DescribeVpcAttribute",
+        "event_time": "2026-06-17T13:21:05-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "vpcId": "vpc-02bd3326419a94b5d"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "a650202b-9016-46ab-8ade-318966d980bb",
+        "event_name": "DescribeNatGateways",
+        "event_time": "2026-06-17T13:21:05-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "DescribeNatGatewaysRequest": {
+            "Filter": {
+              "Value": {
+                "tag": 1,
+                "content": "vpc-02bd3326419a94b5d"
+              },
+              "tag": 1,
+              "Name": "vpc-id"
+            }
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "a9ffdd16-1a02-4ae7-8297-9105aed2d7c4",
+        "event_name": "DescribeSubnets",
+        "event_time": "2026-06-17T13:21:05-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "subnetSet": {},
+          "filterSet": {
+            "items": [
+              {
+                "name": "vpc-id",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "vpc-02bd3326419a94b5d"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "b2f56731-462b-4499-b557-d4e701c063c3",
+        "event_name": "DescribeNatGateways",
+        "event_time": "2026-06-17T13:21:05-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "DescribeNatGatewaysRequest": {
+            "Filter": {
+              "Value": {
+                "tag": 1,
+                "content": "vpc-02bd3326419a94b5d"
+              },
+              "tag": 1,
+              "Name": "vpc-id"
+            }
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "b4d9c6d1-7a7b-4fc7-b687-51419dc7145e",
+        "event_name": "DescribeVpcEndpoints",
+        "event_time": "2026-06-17T13:21:05-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "DescribeVpcEndpointsRequest": {
+            "Filter": {
+              "Value": {
+                "tag": 1,
+                "content": "vpc-02bd3326419a94b5d"
+              },
+              "tag": 1,
+              "Name": "vpc-id"
+            }
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "c044882b-6946-4db8-8f8d-89675fde22f0",
+        "event_name": "DescribeEgressOnlyInternetGateways",
+        "event_time": "2026-06-17T13:21:05-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "DescribeEgressOnlyInternetGatewaysRequest": ""
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "cee7cfdd-67e3-4b1e-9179-ef8ee4a9143c",
+        "event_name": "DescribeRouteTables",
+        "event_time": "2026-06-17T13:21:05-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": 100,
+          "routeTableIdSet": {},
+          "filterSet": {
+            "items": [
+              {
+                "name": "vpc-id",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "vpc-02bd3326419a94b5d"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "d16363f8-f2ee-4f4d-bb95-947ad2601c1b",
+        "event_name": "DescribeVpcEndpoints",
+        "event_time": "2026-06-17T13:21:05-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "DescribeVpcEndpointsRequest": {
+            "Filter": {
+              "Value": {
+                "tag": 1,
+                "content": "vpc-02bd3326419a94b5d"
+              },
+              "tag": 1,
+              "Name": "vpc-id"
+            }
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "d2f5ec3f-962a-4fbc-a637-3ed97271a303",
+        "event_name": "DescribeRouteTables",
+        "event_time": "2026-06-17T13:21:05-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": 100,
+          "routeTableIdSet": {},
+          "filterSet": {
+            "items": [
+              {
+                "name": "association.main",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "name": "vpc-id",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "vpc-02bd3326419a94b5d"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "eefcb49f-4d4e-44f1-bcf8-968589e69d9f",
+        "event_name": "DescribeVpcAttribute",
+        "event_time": "2026-06-17T13:21:05-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "vpcId": "vpc-02bd3326419a94b5d"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "f700e27f-3140-444d-b121-0d847a0e7394",
+        "event_name": "DescribeAvailabilityZones",
+        "event_time": "2026-06-17T13:21:05-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "availabilityZoneSet": {},
+          "availabilityZoneIdSet": {},
+          "filterSet": {
+            "items": [
+              {
+                "name": "zone-type",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "wavelength-zone"
+                    }
+                  ]
+                }
+              },
+              {
+                "name": "opt-in-status",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "opted-in"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "ffae3fc4-8c29-4d42-882e-92ee07768096",
+        "event_name": "DescribeEgressOnlyInternetGateways",
+        "event_time": "2026-06-17T13:21:05-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "DescribeEgressOnlyInternetGatewaysRequest": ""
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "010bd01c-a29e-4d3b-b45b-1ef8f862ebe7",
+        "event_name": "DescribeEgressOnlyInternetGateways",
+        "event_time": "2026-06-17T13:21:04-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "DescribeEgressOnlyInternetGatewaysRequest": ""
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "13fa7e9c-7edb-476f-b3f5-5d6378b1b469",
+        "event_name": "DescribeVpcEncryptionControls",
+        "event_time": "2026-06-17T13:21:04-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "DescribeVpcEncryptionControlsRequest": {
+            "VpcId": {
+              "tag": 1,
+              "content": "vpc-02bd3326419a94b5d"
+            }
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "22eaf9da-1bb7-4a1d-8502-4d0ad070689d",
+        "event_name": "DescribeNatGateways",
+        "event_time": "2026-06-17T13:21:04-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "DescribeNatGatewaysRequest": ""
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "688d2223-5152-4acf-b741-1511e1036733",
+        "event_name": "DescribeNetworkAcls",
+        "event_time": "2026-06-17T13:21:04-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": 1000,
+          "networkAclIdSet": {},
+          "filterSet": {
+            "items": [
+              {
+                "name": "vpc-id",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "vpc-02bd3326419a94b5d"
+                    }
+                  ]
+                }
+              },
+              {
+                "name": "default",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "8acfd81e-280e-486b-9b87-8c184d53a32e",
+        "event_name": "ListFirewallRuleGroupAssociations",
+        "event_time": "2026-06-17T13:21:04-05:00",
+        "username": "root",
+        "event_source": "route53resolver.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "vpcId": "vpc-02bd3326419a94b5d",
+          "maxResults": 100
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "95e6b6e5-96c5-4afc-a2b9-477473f81a3c",
+        "event_name": "DescribeRouteTables",
+        "event_time": "2026-06-17T13:21:04-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "routeTableIdSet": {},
+          "filterSet": {
+            "items": [
+              {
+                "name": "vpc-id",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "vpc-02bd3326419a94b5d"
+                    }
+                  ]
+                }
+              },
+              {
+                "name": "association.main",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "ad253385-c8b9-4f6b-8566-ccebbf61deeb",
+        "event_name": "DescribeVpcs",
+        "event_time": "2026-06-17T13:21:04-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "vpcSet": {
+            "items": [
+              {
+                "vpcId": "vpc-02bd3326419a94b5d"
+              }
+            ]
+          },
+          "filterSet": {}
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "274b9287-07e9-469a-8f67-cadd803fc90e",
+        "event_name": "DescribeRouteTables",
+        "event_time": "2026-06-17T13:21:03-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": 100,
+          "routeTableIdSet": {},
+          "filterSet": {
+            "items": [
+              {
+                "name": "vpc-id",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "vpc-02bd3326419a94b5d"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "29a11fc9-f084-4238-bde7-809dc24a26d0",
+        "event_name": "DescribeEgressOnlyInternetGateways",
+        "event_time": "2026-06-17T13:21:03-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "DescribeEgressOnlyInternetGatewaysRequest": ""
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "2d55d6a4-bf39-4098-a7d3-3b4911f7e8a9",
+        "event_name": "DescribeNatGateways",
+        "event_time": "2026-06-17T13:21:03-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "DescribeNatGatewaysRequest": {
+            "Filter": {
+              "Value": {
+                "tag": 1,
+                "content": "vpc-02bd3326419a94b5d"
+              },
+              "tag": 1,
+              "Name": "vpc-id"
+            }
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "35b38c55-a06b-48eb-bc8f-73e9e1399e33",
+        "event_name": "DescribeVpcAttribute",
+        "event_time": "2026-06-17T13:21:03-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "vpcId": "vpc-02bd3326419a94b5d"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "3d363e61-9a40-416c-b13f-557fdb777b1c",
+        "event_name": "DescribeVpcEncryptionControls",
+        "event_time": "2026-06-17T13:21:03-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "DescribeVpcEncryptionControlsRequest": {
+            "VpcId": {
+              "tag": 1,
+              "content": "vpc-02bd3326419a94b5d"
+            }
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "43464beb-6eb3-4f24-aad4-b8afa458ef94",
+        "event_name": "DescribeVpcAttribute",
+        "event_time": "2026-06-17T13:21:03-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "vpcId": "vpc-02bd3326419a94b5d"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "4e3f7004-ffa0-4929-9835-a074df7e3fc9",
+        "event_name": "DescribeVpcEndpoints",
+        "event_time": "2026-06-17T13:21:03-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "DescribeVpcEndpointsRequest": {
+            "Filter": {
+              "Value": {
+                "tag": 1,
+                "content": "vpc-02bd3326419a94b5d"
+              },
+              "tag": 1,
+              "Name": "vpc-id"
+            }
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "5464b78f-caa5-439e-b644-6fa4a7eeb69e",
+        "event_name": "DescribeVpcs",
+        "event_time": "2026-06-17T13:21:03-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "vpcSet": {
+            "items": [
+              {
+                "vpcId": "vpc-02bd3326419a94b5d"
+              }
+            ]
+          },
+          "filterSet": {}
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "606a815a-ed55-4aeb-992a-54df1579e50b",
+        "event_name": "DescribeRouteTables",
+        "event_time": "2026-06-17T13:21:03-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "routeTableIdSet": {},
+          "filterSet": {
+            "items": [
+              {
+                "name": "vpc-id",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "vpc-02bd3326419a94b5d"
+                    }
+                  ]
+                }
+              },
+              {
+                "name": "association.main",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "7cca148e-fa01-4844-b405-9aaa00ae891b",
+        "event_name": "ListFirewallRuleGroupAssociations",
+        "event_time": "2026-06-17T13:21:03-05:00",
+        "username": "root",
+        "event_source": "route53resolver.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "vpcId": "vpc-02bd3326419a94b5d",
+          "maxResults": 100
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "7d25310d-de18-4fb8-b05b-2d34e0a3ca70",
+        "event_name": "DescribeVpcAttribute",
+        "event_time": "2026-06-17T13:21:03-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "vpcId": "vpc-02bd3326419a94b5d"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "8bc8d94c-1da6-4013-87a9-bb79d081985f",
+        "event_name": "DescribeInternetGateways",
+        "event_time": "2026-06-17T13:21:03-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "internetGatewayIdSet": {},
+          "filterSet": {
+            "items": [
+              {
+                "name": "attachment.vpc-id",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "vpc-02bd3326419a94b5d"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "8ce41067-357c-4e1b-868b-8a319822cf8b",
+        "event_name": "DescribeVpcEncryptionControls",
+        "event_time": "2026-06-17T13:21:03-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "DescribeVpcEncryptionControlsRequest": {
+            "MaxResults": 1000
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "a04919b9-9a6b-4a65-8409-0732b9116d8d",
+        "event_name": "DescribeRouteTables",
+        "event_time": "2026-06-17T13:21:03-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": 100,
+          "routeTableIdSet": {},
+          "filterSet": {
+            "items": [
+              {
+                "name": "vpc-id",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "vpc-02bd3326419a94b5d"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "response_elements": null
+      }
+    ],
+    "rule_based_findings": [
+      {
+        "category": "EC2 running state",
+        "severity": "Low",
+        "finding": "The instance is running, and CloudTrail recorded a matching StartInstances action.",
+        "confidence": 0.98,
+        "evidence": "DescribeInstances reports state=running. CloudTrail recorded StartInstances at 2026-06-17T08:42:25-05:00 by aditya_nair_not_root.",
+        "recommendation": "Continue monitoring CloudWatch metrics, logs and recent configuration changes."
+      },
+      {
+        "category": "EC2 reboot",
+        "severity": "Medium",
+        "finding": "A recent RebootInstances action was recorded for this instance.",
+        "confidence": 0.98,
+        "evidence": "CloudTrail recorded RebootInstances at 2026-06-16T11:33:36-05:00 by aditya_nair_not_root.",
+        "recommendation": "Confirm whether the reboot was planned and correlate it with application and system logs."
+      }
+    ],
+    "relevant_logs": [
+      {
+        "timestamp": "2026-06-17T18:23:14+00:00",
+        "ingestion_time": "2026-06-17T18:24:06.237000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 85.217.149.73 172.31.43.28 56217 10029 6 1 52 1781720594 1781720624 REJECT OK",
+        "event_id": "39733696981768629793081134125536437194808614250227040256"
+      },
+      {
+        "timestamp": "2026-06-17T18:23:14+00:00",
+        "ingestion_time": "2026-06-17T18:24:06.237000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 162.216.149.103 172.31.43.28 54712 3308 6 1 44 1781720594 1781720624 REJECT OK",
+        "event_id": "39733696981768629793081134125536437194808614250227040257"
+      },
+      {
+        "timestamp": "2026-06-17T18:23:14+00:00",
+        "ingestion_time": "2026-06-17T18:24:06.237000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 3.236.94.131 172.31.43.28 443 48550 6 18 7301 1781720594 1781720624 ACCEPT OK",
+        "event_id": "39733696981768629793081134125536437194808614250227040258"
+      },
+      {
+        "timestamp": "2026-06-17T18:23:14+00:00",
+        "ingestion_time": "2026-06-17T18:24:06.237000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 216.180.246.155 172.31.43.28 21833 8089 6 4 176 1781720594 1781720624 REJECT OK",
+        "event_id": "39733696981768629793081134125536437194808614250227040259"
+      },
+      {
+        "timestamp": "2026-06-17T18:23:14+00:00",
+        "ingestion_time": "2026-06-17T18:24:06.237000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 172.31.43.28 3.236.94.131 48550 443 6 19 5459 1781720594 1781720624 ACCEPT OK",
+        "event_id": "39733696981768629793081134125536437194808614250227040260"
+      },
+      {
+        "timestamp": "2026-06-17T18:23:14+00:00",
+        "ingestion_time": "2026-06-17T18:24:06.237000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 157.245.169.128 172.31.43.28 40613 5555 6 1 64 1781720594 1781720624 REJECT OK",
+        "event_id": "39733696981768629793081134125536437194808614250227040261"
+      },
+      {
+        "timestamp": "2026-06-17T18:23:14+00:00",
+        "ingestion_time": "2026-06-17T18:24:06.237000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 157.245.169.128 172.31.43.28 40613 443 6 1 64 1781720594 1781720624 REJECT OK",
+        "event_id": "39733696981768629793081134125536437194808614250227040262"
+      },
+      {
+        "timestamp": "2026-06-17T18:23:14+00:00",
+        "ingestion_time": "2026-06-17T18:24:06.237000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 222.186.81.97 172.31.43.28 0 0 47 1 578 1781720594 1781720624 REJECT OK",
+        "event_id": "39733696981768629793081134125536437194808614250227040263"
+      },
+      {
+        "timestamp": "2026-06-17T18:23:14+00:00",
+        "ingestion_time": "2026-06-17T18:24:06.237000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 157.245.169.128 172.31.43.28 40613 3231 6 1 64 1781720594 1781720624 REJECT OK",
+        "event_id": "39733696981768629793081134125536437194808614250227040264"
+      },
+      {
+        "timestamp": "2026-06-17T18:23:14+00:00",
+        "ingestion_time": "2026-06-17T18:24:06.237000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 35.203.210.83 172.31.43.28 54955 35561 6 1 44 1781720594 1781720624 REJECT OK",
+        "event_id": "39733696981768629793081134125536437194808614250227040265"
+      },
+      {
+        "timestamp": "2026-06-17T18:23:14+00:00",
+        "ingestion_time": "2026-06-17T18:24:06.237000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 157.245.169.128 172.31.43.28 40613 4443 6 1 64 1781720594 1781720624 REJECT OK",
+        "event_id": "39733696981768629793081134125536437194808614250227040266"
+      },
+      {
+        "timestamp": "2026-06-17T18:23:14+00:00",
+        "ingestion_time": "2026-06-17T18:24:06.237000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 209.217.225.18 172.31.43.28 51786 23 6 1 40 1781720594 1781720624 REJECT OK",
+        "event_id": "39733696981768629793081134125536437194808614250227040267"
+      },
+      {
+        "timestamp": "2026-06-17T18:23:14+00:00",
+        "ingestion_time": "2026-06-17T18:24:06.237000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 157.245.169.128 172.31.43.28 40613 8080 6 1 64 1781720594 1781720624 REJECT OK",
+        "event_id": "39733696981768629793081134125536437194808614250227040268"
+      },
+      {
+        "timestamp": "2026-06-17T18:23:14+00:00",
+        "ingestion_time": "2026-06-17T18:24:06.237000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 157.245.169.128 172.31.43.28 40613 9608 6 1 64 1781720594 1781720624 REJECT OK",
+        "event_id": "39733696981768629793081134125536437194808614250227040269"
+      },
+      {
+        "timestamp": "2026-06-17T18:23:14+00:00",
+        "ingestion_time": "2026-06-17T18:24:06.237000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 157.245.169.128 172.31.43.28 40597 8443 6 1 64 1781720594 1781720624 REJECT OK",
+        "event_id": "39733696981768629793081134125536437194808614250227040270"
+      },
+      {
+        "timestamp": "2026-06-17T18:23:14+00:00",
+        "ingestion_time": "2026-06-17T18:24:06.237000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 216.25.89.137 172.31.43.28 54783 48807 6 1 44 1781720594 1781720624 REJECT OK",
+        "event_id": "39733696981768629793081134125536437194808614250227040271"
+      },
+      {
+        "timestamp": "2026-06-17T18:23:14+00:00",
+        "ingestion_time": "2026-06-17T18:24:06.237000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 199.45.154.177 172.31.43.28 41204 8013 6 1 60 1781720594 1781720624 REJECT OK",
+        "event_id": "39733696981768629793081134125536437194808614250227040272"
+      },
+      {
+        "timestamp": "2026-06-17T18:23:14+00:00",
+        "ingestion_time": "2026-06-17T18:24:06.237000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 157.245.169.128 172.31.43.28 40613 29414 6 1 64 1781720594 1781720624 REJECT OK",
+        "event_id": "39733696981768629793081134125536437194808614250227040273"
+      },
+      {
+        "timestamp": "2026-06-17T18:22:45+00:00",
+        "ingestion_time": "2026-06-17T18:23:38.791000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 59.61.87.221 172.31.43.28 55221 23 6 1 40 1781720565 1781720593 REJECT OK",
+        "event_id": "39733696335047019035693062987820090710062391664907321344"
+      },
+      {
+        "timestamp": "2026-06-17T18:22:45+00:00",
+        "ingestion_time": "2026-06-17T18:23:38.791000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 44.216.200.77 172.31.43.28 443 59334 6 15 6967 1781720565 1781720593 ACCEPT OK",
+        "event_id": "39733696335047019035693062987820090710062391664907321345"
+      },
+      {
+        "timestamp": "2026-06-17T18:22:45+00:00",
+        "ingestion_time": "2026-06-17T18:23:38.791000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 44.216.200.77 172.31.43.28 443 59324 6 15 7072 1781720565 1781720593 ACCEPT OK",
+        "event_id": "39733696335047019035693062987820090710062391664907321346"
+      },
+      {
+        "timestamp": "2026-06-17T18:22:45+00:00",
+        "ingestion_time": "2026-06-17T18:23:38.791000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 172.31.43.28 44.216.200.77 59334 443 6 16 4860 1781720565 1781720593 ACCEPT OK",
+        "event_id": "39733696335047019035693062987820090710062391664907321347"
+      },
+      {
+        "timestamp": "2026-06-17T18:22:45+00:00",
+        "ingestion_time": "2026-06-17T18:23:38.791000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 45.205.1.5 172.31.43.28 55566 8728 6 1 40 1781720565 1781720593 REJECT OK",
+        "event_id": "39733696335047019035693062987820090710062391664907321348"
+      },
+      {
+        "timestamp": "2026-06-17T18:22:45+00:00",
+        "ingestion_time": "2026-06-17T18:23:38.791000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 173.255.235.194 172.31.43.28 61000 990 6 1 40 1781720565 1781720593 REJECT OK",
+        "event_id": "39733696335047019035693062987820090710062391664907321349"
+      },
+      {
+        "timestamp": "2026-06-17T18:22:45+00:00",
+        "ingestion_time": "2026-06-17T18:23:38.791000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 34.228.104.231 172.31.43.28 61234 5431 6 1 52 1781720565 1781720593 REJECT OK",
+        "event_id": "39733696335047019035693062987820090710062391664907321350"
+      },
+      {
+        "timestamp": "2026-06-17T18:22:45+00:00",
+        "ingestion_time": "2026-06-17T18:23:38.791000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 172.31.43.28 44.216.200.77 59324 443 6 15 4520 1781720565 1781720593 ACCEPT OK",
+        "event_id": "39733696335047019035693062987820090710062391664907321351"
+      },
+      {
+        "timestamp": "2026-06-17T18:22:45+00:00",
+        "ingestion_time": "2026-06-17T18:23:38.791000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 85.217.149.9 172.31.43.28 59747 2804 6 1 52 1781720565 1781720593 REJECT OK",
+        "event_id": "39733696335047019035693062987820090710062391664907321352"
+      },
+      {
+        "timestamp": "2026-06-17T18:22:45+00:00",
+        "ingestion_time": "2026-06-17T18:23:38.791000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 147.185.133.149 172.31.43.28 56865 9766 6 1 44 1781720565 1781720593 REJECT OK",
+        "event_id": "39733696335047019035693062987820090710062391664907321353"
+      },
+      {
+        "timestamp": "2026-06-17T18:22:45+00:00",
+        "ingestion_time": "2026-06-17T18:23:38.791000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 78.128.114.162 172.31.43.28 46705 17128 6 1 40 1781720565 1781720593 REJECT OK",
+        "event_id": "39733696335047019035693062987820090710062391664907321354"
+      },
+      {
+        "timestamp": "2026-06-17T18:22:45+00:00",
+        "ingestion_time": "2026-06-17T18:23:38.791000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 209.217.225.18 172.31.43.28 51786 23 6 2 80 1781720565 1781720593 REJECT OK",
+        "event_id": "39733696335047019035693062987820090710062391664907321355"
+      },
+      {
+        "timestamp": "2026-06-17T18:22:16+00:00",
+        "ingestion_time": "2026-06-17T18:23:11.256000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 209.217.225.18 172.31.43.28 51786 23 6 3 120 1781720536 1781720564 REJECT OK",
+        "event_id": "39733695688325408278304991849996788645379273312991838208"
+      },
+      {
+        "timestamp": "2026-06-17T18:22:16+00:00",
+        "ingestion_time": "2026-06-17T18:23:11.256000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 47.84.139.144 172.31.43.28 41928 587 6 1 52 1781720536 1781720564 REJECT OK",
+        "event_id": "39733695688325408278304991849996788645379273312991838209"
+      },
+      {
+        "timestamp": "2026-06-17T18:22:16+00:00",
+        "ingestion_time": "2026-06-17T18:23:11.256000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 78.128.113.46 172.31.43.28 48796 1402 6 1 40 1781720536 1781720564 REJECT OK",
+        "event_id": "39733695688325408278304991849996788645379273312991838210"
+      },
+      {
+        "timestamp": "2026-06-17T18:22:16+00:00",
+        "ingestion_time": "2026-06-17T18:23:11.256000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 85.217.149.3 172.31.43.28 45006 5060 6 1 52 1781720536 1781720564 REJECT OK",
+        "event_id": "39733695688325408278304991849996788645379273312991838211"
+      },
+      {
+        "timestamp": "2026-06-17T18:22:16+00:00",
+        "ingestion_time": "2026-06-17T18:23:11.256000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 147.185.133.177 172.31.43.28 49801 5533 6 1 44 1781720536 1781720564 REJECT OK",
+        "event_id": "39733695688325408278304991849996788645379273312991838212"
+      },
+      {
+        "timestamp": "2026-06-17T18:22:16+00:00",
+        "ingestion_time": "2026-06-17T18:23:11.256000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 38.34.175.48 172.31.43.28 13068 23 6 1 40 1781720536 1781720564 REJECT OK",
+        "event_id": "39733695688325408278304991849996788645379273312991838213"
+      },
+      {
+        "timestamp": "2026-06-17T18:22:16+00:00",
+        "ingestion_time": "2026-06-17T18:23:11.256000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 20.84.152.142 172.31.43.28 48341 50070 6 1 52 1781720536 1781720564 REJECT OK",
+        "event_id": "39733695688325408278304991849996788645379273312991838214"
+      },
+      {
+        "timestamp": "2026-06-17T18:22:16+00:00",
+        "ingestion_time": "2026-06-17T18:23:11.256000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 162.216.150.22 172.31.43.28 56442 49592 6 1 44 1781720536 1781720564 REJECT OK",
+        "event_id": "39733695688325408278304991849996788645379273312991838215"
+      },
+      {
+        "timestamp": "2026-06-17T18:21:44+00:00",
+        "ingestion_time": "2026-06-17T18:22:40.432000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 147.185.132.125 172.31.43.28 50918 45677 6 1 44 1781720504 1781720529 REJECT OK",
+        "event_id": "39733694974701561925325051283589582007804105671802617856"
+      },
+      {
+        "timestamp": "2026-06-17T18:21:44+00:00",
+        "ingestion_time": "2026-06-17T18:22:40.432000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 209.217.225.18 172.31.43.28 51786 23 6 3 120 1781720504 1781720529 REJECT OK",
+        "event_id": "39733694974701561925325051283589582007804105671802617857"
+      },
+      {
+        "timestamp": "2026-06-17T18:21:44+00:00",
+        "ingestion_time": "2026-06-17T18:22:40.432000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 172.234.218.210 172.31.43.28 57994 1224 6 1 52 1781720504 1781720529 REJECT OK",
+        "event_id": "39733694974701561925325051283589582007804105671802617858"
+      },
+      {
+        "timestamp": "2026-06-17T18:21:44+00:00",
+        "ingestion_time": "2026-06-17T18:22:40.432000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 107.150.101.102 172.31.43.28 54358 22054 6 1 40 1781720504 1781720529 REJECT OK",
+        "event_id": "39733694974701561925325051283589582007804105671802617859"
+      },
+      {
+        "timestamp": "2026-06-17T18:21:44+00:00",
+        "ingestion_time": "2026-06-17T18:22:40.432000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 185.150.191.236 172.31.43.28 59212 30000 6 1 40 1781720504 1781720529 REJECT OK",
+        "event_id": "39733694974701561925325051283589582007804105671802617860"
+      },
+      {
+        "timestamp": "2026-06-17T18:21:44+00:00",
+        "ingestion_time": "2026-06-17T18:22:40.432000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 172.31.43.28 3.94.91.31 43953 123 17 1 76 1781720504 1781720529 ACCEPT OK",
+        "event_id": "39733694974701561925325051283589582007804105671802617861"
+      },
+      {
+        "timestamp": "2026-06-17T18:21:44+00:00",
+        "ingestion_time": "2026-06-17T18:22:40.432000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 87.251.64.157 172.31.43.28 55117 41122 6 1 44 1781720504 1781720529 REJECT OK",
+        "event_id": "39733694974701561925325051283589582007804105671802617862"
+      },
+      {
+        "timestamp": "2026-06-17T18:21:44+00:00",
+        "ingestion_time": "2026-06-17T18:22:40.432000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 3.94.91.31 172.31.43.28 123 43953 17 1 76 1781720504 1781720529 ACCEPT OK",
+        "event_id": "39733694974701561925325051283589582007804105671802617863"
+      },
+      {
+        "timestamp": "2026-06-17T18:21:44+00:00",
+        "ingestion_time": "2026-06-17T18:22:40.432000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 35.203.211.139 172.31.43.28 57149 9869 6 1 44 1781720504 1781720529 REJECT OK",
+        "event_id": "39733694974701561925325051283589582007804105671802617864"
+      },
+      {
+        "timestamp": "2026-06-17T18:21:44+00:00",
+        "ingestion_time": "2026-06-17T18:22:40.432000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 35.203.210.55 172.31.43.28 56983 4043 6 1 44 1781720504 1781720529 REJECT OK",
+        "event_id": "39733694974701561925325051283589582007804105671802617865"
+      },
+      {
+        "timestamp": "2026-06-17T18:21:15+00:00",
+        "ingestion_time": "2026-06-17T18:22:25.445000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 66.132.172.121 172.31.43.28 26594 4365 6 1 60 1781720475 1781720504 REJECT OK",
+        "event_id": "39733694327979951167936980160936091943218757766199181312"
+      },
+      {
+        "timestamp": "2026-06-17T18:21:15+00:00",
+        "ingestion_time": "2026-06-17T18:22:25.445000+00:00",
+        "log_group": "VPC-Network-Flow-Logs",
+        "log_stream": "eni-021e3bb027d2f3858-all",
+        "message": "2 170304182618 eni-021e3bb027d2f3858 172.236.123.208 172.31.43.28 58865 31210 6 1 52 1781720475 1781720504 REJECT OK",
+        "event_id": "39733694327979951167936980160936091943218757766199181313"
+      }
+    ],
+    "limitations": [
+      "The AI receives summarized metrics rather than every raw datapoint.",
+      "Only selected CloudWatch log groups are included.",
+      "CloudTrail LookupEvents history is limited by AWS.",
+      "The model must not claim facts not present in this feed."
+    ]
+  },
+  "ai_rca": {
+    "incident_summary": "EC2 instance i-003242303a22425b7 (my-app-test) is running and healthy with a health score of 100. All CloudWatch metrics are within normal ranges: CPU utilization averages 0.88% with a peak of 75.38%, network activity is present, and all status checks are passing (0.0 for all StatusCheckFailed metrics). VPC Flow Logs show normal traffic patterns with accepted connections on ports 443 and 123, and expected REJECTs on non-standard ports. CloudTrail shows a RebootInstances event on 2026-06-16T11:33:36-05:00 by aditya_nair_not_root, and the instance was started at 2026-06-17T13:42:25+00:00. Numerous IAM NoSuchEntityException errors for CloudWatch cross-account roles and an AccessDenied on ListManagedNotificationEvents are present but not instance-impacting.",
+    "health_status": "Healthy",
+    "affected_resource": {
+      "resource_type": "EC2",
+      "resource_id": "i-003242303a22425b7",
+      "region": "us-east-1"
+    },
+    "most_likely_root_cause": {
+      "category": "No active incident",
+      "description": "The instance is operating normally with no detected anomalies impacting health. All status checks pass, CPU and network metrics are healthy, and VPC Flow Logs show expected traffic patterns. The recent reboot (2026-06-16T11:33:36-05:00) preceded the current running state and does not constitute an active issue.",
+      "status": "Inconclusive",
+      "confidence_score": 0
+    },
+    "detected_anomalies": [
+      {
+        "signal": "CloudTrail - IAM NoSuchEntityException",
+        "observation": "Multiple GetRole calls failed with NoSuchEntityException for ServiceRoleForCloudWatchCrossAccountV2 and AWSServiceRoleForCloudWatchCrossAccount roles, indicating missing IAM roles for CloudWatch cross-account monitoring.",
+        "severity": "Low"
+      },
+      {
+        "signal": "CloudTrail - AccessDenied",
+        "observation": "ListManagedNotificationEvents call by aditya_nair_not_root returned AccessDenied, indicating insufficient permissions for managed notifications.",
+        "severity": "Low"
+      },
+      {
+        "signal": "CloudTrail - RebootInstances",
+        "observation": "A RebootInstances action was recorded on 2026-06-16T11:33:36-05:00 by aditya_nair_not_root, approximately 21 hours before the instance was started.",
+        "severity": "Medium"
+      }
+    ],
+    "supporting_evidence": [
+      {
+        "source": "EC2",
+        "observation": "Instance i-003242303a22425b7 is in running state, launched at 2026-06-17T13:42:25+00:00, with private IP 172.31.43.28 in us-east-1d.",
+        "significance": "Confirms the instance is operational and reachable."
+      },
+      {
+        "source": "CloudWatch",
+        "observation": "StatusCheckFailed, StatusCheckFailed_Instance, and StatusCheckFailed_System all report 0.0 across 12 datapoints.",
+        "significance": "All EC2 status checks are passing, indicating healthy instance and system status."
+      },
+      {
+        "source": "CloudWatch",
+        "observation": "CPUUtilization averages 0.88% with a maximum of 75.38% and latest value of 0.55%.",
+        "significance": "CPU usage is generally low with occasional spikes, which is normal for a t3.micro instance."
+      },
+      {
+        "source": "CloudWatch Logs",
+        "observation": "VPC Flow Logs for eni-021e3bb027d2f3858 show ACCEPT entries on ports 443 (HTTPS) and 123 (NTP), with REJECT entries on various non-standard ports.",
+        "significance": "Network traffic patterns are normal with expected security group behavior rejecting unauthorized ports."
+      },
+      {
+        "source": "CloudTrail",
+        "observation": "RebootInstances recorded at 2026-06-16T11:33:36-05:00 by aditya_nair_not_root.",
+        "significance": "A reboot occurred recently; should be correlated with application logs to confirm it was planned."
+      },
+      {
+        "source": "CloudTrail",
+        "observation": "Multiple NoSuchEntityException errors for CloudWatch cross-account roles (ServiceRoleForCloudWatchCrossAccountV2, AWSServiceRoleForCloudWatchCrossAccount).",
+        "significance": "Missing IAM roles may indicate incomplete cross-account monitoring setup but do not impact instance health."
+      },
+      {
+        "source": "Rule Engine",
+        "finding": "Instance is running with matching StartInstances action in CloudTrail, and a recent RebootInstances was recorded.",
+        "significance": "Confirms instance lifecycle events are properly tracked; reboot warrants verification of intent."
+      }
+    ],
+    "incident_timeline": [
+      {
+        "timestamp": "2026-06-16T11:33:36-05:00",
+        "event": "RebootInstances action performed by aditya_nair_not_root (CloudTrail)"
+      },
+      {
+        "timestamp": "2026-06-17T13:42:25+00:00",
+        "event": "Instance i-003242303a22425b7 launched/started"
+      },
+      {
+        "timestamp": "2026-06-17T18:21:15+00:00",
+        "event": "VPC Flow Logs show normal traffic with ACCEPTs on ports 443 and 123, REJECTs on non-standard ports"
+      },
+      {
+        "timestamp": "2026-06-17T18:23:14+00:00",
+        "event": "Latest VPC Flow Log entries recorded, all status checks passing"
+      },
+      {
+        "timestamp": "2026-06-17T18:24:11+00:00",
+        "event": "Telemetry feed last refreshed, health score 100, status Healthy"
+      }
+    ],
+    "possible_impact": [
+      "No current impact detected. Instance is healthy and operational.",
+      "Missing CloudWatch cross-account IAM roles may limit cross-account monitoring visibility.",
+      "AccessDenied on managed notifications may prevent aditya_nair_not_root from viewing notification events."
+    ],
+    "immediate_remediation": [
+      {
+        "priority": "P3",
+        "action": "Verify whether the RebootInstances on 2026-06-16T11:33:36-05:00 was a planned maintenance activity by contacting aditya_nair_not_root.",
+        "automation_safe": false,
+        "approval_required": false
+      },
+      {
+        "priority": "P3",
+        "action": "Review and create missing IAM roles (ServiceRoleForCloudWatchCrossAccountV2, AWSServiceRoleForCloudWatchCrossAccount) if cross-account CloudWatch monitoring is required.",
+        "automation_safe": false,
+        "approval_required": true
+      },
+      {
+        "priority": "P3",
+        "action": "Grant aditya_nair_not_root the necessary permissions for ListManagedNotificationEvents if managed notification access is required.",
+        "automation_safe": false,
+        "approval_required": true
+      }
+    ],
+    "long_term_prevention": [
+      "Implement IAM policy reviews to ensure required service roles exist before services attempt to assume them.",
+      "Set up CloudWatch alarms for StatusCheckFailed metrics to detect future instance health degradation.",
+      "Document and track planned reboots through change management processes.",
+      "Review security group rules to ensure only required ports are open, minimizing rejected connection noise in flow logs.",
+      "Enable detailed monitoring on the instance if more granular metric resolution is needed."
+    ],
+    "missing_evidence": [
+      "Application-level logs to confirm the instance is serving traffic correctly after reboot.",
+      "System logs (syslog, kernel logs) from the instance to verify clean startup after the reboot.",
+      "CloudTrail StartInstances event details to confirm the instance start was intentional.",
+      "Confirmation from aditya_nair_not_root regarding the purpose of the reboot.",
+      "CloudWatch Logs from any application log groups running on the instance."
+    ],
+    "analyst_notes": "Instance i-003242303a22425b7 is currently healthy with a perfect health score of 100. All metrics, status checks, and network flow logs indicate normal operation. The primary items of note are: (1) a RebootInstances event from 2026-06-16 that should be verified as planned, (2) missing IAM roles for CloudWatch cross-account monitoring that generate NoSuchEntityException errors but do not impact instance health, and (3) an AccessDenied error for managed notifications for user aditya_nair_not_root. No active incident is detected. Recommend P3 follow-up on the reboot verification and IAM role cleanup."
+  }
+}

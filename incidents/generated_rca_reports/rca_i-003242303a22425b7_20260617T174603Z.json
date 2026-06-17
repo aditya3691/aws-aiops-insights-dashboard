@@ -1,0 +1,2961 @@
+{
+  "report_metadata": {
+    "report_id": "RCA-i-003242303a22425b7-20260617T174603Z",
+    "created_at": "2026-06-17T17:46:03.008736+00:00",
+    "instance_id": "i-003242303a22425b7",
+    "region": "us-east-1",
+    "ai_provider": "OpenRouter",
+    "ai_model": "openrouter/owl-alpha"
+  },
+  "evidence": {
+    "feed_metadata": {
+      "region": "us-east-1",
+      "instance_id": "i-003242303a22425b7",
+      "last_refreshed": "2026-06-17T17:44:11.455264+00:00",
+      "metric_history_start": "2026-05-18T17:44:11.455264+00:00",
+      "cloudtrail_history_start": "2026-03-19T17:44:11.455264+00:00",
+      "feed_type": "Live dashboard telemetry and historical summary"
+    },
+    "resource": {
+      "instance_id": "i-003242303a22425b7",
+      "name": "my-app-test",
+      "state": "running",
+      "instance_type": "t3.micro",
+      "private_ip": "172.31.43.28",
+      "public_ip": "35.173.252.55",
+      "vpc_id": "vpc-02bd3326419a94b5d",
+      "subnet_id": "subnet-0f515ddcbff422ab7",
+      "availability_zone": "us-east-1d",
+      "security_groups": [
+        "launch-wizard-1"
+      ],
+      "launch_time": "2026-06-17T13:42:25+00:00",
+      "platform": "Linux/UNIX",
+      "architecture": "x86_64"
+    },
+    "health_assessment": {
+      "score": 100,
+      "status": "Healthy",
+      "reasons": []
+    },
+    "metric_summary": {
+      "CPUUtilization": {
+        "average": 0.98,
+        "maximum": 75.38,
+        "minimum": 0.0,
+        "latest": 0.5958159016097961,
+        "datapoint_count": 10,
+        "collector_error": null
+      },
+      "NetworkIn": {
+        "average": 155192.93,
+        "maximum": 71542650.0,
+        "minimum": 0.0,
+        "latest": 45.0,
+        "datapoint_count": 10,
+        "collector_error": null
+      },
+      "NetworkOut": {
+        "average": 1668.74,
+        "maximum": 210247.0,
+        "minimum": 0.0,
+        "latest": 45.0,
+        "datapoint_count": 10,
+        "collector_error": null
+      },
+      "StatusCheckFailed": {
+        "average": 0.0,
+        "maximum": 0.0,
+        "minimum": 0.0,
+        "latest": 0.0,
+        "datapoint_count": 10,
+        "collector_error": null
+      },
+      "StatusCheckFailed_Instance": {
+        "average": 0.0,
+        "maximum": 0.0,
+        "minimum": 0.0,
+        "latest": 0.0,
+        "datapoint_count": 10,
+        "collector_error": null
+      },
+      "StatusCheckFailed_System": {
+        "average": 0.0,
+        "maximum": 0.0,
+        "minimum": 0.0,
+        "latest": 0.0,
+        "datapoint_count": 10,
+        "collector_error": null
+      }
+    },
+    "recent_change_events": [
+      {
+        "event_id": "e9b1809f-e65a-43ce-bffb-207ed63016f6",
+        "event_name": "ListNotificationHubs",
+        "event_time": "2026-06-17T12:42:42-05:00",
+        "username": "root",
+        "event_source": "notifications.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "e918c793-b390-4bcb-a398-8a882a4d8ff4",
+        "event_name": "GetAccountPlanState",
+        "event_time": "2026-06-17T12:42:41-05:00",
+        "username": "root",
+        "event_source": "freetier.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "ResourceNotFoundException",
+        "error_message": "Missing data for account: 170304182618",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "65f17d60-eefd-4e56-be88-44af0e1a8842",
+        "event_name": "DescribeInstances",
+        "event_time": "2026-06-17T12:42:40-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "AWS Internal",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": 100,
+          "instancesSet": {},
+          "filterSet": {
+            "items": [
+              {
+                "name": "instance-state-name",
+                "valueSet": {
+                  "items": [
+                    {
+                      "value": "running"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "ea72f467-c9fd-4914-8e98-3b789786ddcf",
+        "event_name": "DescribeInstances",
+        "event_time": "2026-06-17T12:42:40-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "AWS Internal",
+        "resources": [],
+        "referenced_instance_ids": [
+          "i-003242303a22425b7"
+        ],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "instancesSet": {
+            "items": [
+              {
+                "instanceId": "i-003242303a22425b7"
+              }
+            ]
+          },
+          "filterSet": {}
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "efb7804e-b551-45bc-8524-e24092cc9b03",
+        "event_name": "DescribeInstanceStatus",
+        "event_time": "2026-06-17T12:42:40-05:00",
+        "username": "root",
+        "event_source": "ec2.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "AWS Internal",
+        "resources": [],
+        "referenced_instance_ids": [
+          "i-003242303a22425b7"
+        ],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "instancesSet": {
+            "items": [
+              {
+                "instanceId": "i-003242303a22425b7"
+              }
+            ]
+          },
+          "filterSet": {},
+          "includeAllInstances": false
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "1bd5f30c-cd53-4998-a3c5-2976e400b470",
+        "event_name": "GetDatabases",
+        "event_time": "2026-06-17T12:40:45-05:00",
+        "username": "resource-explorer-2",
+        "event_source": "glue.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "attributesToGet": [
+            "NAME"
+          ]
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "6caa6a5a-77e3-329d-85e1-f706a5c99d23",
+        "event_name": "AssumeRole",
+        "event_time": "2026-06-17T12:40:45-05:00",
+        "username": "Unknown",
+        "event_source": "sts.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [
+          {
+            "resource_type": "AWS::IAM::AccessKey",
+            "resource_name": "ASIASPJXLTFNFZXWXXMU"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::IAM::Role",
+            "resource_name": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer"
+          }
+        ],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "roleArn": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer",
+          "roleSessionName": "resource-explorer-2"
+        },
+        "response_elements": {
+          "credentials": {
+            "accessKeyId": "ASIASPJXLTFNFZXWXXMU",
+            "sessionToken": "IQoJb3JpZ2luX2VjEMr//////////wEaCXVzLWVhc3QtMSJHMEUCIQCvbCfjde7W8gfb2/eNgLrOs7jXbSE2u5wXsEoFI1aOFAIgM/6qxntuLqaBm2f6rWOe8x7oBBIH7rVOxpmQFBtQhxYq+wIIk///////////ARAAGgwxNzAzMDQxODI2MTgiDIN5UWogVuDWO7+6VyrPAjoSLaFGGL6/Sg2L5DwGPaEphf+RPYlTb6a+WLHygslpqVx5++O2glixFxJ5tAvmi/tc3niY0arfLfwklNQpLwCmCQQYI9LfCpSBSyMf5Ao9/2VYN+I5fWT0E0UZDayL3riYqxjzCQ1exSGAf6LosWGSiRdqoLTyJIk2cj+8XWXlEdzIMTYomhcNBAOe4FBAOdNUCbD8WKb2NC+RWIer9xwbT9+eEH07HnDwqZLydUOFOmKdvk8JfVFkcPnSvJuB6Ad9PcGIul1cih8wVfGJjHYZ/2G9TRdLH0DjGqWwBdkhXr2c5UXaF3tZ7ge0PfOLPDiuAwpHuZqSDnnl5NZqOu0LQkpSDR60ihBrY5oF2NGjWYN4YgfkgU/8FYHI/QUO8h9Rzt7YW3ZB6Z7cs30gnx/7+zcTubH1WAP5zBvWpWgQqcM2iOiVc2LJa5BL1KhhMJ24y9EGOr0Bg8OSZSC5nQk4/O/WiHdjeGtVi0yftZ424+O4lUeVoADMuqlQbKkuCpqZGeg17kERArSMjpw88VHoXIEV+exS5yHIqG4yx3JDBarCFouqf5ZhGhDaU75om+ZisRm7Qa2607TY5/NSQl/q7WGv/+09w//1xrbZG3yOBAOwWh5KxYwYWb93bdvA2JW9CkrTWpB434RfLV6WKf1BwvrcpoiZlyemHjb3m3ezXLRv++9yAYJP6dUECCNTP1URfIxL",
+            "expiration": "Jun 17, 2026, 6:40:45 PM"
+          },
+          "assumedRoleUser": {
+            "assumedRoleId": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2",
+            "arn": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          }
+        }
+      },
+      {
+        "event_id": "fc88e2c1-d7fb-4a29-b30b-cf2f43dbadf6",
+        "event_name": "ListManagedNotificationEvents",
+        "event_time": "2026-06-17T12:40:36-05:00",
+        "username": "root",
+        "event_source": "notifications.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": "100",
+          "locale": "en_US"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "09ee93d9-b063-3d30-8745-77f15be1584b",
+        "event_name": "AssumeRole",
+        "event_time": "2026-06-17T12:38:32-05:00",
+        "username": "Unknown",
+        "event_source": "sts.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [
+          {
+            "resource_type": "AWS::IAM::AccessKey",
+            "resource_name": "ASIASPJXLTFNKIPOR3L3"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::IAM::Role",
+            "resource_name": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer"
+          }
+        ],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "roleArn": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer",
+          "roleSessionName": "resource-explorer-2"
+        },
+        "response_elements": {
+          "credentials": {
+            "accessKeyId": "ASIASPJXLTFNKIPOR3L3",
+            "sessionToken": "IQoJb3JpZ2luX2VjEMr//////////wEaCXVzLWVhc3QtMSJHMEUCIQC2INmMhGAOcA6MBY2uu7sqLv7a7A8F2xRPYiRK8lg9/AIgURi+zf+6k+CwrpGqwbFnPQhwjoYH2QUXH13DK7cXBkUq+wIIk///////////ARAAGgwxNzAzMDQxODI2MTgiDDBcZcJnLBkslr1qLyrPAvPa+gCdJw7hfBaRDFlZ5iqRtELmz3zA9XlmrUwGm4ssPlfgVc+HggFW5tjFx8g8IEGvkY4Og4odtdpa2oMgOSXdRftSVN5pEkoBlh7AOVciQHW5EGieI5FZLZArIwOrLUvP/vqN00KWyZV+EeRYvXadcbbyPd1ErGVWOTOHv+8pgMWBEVVJn/BAICMxatT2QsyEVrJXT3wIBvqQRcU28Nz4IIBt09XTyz1W8ktyB0BtLfLSoRwhaC2pSkhRQzYlj7Hn4WUjUp2cs5AWg6Oo5TOXatdl4OZ6WndiKStsFkpYfRMWRG1AfUCd0Ono0mjypKqsM8v0YQ+q+ZeGJQMBndGZVSEWbiDuFdVMg8OwprK2YcI9VXBPiZ7h0n9Zf1wWobCQFyyituYBItxUz6hIPdRBJyUZv9OESKS7Qafvpb+tn4Ii5G0DqrZJkmK+ysqEMJi3y9EGOr0B5nWWtt0qF//q/bfk5JrEbNXI1aWmVjTuQu8sPvNCiaArBI5tnA0mcR+f+RtKCYJyJPn2YS+bOwm7uCzMVxpjIGaDADVWIjGgqu5bd9FNriVHXbgJWW2PvueWS1E3kAyu0W5qiQet25FvKIyuGzze2R+bVMBLU0r76b3aqetAm0iDsNp29SKUD+8S+pmaNk7BQktQ9541Urt1/n6KQ/g0himqhHq/uXfCFUTyeXFNSO8llFIWiQHJyfoyfjlE",
+            "expiration": "Jun 17, 2026, 6:38:32 PM"
+          },
+          "assumedRoleUser": {
+            "assumedRoleId": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2",
+            "arn": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          }
+        }
+      },
+      {
+        "event_id": "a9cc8935-2343-4b9a-870a-daf8f13be466",
+        "event_name": "ListWorkspaces",
+        "event_time": "2026-06-17T12:38:32-05:00",
+        "username": "resource-explorer-2",
+        "event_source": "iottwinmaker.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": 1
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "d93fd7a1-ade9-408b-9038-c6dad4542676",
+        "event_name": "ListManagedNotificationEvents",
+        "event_time": "2026-06-17T12:37:56-05:00",
+        "username": "root",
+        "event_source": "notifications.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": "100",
+          "locale": "en_US"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "0908513f-359e-3157-a78a-a54f1a961e5b",
+        "event_name": "AssumeRole",
+        "event_time": "2026-06-17T12:35:02-05:00",
+        "username": "Unknown",
+        "event_source": "sts.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [
+          {
+            "resource_type": "AWS::IAM::AccessKey",
+            "resource_name": "ASIASPJXLTFNG5HM6OPO"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          },
+          {
+            "resource_type": "AWS::IAM::Role",
+            "resource_name": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer"
+          }
+        ],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "roleArn": "arn:aws:iam::170304182618:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer",
+          "roleSessionName": "resource-explorer-2"
+        },
+        "response_elements": {
+          "credentials": {
+            "accessKeyId": "ASIASPJXLTFNG5HM6OPO",
+            "sessionToken": "IQoJb3JpZ2luX2VjEMr//////////wEaCXVzLWVhc3QtMSJHMEUCIQDMSZg1kM83AhoM1c0CywVpTaqluYKnww+VLdr9B2HLsgIgLPPUKyDcpa83uOqXZ0cpgJbvJK+unvgBU868uynpEiAq+wIIk///////////ARAAGgwxNzAzMDQxODI2MTgiDHtnaNMBytG0cFHCQyrPAnCuWTnHRs3jMtjblIfhX/3lGMc2Q88pAthnQOjG0yAXcQPtaJTnKwIwW+fPQYfjggu/e2l2BR9QzVxyaeLrlGqTCCcBB9LO9dwb/CsMq6EmZYcpXcwWaciGa1FwWLA+Vh8BfPGyrsAPonQSMx7Cdb2k+hUWRBblXY+KKnKHBI7JN8CQrAHF7QRy0j1aZTiL5J3uDrdZN8BJX3a1EBSzwsJzIZIbhMR7sPCXN6AbFizXg+zkYA9V1enO1UBqGVSX3xg5USfmtRqaU/reo5Xy7IObluYx/K2Qc9ix4WTdZZZAr/FqeQ4Y34fYQz4HiTSETtZ0LRdprsBRPIDlw+MM+QiqkacR461LHgOEX8KKmrCqr8BZNDEOcidCPa969bzUo3MiFdESM7zEEzAVbTzQeEWcXL81h4pq2w0oJ0IrRzv1Ri6Wq/mBK69stHgLLsSoMMa1y9EGOr0BpbjPFLTpkkkY9FswCfBjf6OKs04F5PBiGbg5G9xZljxaQEktAIL8oBzilsZt7RKN9YT/BPOYlQB1GYvAGwYSqFAaxwlJaIWXrsE6Trugx4nN/6P+AwKy8+IOgXjmy9+f/XicSMk48gMplSd3Ioq6FH9gJxqjp8OcF7sl4eyBmgKHmEqT49Wg+uQ+N/opyhArUtT/eeYQXwheM7lrJ8R+USOdWEKyxrcT6qTTrlgprGsOk3O7j3UDAnsEdFu7",
+            "expiration": "Jun 17, 2026, 6:35:02 PM"
+          },
+          "assumedRoleUser": {
+            "assumedRoleId": "AROASPJXLTFNCRSBQQCSW:resource-explorer-2",
+            "arn": "arn:aws:sts::170304182618:assumed-role/AWSServiceRoleForResourceExplorer/resource-explorer-2"
+          }
+        }
+      },
+      {
+        "event_id": "aac5575b-40f2-4c8d-96ac-f6953977a651",
+        "event_name": "ListResources",
+        "event_time": "2026-06-17T12:35:02-05:00",
+        "username": "resource-explorer-2",
+        "event_source": "cloudcontrolapi.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "typeName": "AWS::ElasticLoadBalancingV2::LoadBalancer"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "de2b27a1-3c13-4e72-817b-ccfd3bef8e9e",
+        "event_name": "DescribeLoadBalancers",
+        "event_time": "2026-06-17T12:35:02-05:00",
+        "username": "resource-explorer-2",
+        "event_source": "elasticloadbalancing.amazonaws.com",
+        "source_ip": "resource-explorer-2.amazonaws.com",
+        "user_agent": "resource-explorer-2.amazonaws.com",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "18f0f4c7-f8b0-3c3e-af62-4d71d6a5ff48",
+        "event_name": "AssumeRole",
+        "event_time": "2026-06-17T12:32:31-05:00",
+        "username": "Unknown",
+        "event_source": "sts.amazonaws.com",
+        "source_ip": "ec2.amazonaws.com",
+        "user_agent": "ec2.amazonaws.com",
+        "resources": [
+          {
+            "resource_type": "AWS::IAM::AccessKey",
+            "resource_name": "ASIASPJXLTFNILEHFHIS"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "i-003242303a22425b7"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "arn:aws:sts::170304182618:assumed-role/ec2-cloudwatch-monitor/i-003242303a22425b7"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "AROASPJXLTFNNU2MDIJPO:i-003242303a22425b7"
+          },
+          {
+            "resource_type": "AWS::IAM::Role",
+            "resource_name": "arn:aws:iam::170304182618:role/ec2-cloudwatch-monitor"
+          }
+        ],
+        "referenced_instance_ids": [],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "roleArn": "arn:aws:iam::170304182618:role/ec2-cloudwatch-monitor",
+          "roleSessionName": "i-003242303a22425b7"
+        },
+        "response_elements": {
+          "credentials": {
+            "accessKeyId": "ASIASPJXLTFNILEHFHIS",
+            "sessionToken": "IQoJb3JpZ2luX2VjEMr//////////wEaCXVzLWVhc3QtMSJHMEUCICeMMt+3LeXtkyJs8dM/24pAM3cRwkFgsNx3Ch8tEoHyAiEAqSnJZST1LIXPnM12RsaIwim8hRWuFNnPIVLcxfPl2TQqxAUIk///////////ARAAGgwxNzAzMDQxODI2MTgiDGzEComEsE181cBv9SqYBb4lx5JvIzlMP9rt+Lprl7eJ0FWoBX5aqFd6U5LWd+nEh2QtQUfiNwvQyyuyePp0YgqBnFdOsgivqh7PeNdvsF0gATNXhEMBcXqHOB4M8tb8CXIEjl/PN5fIjUuGJZNGbXoRCz4XJAqdlDQHTi4XrJf0rWtDZkydslfSU1Ma7MC5TQH3/kof+PpZyF5rf21ShWmIL+nnugnbhQmes/hADeARhSTmgN1ur5xwOq53WC5rvtoq0trcn0K1QqALYsQ77AfZy7WwFXBi2RKf+asTDG0IGMsCwCXrtT3dcp5sDmeQ+JsIs3msMq/pI2Qsa4rkHb4Y3lkWrHYTt9CcD2TWdFLLwZ6LUHGrMLQgLbmrE51s8LYYg3Ce/E+qeXtYNIiQG9P2830TRcGY0RIriYanxm4/2Zd7YIYxyjXUEe4TMgk0kTUYvUi7/84Vdj1hEkpYJbq3n5H2kJ519+AXFsMflE/uJqwQSwikjMmehafwsZH7Xa0JROazXxuhVFjmZJ0kuaSsSSoRngHe69mWMeIlfuS2OAg8kB3N2eqgS+gPb+OpOvpO1W1pGwE5UizOGdz8lgCk6AlB9X5qpxLrS9xyMNuigqE/ntblDVfR9YV6jXDnuXbsPu03WrnV4UAGHcJ7sWRXh3nE/AWDLX/qHG7Td5zwniP/iENr/0R26VknxQz02YdhXJaklwR/pl791LG2UwMPvRpLp4dPDcjZe+dbvJXHgVvPmimG005TKoa1dvCHyinI13UGgIF8ObIR8ZbMypFs0+b1HxaAeujTJhNzN90tgNfGmAvca9pWVyijIzcq4oIpR86M9eGqXQtDxZmY8LoXoZHGOYyd9nQhHtJyZ1H7eP5/30Zk1KwnciKg98MRM9+8LppAUBYwr7TL0QY6sQGKdxfEBI1h9vQgfie39tIUbG1M3V52EaqqXtDXX4XtXblhiZN2daLXncDtkU8iGTKQP9CI40X/LLl/GVXus+Yd5lKJ50HAL/2pS3eBhk+EGjC6kOMtuNhWleCg86lgnUtTzq9bDQdDC52DChcd+LyI9mMbWxzi6bEr+h+2KKI7I4GYUH7xr1ipm9/IlfY5zBQylXBHQzz2JuhA1RdzBF39gTjcyMueIdr9sLxaTJGs3k0=",
+            "expiration": "Jun 17, 2026, 11:42:06\u202fPM"
+          },
+          "assumedRoleUser": {
+            "assumedRoleId": "AROASPJXLTFNNU2MDIJPO:i-003242303a22425b7",
+            "arn": "arn:aws:sts::170304182618:assumed-role/ec2-cloudwatch-monitor/i-003242303a22425b7"
+          },
+          "packedPolicySize": 1
+        }
+      },
+      {
+        "event_id": "d078aa9b-4b1b-3675-8308-11a6ce7f5d5f",
+        "event_name": "AssumeRole",
+        "event_time": "2026-06-17T12:32:31-05:00",
+        "username": "Unknown",
+        "event_source": "sts.amazonaws.com",
+        "source_ip": "ec2.amazonaws.com",
+        "user_agent": "ec2.amazonaws.com",
+        "resources": [
+          {
+            "resource_type": "AWS::IAM::AccessKey",
+            "resource_name": "ASIASPJXLTFNEFREC4YZ"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "i-003242303a22425b7"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "arn:aws:sts::170304182618:assumed-role/ec2-cloudwatch-monitor/i-003242303a22425b7"
+          },
+          {
+            "resource_type": "AWS::STS::AssumedRole",
+            "resource_name": "AROASPJXLTFNNU2MDIJPO:i-003242303a22425b7"
+          },
+          {
+            "resource_type": "AWS::IAM::Role",
+            "resource_name": "arn:aws:iam::170304182618:role/ec2-cloudwatch-monitor"
+          }
+        ],
+        "referenced_instance_ids": [],
+        "is_instance_related": true,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "roleArn": "arn:aws:iam::170304182618:role/ec2-cloudwatch-monitor",
+          "roleSessionName": "i-003242303a22425b7"
+        },
+        "response_elements": {
+          "credentials": {
+            "accessKeyId": "ASIASPJXLTFNEFREC4YZ",
+            "sessionToken": "IQoJb3JpZ2luX2VjEMr//////////wEaCXVzLWVhc3QtMSJHMEUCICEpxaOONdf3etEPSPqqRpdgxVl+vdjCJLbnQq5uVq6dAiEA+JkcYYE4PJaYkPzlfYJ26BBIEgQYcEWZWcKR7edFTmYqxAUIk///////////ARAAGgwxNzAzMDQxODI2MTgiDMtcZeA81o7ZkYUpdyqYBTmcknqJBOBidbza8KzBh0zTR36ywVVgZJZ6qNnOgbsADd7dQDeOQ4fHpd4D+lyP2h1tf78/hSVxbGQsQExFPdxdkOqeXjwzWvmuIeso9IGvXys9w9Wu4EeER6tK/L5p7hjfBlfFaC3zCVdptN60SlmxgtxBoQOr6v2m04AoxPZ92gy26Ofs2445iljb3I8fTS0stWRrch+BFGvRjEaN4gzaw+n/v3RNfCVREKLI4Sv7S9jD0A+mFJtqN823rb1IdUEFUHQ/19x/tCMzKLHvAqBTtRYN71LkrNCG4ZQFWuDTQLp9k99iG+YVdYnzyLslskyR+0/zjeZhuO/4D3ItdFJDU2QEP/R9R6zOuE2KCWYja+98S7bElrVkywJxuxcRdJjbZzeOkx6rg5N4MTvhCXmfnoxvHRQyX70mhi5j6grHew9NF0H47d2whgvV9bd6/Fh8FJPg9OYp57W8jgtpVjFnpmU9/n7ddx2XVSKGIIgRQ/EHlyUQRuS1DJhmFY3DsJ0bmAIinTOiFvwMsE5ijSCVvSsehQFAEMjFhraQCAyDVCUker/QMy9cMhCfdMDaUYEGouMN4+48YWJR4UXCCYAotAZXlIfbiJHlkx9V0mSVj/ClI+Fgery5VLDC+YnQnYjuVwhcAkAUKFJ07NsaWYBHwzoZLX0ytJwZIhM1SfCB975epG3cbM66szgCPUzqucfxvfh/0OdUjbhk0PcO0zNIeWkko5Vct9+eTJfZFTizE+BiYYNI764TFBpyaUabyPUeswZNOWH+J49ABUZL1zyvtF4LjaooX0VrF9oGs2lbyk2Og1uohcNlGpOVHNcrw+zB+YN8Te5PasMnot4XZJWQKyCFLQ6GLOjjuzv+V6P200MNnitag2Qwr7TL0QY6sQFhZQQ77ShR0u6zZAhYdJQL6p3GiaTq8yGi8Tw2ioZHyseRh6RYNBIsjvtTWDBYtekxXu3kvg9hvyC3e3NvETLA+ohbKIOXASiYfoZa/4A0ywPx8wdmrZOY08Xo6jyP3AmF9o+xYImFy6bAqkKvs5ELqqIOaD/ACCkROgMiCGVsctFrDIFf8cL9S5w6tdOTImv6tyMfBDXSHTrcytbACurhzfxR63qvoQ60LzHwILnWxQU=",
+            "expiration": "Jun 17, 2026, 11:50:09\u202fPM"
+          },
+          "assumedRoleUser": {
+            "assumedRoleId": "AROASPJXLTFNNU2MDIJPO:i-003242303a22425b7",
+            "arn": "arn:aws:sts::170304182618:assumed-role/ec2-cloudwatch-monitor/i-003242303a22425b7"
+          },
+          "packedPolicySize": 1
+        }
+      },
+      {
+        "event_id": "ef5e0c0c-881d-4a35-8dbd-807e22c622db",
+        "event_name": "ListManagedNotificationEvents",
+        "event_time": "2026-06-17T12:20:35-05:00",
+        "username": "root",
+        "event_source": "notifications.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": "100",
+          "locale": "en_US"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "fa1edb05-96c2-4e91-a712-647b4894e256",
+        "event_name": "ListManagedNotificationEvents",
+        "event_time": "2026-06-17T12:19:35-05:00",
+        "username": "root",
+        "event_source": "notifications.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": "100",
+          "locale": "en_US"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "bcbf013d-73b4-4762-b43e-2287b08180b7",
+        "event_name": "ListManagedNotificationEvents",
+        "event_time": "2026-06-17T12:16:35-05:00",
+        "username": "root",
+        "event_source": "notifications.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": "100",
+          "locale": "en_US"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "14746570-7635-46f2-84e2-41b8d4abbe8c",
+        "event_name": "ListManagedNotificationEvents",
+        "event_time": "2026-06-17T12:15:35-05:00",
+        "username": "root",
+        "event_source": "notifications.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": "100",
+          "locale": "en_US"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "36584619-f56b-4b3b-873c-41d45ebebd60",
+        "event_name": "ListManagedNotificationEvents",
+        "event_time": "2026-06-17T12:11:55-05:00",
+        "username": "root",
+        "event_source": "notifications.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": "100",
+          "locale": "en_US"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "860927bc-900f-4eb0-b180-33e1dac91b84",
+        "event_name": "ListManagedNotificationEvents",
+        "event_time": "2026-06-17T12:11:35-05:00",
+        "username": "root",
+        "event_source": "notifications.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": "100",
+          "locale": "en_US"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "1d7f14a1-b7bc-4262-9e05-11d6369b42ed",
+        "event_name": "ListManagedNotificationEvents",
+        "event_time": "2026-06-17T12:09:55-05:00",
+        "username": "root",
+        "event_source": "notifications.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": "100",
+          "locale": "en_US"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "82ad9332-9723-4728-a3c9-63be49a04890",
+        "event_name": "ListManagedNotificationEvents",
+        "event_time": "2026-06-17T12:07:35-05:00",
+        "username": "root",
+        "event_source": "notifications.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": "100",
+          "locale": "en_US"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "ba0a45e1-e407-40fa-9af8-4ce6887bceab",
+        "event_name": "ListManagedNotificationEvents",
+        "event_time": "2026-06-17T12:05:55-05:00",
+        "username": "root",
+        "event_source": "notifications.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": "100",
+          "locale": "en_US"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "6a549334-b92b-45a7-a0e6-362e6978424a",
+        "event_name": "ListManagedNotificationEvents",
+        "event_time": "2026-06-17T12:05:19-05:00",
+        "username": "root",
+        "event_source": "notifications.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": "100",
+          "locale": "en_US"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "492a4480-0225-4ffa-9793-94f402d18bb4",
+        "event_name": "DescribeAlarms",
+        "event_time": "2026-06-17T12:04:34-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "monitoring.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "alarmNames": [],
+          "alarmTypes": [
+            "MetricAlarm",
+            "CompositeAlarm"
+          ],
+          "stateValue": "INSUFFICIENT_DATA",
+          "excludeAutoscalingAlarms": false,
+          "maxRecords": 51
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "cededee8-54a3-448f-8794-6d14bd445dab",
+        "event_name": "DescribeAlarms",
+        "event_time": "2026-06-17T12:04:34-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "monitoring.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "alarmNames": [],
+          "alarmTypes": [
+            "MetricAlarm",
+            "CompositeAlarm"
+          ],
+          "stateValue": "ALARM",
+          "excludeAutoscalingAlarms": false,
+          "maxRecords": 51
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "e0c9574a-b544-47a0-b63f-5ac4e55c9df3",
+        "event_name": "DescribeAlarms",
+        "event_time": "2026-06-17T12:04:34-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "monitoring.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "alarmNames": [],
+          "alarmTypes": [
+            "MetricAlarm",
+            "CompositeAlarm"
+          ],
+          "stateValue": "OK",
+          "excludeAutoscalingAlarms": false,
+          "maxRecords": 51
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "20d99650-85f2-49c9-a297-042cb6f9c83c",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:54-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "onlyAttached": false,
+          "marker": "AFwA0++Z+JEnc93Jj62HWeO2XJ5xViN1O5/iKdx337emTyb44P0aN+QTjrEUkynXz59FMnaNOHTVmTZ8bnQzeuyN3uCPjd4iO6CQuc0r9rc+43wh6m22d4dGx1kOmub/Ad33",
+          "maxItems": 1000
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "58580fb5-273a-4708-ab3f-2d6fac61182d",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:53-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "onlyAttached": false,
+          "maxItems": 1000
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "68ce8f68-e323-46cb-a92f-3ccd12484f26",
+        "event_name": "DescribeMetricFilters",
+        "event_time": "2026-06-17T12:03:35-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "limit": 50
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "0678febb-f901-46fa-a3b0-726d5cedbfcc",
+        "event_name": "DescribeAlarms",
+        "event_time": "2026-06-17T12:03:34-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "monitoring.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "alarmNames": [],
+          "alarmTypes": [
+            "MetricAlarm",
+            "CompositeAlarm"
+          ],
+          "stateValue": "ALARM",
+          "excludeAutoscalingAlarms": false,
+          "maxRecords": 51
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "48523eb4-2d93-462d-8e17-372c0c089a60",
+        "event_name": "DescribeAlarms",
+        "event_time": "2026-06-17T12:03:34-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "monitoring.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "alarmNames": [],
+          "alarmTypes": [
+            "MetricAlarm",
+            "CompositeAlarm"
+          ],
+          "stateValue": "OK",
+          "excludeAutoscalingAlarms": false,
+          "maxRecords": 51
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "778adeac-9267-41fa-bfc4-25c365f0f9a7",
+        "event_name": "DescribeAlarms",
+        "event_time": "2026-06-17T12:03:34-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "monitoring.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "alarmNames": [],
+          "alarmTypes": [
+            "MetricAlarm",
+            "CompositeAlarm"
+          ],
+          "stateValue": "INSUFFICIENT_DATA",
+          "excludeAutoscalingAlarms": false,
+          "maxRecords": 51
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "13f2e29f-12c3-4f9f-9358-e0566828c666",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:07-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "1523b319-cc7c-45e7-a136-cbd478a547a8",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:07-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "162482fd-0465-48d3-9c78-5e635523720d",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:07-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "180efce3-a784-4a01-b07f-6ef5dbcdccd6",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:07-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "1e3ee02f-2769-45e1-9427-4bde5a3583e3",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:07-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "35fbd853-36b1-4de6-b16d-cfabba1e1c87",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:07-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "360660e3-9377-4f28-964c-2b7196a97e68",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:07-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "3ad1ba66-eb90-4c45-b1e7-5099c7847df3",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:07-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "3fcb4e51-8714-4258-adb3-d8ecbd18e4b8",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:07-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "4a499147-df4a-4aa0-af6d-cd919a5ef4bf",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:07-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "53cc1885-a3ca-45ad-81d7-01d2564aafd4",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:07-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "603cde4c-9074-45a1-a45b-a15ea33462db",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:07-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "670a81d6-2779-4a07-a898-6fe6956158f6",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:07-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "6b8cf372-3394-4873-aa6e-02091e2a0953",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:07-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "6f6e9b3a-aeeb-4fb3-a7fe-82b6b335b49b",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:07-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "74571b3c-e2c6-4e81-9cfb-afaec3e12751",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:07-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "78edf4ad-c7d5-42a5-99d9-b4ae96522587",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:07-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "7927515a-865f-4be9-a1a4-2431081961d4",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:07-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "7c885b07-9d00-47d8-a0a7-44fb9386c655",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:07-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "8a6ed974-96a6-45cb-a48c-c6b50f6503b1",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:07-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "95189085-c2f6-4d92-9b20-718d698a18c5",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:07-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "9baef845-2f3a-4b74-a8c0-a4705e3def86",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:07-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "9fb0c117-1e81-4b77-b5cb-bd2633d5b155",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:07-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "a144dc9e-662a-4fb4-9b40-a9b4f9e5c156",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:07-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "ac7f6775-1789-4419-b2ce-1babf39e1d70",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:07-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "b5ad0147-8737-4613-a1a3-203dd476ff18",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:07-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "b6bd8625-3e53-4b7d-9c6a-0598e9b040ef",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:07-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "b7c266c4-1a51-4e88-b898-675d5a1f4262",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:07-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "bfb09d5f-a504-4d76-b77e-c6b6c9cf3fe4",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:07-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "c38a48d7-df3d-4e06-a19a-ba71354aec02",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:07-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "d6ce4e8b-3a1c-4602-b6c3-3f796762580f",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:07-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "d7152101-efdf-407f-99b8-0cd0d028648d",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:07-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "e10d5c8a-154c-40f7-8a7a-94e3a3875a52",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:07-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "e640ff2e-e90d-4824-9bd1-07707d81b1f3",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:07-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "e70c3ee5-eb90-4fe4-bfb0-efdd859a118f",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:07-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "e96926b1-0394-4cb4-9571-adf5ca6ed8cf",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:07-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "ec3b07e8-a28f-4c96-9a88-28764fa50401",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:07-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "f502bdd8-fa41-4690-9eda-d71da32b2b36",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:07-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "f7e858d5-4597-450c-a1ce-12632dd2ffaa",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:07-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "f92d12bc-08ea-49e2-a703-b108f62c24d9",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:07-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "6911a34d-048e-409e-80ad-14a7e195860b",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:06-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "7ea6d97f-ebaa-4641-abb6-93ee568e7547",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:06-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "8e0d52c8-d6bd-4a4f-b0e4-63bd83dcf205",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:06-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "f0fe6f4f-5375-4453-982d-8d9017b73a9f",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:03:06-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "scope": "AWS",
+          "onlyAttached": false,
+          "pathPrefix": "/"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "4d065355-62a0-42cd-a840-26103e4a91c7",
+        "event_name": "ValidatePolicy",
+        "event_time": "2026-06-17T12:02:47-05:00",
+        "username": "root",
+        "event_source": "access-analyzer.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "policyDocument": "{\r\n  \"Version\": \"2012-10-17\",\r\n  \"Statement\": [\r\n    {\r\n      \"Sid\": \"AllowVPCFlowLogsToAssume\",\r\n      \"Effect\": \"Allow\",\r\n      \"Principal\": {\r\n        \"Service\": \"vpc-flow-logs.amazonaws.com\"\r\n      },\r\n      \"Action\": \"sts:AssumeRole\"\r\n    }\r\n  ]\r\n}",
+          "locale": "EN",
+          "validatePolicyResourceType": "AWS::IAM::AssumeRolePolicyDocument",
+          "policyType": "RESOURCE_POLICY"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "1fa5846e-370e-4b18-8fd5-355e5a934b26",
+        "event_name": "DescribeAlarms",
+        "event_time": "2026-06-17T12:02:35-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "monitoring.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "alarmNames": [],
+          "alarmTypes": [
+            "MetricAlarm",
+            "CompositeAlarm"
+          ],
+          "stateValue": "ALARM",
+          "excludeAutoscalingAlarms": false,
+          "maxRecords": 51
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "46a816f4-10ac-40a8-be6f-03ae57f32013",
+        "event_name": "DescribeAlarms",
+        "event_time": "2026-06-17T12:02:35-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "monitoring.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "alarmNames": [],
+          "alarmTypes": [
+            "MetricAlarm",
+            "CompositeAlarm"
+          ],
+          "stateValue": "INSUFFICIENT_DATA",
+          "excludeAutoscalingAlarms": false,
+          "maxRecords": 51
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "7cefb0c3-4737-4072-a79e-b55f91f4302b",
+        "event_name": "DescribeAlarms",
+        "event_time": "2026-06-17T12:02:35-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "monitoring.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "alarmNames": [],
+          "alarmTypes": [
+            "MetricAlarm",
+            "CompositeAlarm"
+          ],
+          "stateValue": "OK",
+          "excludeAutoscalingAlarms": false,
+          "maxRecords": 51
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "d2c02dfa-1386-4161-9c3f-88478012f5b3",
+        "event_name": "ValidatePolicy",
+        "event_time": "2026-06-17T12:02:04-05:00",
+        "username": "root",
+        "event_source": "access-analyzer.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "policyDocument": "{\n\t\"Version\": \"2012-10-17\",\n\t\"Statement\": [\n\t\t{\n\t\t\t\"Sid\": \"Statement1\",\n\t\t\t\"Effect\": \"Allow\",\n\t\t\t\"Principal\": {},\n\t\t\t\"Action\": \"sts:AssumeRole\"\n\t\t}\n\t]\n}",
+          "locale": "EN",
+          "validatePolicyResourceType": "AWS::IAM::AssumeRolePolicyDocument",
+          "policyType": "RESOURCE_POLICY"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "69e2fc6a-d364-4464-83dd-fbdc57a9b546",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:02:03-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "onlyAttached": false,
+          "marker": "AEUULSy9iEwAZ92Q6jbgIAaCbGFvBN6+7/jpClgKglrRvqEHRaCM10jkDC4AUIsQZoAT1T12kRWl1tSsVKuZFwCpkvEZis+PpJ38GTjKQapfCWRUyObNNyPO2k4pZy9Pck2l",
+          "maxItems": 1000
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "65b7dc08-ac19-46c8-a796-72082b71729e",
+        "event_name": "ListPolicies",
+        "event_time": "2026-06-17T12:02:01-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "onlyAttached": false,
+          "maxItems": 1000
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "70c8fce4-c083-4f3b-8d71-204d170831c3",
+        "event_name": "ListSAMLProviders",
+        "event_time": "2026-06-17T12:02:01-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "8666e984-a7fc-411d-9225-9c188d3528ff",
+        "event_name": "ListOpenIDConnectProviders",
+        "event_time": "2026-06-17T12:02:01-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "287baa05-e28f-4ca6-a789-057bac2d1f9c",
+        "event_name": "ListNotificationHubs",
+        "event_time": "2026-06-17T12:01:56-05:00",
+        "username": "root",
+        "event_source": "notifications.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "09041f89-607d-430a-b9a7-e850ab8d3a53",
+        "event_name": "ListRoles",
+        "event_time": "2026-06-17T12:01:55-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxItems": 1000
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "494085ae-797a-418a-b063-d213de52d5ad",
+        "event_name": "GetRole",
+        "event_time": "2026-06-17T12:01:55-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "roleName": "ec2-cloudwatch-monitor"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "5f5434fc-5af8-4fad-ae11-209991d649d0",
+        "event_name": "GetRole",
+        "event_time": "2026-06-17T12:01:55-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "roleName": "AWSServiceRoleForRDS"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "91dac7be-61ea-4b55-82ee-2323b88c82f9",
+        "event_name": "GetRole",
+        "event_time": "2026-06-17T12:01:55-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "roleName": "AWSServiceRoleForTrustedAdvisor"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "9c53ed2a-7c24-40ec-8339-0672d68dd555",
+        "event_name": "GetRole",
+        "event_time": "2026-06-17T12:01:55-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "roleName": "AWSServiceRoleForSupport"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "b0611173-9d24-450a-9710-c073af461e4e",
+        "event_name": "GetRole",
+        "event_time": "2026-06-17T12:01:55-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "roleName": "AWSServiceRoleForResourceExplorer"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "cbb4a110-8c90-44b8-b2ae-f70ba285f0db",
+        "event_name": "GetRole",
+        "event_time": "2026-06-17T12:01:55-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "roleName": "rds-monitoring-role"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "0d58160c-9f9b-4906-8bc6-6fffc99e4d71",
+        "event_name": "GetAccountColor",
+        "event_time": "2026-06-17T12:01:54-05:00",
+        "username": "root",
+        "event_source": "uxc.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "10df6be7-3e83-47dc-beeb-2bcdfda4050d",
+        "event_name": "DescribeRegisteredRegions",
+        "event_time": "2026-06-17T12:01:54-05:00",
+        "username": "root",
+        "event_source": "sso.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "An unknown error occurred",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "210734ee-4915-44b1-ba20-402111cd983b",
+        "event_name": "GetAccountSummary",
+        "event_time": "2026-06-17T12:01:54-05:00",
+        "username": "root",
+        "event_source": "iam.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "9dafe563-5050-42ae-89b5-bde945ee4eca",
+        "event_name": "GetAccountPlanState",
+        "event_time": "2026-06-17T12:01:54-05:00",
+        "username": "root",
+        "event_source": "freetier.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "ResourceNotFoundException",
+        "error_message": "Missing data for account: 170304182618",
+        "request_parameters": {},
+        "response_elements": null
+      }
+    ],
+    "rule_based_findings": [
+      {
+        "category": "EC2 running state",
+        "severity": "Low",
+        "finding": "The instance is running, and CloudTrail recorded a matching StartInstances action.",
+        "confidence": 0.98,
+        "evidence": "DescribeInstances reports state=running. CloudTrail recorded StartInstances at 2026-06-17T08:42:25-05:00 by aditya_nair_not_root.",
+        "recommendation": "Continue monitoring CloudWatch metrics, logs and recent configuration changes."
+      },
+      {
+        "category": "EC2 reboot",
+        "severity": "Medium",
+        "finding": "A recent RebootInstances action was recorded for this instance.",
+        "confidence": 0.98,
+        "evidence": "CloudTrail recorded RebootInstances at 2026-06-16T11:33:36-05:00 by aditya_nair_not_root.",
+        "recommendation": "Confirm whether the reboot was planned and correlate it with application and system logs."
+      }
+    ],
+    "relevant_logs": [
+      {
+        "timestamp": "2026-06-17T17:25:24.582000+00:00",
+        "ingestion_time": "2026-06-17T17:25:25.067000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-17 17:25:19.9795 ERROR EC2RoleProvider Failed to connect to Systems Manager with SSM role credentials. error calling RequestManagedInstanceRoleToken: AccessDeniedException: Systems Manager's instance management role is not configured for account: 170304182618\n\tstatus code: 400, request id: 2206d968-fef7-4bd7-a760-29234789ea88",
+        "event_id": "39733619611161824597363651408134180018022717068142903297"
+      },
+      {
+        "timestamp": "2026-06-17T17:25:20.045000+00:00",
+        "ingestion_time": "2026-06-17T17:25:25.067000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-17 17:25:19.9349 WARN EC2RoleProvider Failed to connect to Systems Manager with instance profile role credentials. Err: retrieved credentials failed to report to ssm. Error: AccessDeniedException: User: arn:aws:sts::170304182618:assumed-role/ec2-cloudwatch-monitor/i-003242303a22425b7 is not authorized to perform: ssm:UpdateInstanceInformation on resource: arn:aws:ec2:us-east-1:170304182618:instance/i-003242303a22425b7 because no identity-based policy allows the ssm:UpdateInstanceInformation action",
+        "event_id": "39733619509983343631630214214986626215017100915509755904"
+      },
+      {
+        "timestamp": "2026-06-17T16:59:03.583000+00:00",
+        "ingestion_time": "2026-06-17T16:59:04.024000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-17 16:58:58.8206 ERROR EC2RoleProvider Failed to connect to Systems Manager with SSM role credentials. error calling RequestManagedInstanceRoleToken: AccessDeniedException: Systems Manager's instance management role is not configured for account: 170304182618\n\tstatus code: 400, request id: ad03b02c-5da4-4fd5-83f1-db3e3a2cbf74",
+        "event_id": "39733584353705966465646993351941919423982915301593448449"
+      },
+      {
+        "timestamp": "2026-06-17T16:58:59.001000+00:00",
+        "ingestion_time": "2026-06-17T16:59:04.024000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-17 16:58:58.7778 WARN EC2RoleProvider Failed to connect to Systems Manager with instance profile role credentials. Err: retrieved credentials failed to report to ssm. Error: AccessDeniedException: User: arn:aws:sts::170304182618:assumed-role/ec2-cloudwatch-monitor/i-003242303a22425b7 is not authorized to perform: ssm:UpdateInstanceInformation on resource: arn:aws:ec2:us-east-1:170304182618:instance/i-003242303a22425b7 because no identity-based policy allows the ssm:UpdateInstanceInformation action",
+        "event_id": "39733584251523951965979678117425258298708122881191182336"
+      },
+      {
+        "timestamp": "2026-06-17T16:30:52.583000+00:00",
+        "ingestion_time": "2026-06-17T16:30:52.817000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-17 16:30:47.6788 ERROR EC2RoleProvider Failed to connect to Systems Manager with SSM role credentials. error calling RequestManagedInstanceRoleToken: AccessDeniedException: Systems Manager's instance management role is not configured for account: 170304182618\n\tstatus code: 400, request id: a9feda70-c038-4865-90fd-ca5bad056529",
+        "event_id": "39733546643145835750363258970498279140820981032288780289"
+      },
+      {
+        "timestamp": "2026-06-17T16:30:47.797000+00:00",
+        "ingestion_time": "2026-06-17T16:30:52.817000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-17 16:30:47.6338 WARN EC2RoleProvider Failed to connect to Systems Manager with instance profile role credentials. Err: retrieved credentials failed to report to ssm. Error: AccessDeniedException: User: arn:aws:sts::170304182618:assumed-role/ec2-cloudwatch-monitor/i-003242303a22425b7 is not authorized to perform: ssm:UpdateInstanceInformation on resource: arn:aws:ec2:us-east-1:170304182618:instance/i-003242303a22425b7 because no identity-based policy allows the ssm:UpdateInstanceInformation action",
+        "event_id": "39733546536414469230195696615108331487925922864666509312"
+      },
+      {
+        "timestamp": "2026-06-17T16:04:47.583000+00:00",
+        "ingestion_time": "2026-06-17T16:04:47.653000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-17 16:04:42.5173 ERROR EC2RoleProvider Failed to connect to Systems Manager with SSM role credentials. error calling RequestManagedInstanceRoleToken: AccessDeniedException: Systems Manager's instance management role is not configured for account: 170304182618\n\tstatus code: 400, request id: 26e8b95a-2681-4fa3-8c6d-df3050215434",
+        "event_id": "39733511742479600049938040574932214221465911584714784769"
+      },
+      {
+        "timestamp": "2026-06-17T16:04:42.630000+00:00",
+        "ingestion_time": "2026-06-17T16:04:47.653000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-17 16:04:42.4728 WARN EC2RoleProvider Failed to connect to Systems Manager with instance profile role credentials. Err: retrieved credentials failed to report to ssm. Error: AccessDeniedException: User: arn:aws:sts::170304182618:assumed-role/ec2-cloudwatch-monitor/i-003242303a22425b7 is not authorized to perform: ssm:UpdateInstanceInformation on resource: arn:aws:ec2:us-east-1:170304182618:instance/i-003242303a22425b7 because no identity-based policy allows the ssm:UpdateInstanceInformation action",
+        "event_id": "39733511632024009081615864154905801617038577045593784320"
+      },
+      {
+        "timestamp": "2026-06-17T15:37:00.583000+00:00",
+        "ingestion_time": "2026-06-17T15:37:01.560000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-17 15:36:56.3461 ERROR EC2RoleProvider Failed to connect to Systems Manager with SSM role credentials. error calling RequestManagedInstanceRoleToken: AccessDeniedException: Systems Manager's instance management role is not configured for account: 170304182618\n\tstatus code: 400, request id: 70856af2-fc00-4c87-b9b8-c1ce00b5d1ff",
+        "event_id": "39733474567137354099389261620706686267515029023201951745"
+      },
+      {
+        "timestamp": "2026-06-17T15:36:56.528000+00:00",
+        "ingestion_time": "2026-06-17T15:37:01.560000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-17 15:36:56.3033 WARN EC2RoleProvider Failed to connect to Systems Manager with instance profile role credentials. Err: retrieved credentials failed to report to ssm. Error: AccessDeniedException: User: arn:aws:sts::170304182618:assumed-role/ec2-cloudwatch-monitor/i-003242303a22425b7 is not authorized to perform: ssm:UpdateInstanceInformation on resource: arn:aws:ec2:us-east-1:170304182618:instance/i-003242303a22425b7 because no identity-based policy allows the ssm:UpdateInstanceInformation action",
+        "event_id": "39733474476707832319347584781779348671925923116451364864"
+      },
+      {
+        "timestamp": "2026-06-17T15:09:30.584000+00:00",
+        "ingestion_time": "2026-06-17T15:09:31.575000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-17 15:09:26.2729 ERROR EC2RoleProvider Failed to connect to Systems Manager with SSM role credentials. error calling RequestManagedInstanceRoleToken: AccessDeniedException: Systems Manager's instance management role is not configured for account: 170304182618\n\tstatus code: 400, request id: 7540e90d-b3aa-44d5-b933-33b1b3f3af8f",
+        "event_id": "39733437770930077269059606715203652815405737504741392385"
+      },
+      {
+        "timestamp": "2026-06-17T15:09:26.553000+00:00",
+        "ingestion_time": "2026-06-17T15:09:31.575000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-17 15:09:26.2309 WARN EC2RoleProvider Failed to connect to Systems Manager with instance profile role credentials. Err: retrieved credentials failed to report to ssm. Error: AccessDeniedException: User: arn:aws:sts::170304182618:assumed-role/ec2-cloudwatch-monitor/i-003242303a22425b7 is not authorized to perform: ssm:UpdateInstanceInformation on resource: arn:aws:ec2:us-east-1:170304182618:instance/i-003242303a22425b7 because no identity-based policy allows the ssm:UpdateInstanceInformation action",
+        "event_id": "39733437681035773373782664831673172458360192274134335488"
+      },
+      {
+        "timestamp": "2026-06-17T14:40:25.465000+00:00",
+        "ingestion_time": "2026-06-17T14:40:30.238000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-17 14:40:25.1115 ERROR EC2RoleProvider Failed to connect to Systems Manager with SSM role credentials. error calling RequestManagedInstanceRoleToken: AccessDeniedException: Systems Manager's instance management role is not configured for account: 170304182618\n\tstatus code: 400, request id: 95fecf40-4207-445a-b095-d683fa1cfd2d",
+        "event_id": "39733398853475917154497078476385270390821060501900886017"
+      },
+      {
+        "timestamp": "2026-06-17T14:40:25.465000+00:00",
+        "ingestion_time": "2026-06-17T14:40:30.238000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-17 14:40:25.1115 ERROR [CredentialRefresher] Retrieve credentials produced error: no valid credentials could be retrieved for ec2 identity. Default Host Management Err: error calling RequestManagedInstanceRoleToken: AccessDeniedException: Systems Manager's instance management role is not configured for account: 170304182618\n\tstatus code: 400, request id: 95fecf40-4207-445a-b095-d683fa1cfd2d",
+        "event_id": "39733398853475917154497078476385270390821060501900886018"
+      },
+      {
+        "timestamp": "2026-06-17T14:40:25.215000+00:00",
+        "ingestion_time": "2026-06-17T14:40:30.238000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-17 14:40:25.0732 WARN EC2RoleProvider Failed to connect to Systems Manager with instance profile role credentials. Err: retrieved credentials failed to report to ssm. Error: AccessDeniedException: User: arn:aws:sts::170304182618:assumed-role/ec2-cloudwatch-monitor/i-003242303a22425b7 is not authorized to perform: ssm:UpdateInstanceInformation on resource: arn:aws:ec2:us-east-1:170304182618:instance/i-003242303a22425b7 because no identity-based policy allows the ssm:UpdateInstanceInformation action",
+        "event_id": "39733398847900730854864422691001340822658970125405782016"
+      },
+      {
+        "timestamp": "2026-06-17T14:12:36.331000+00:00",
+        "ingestion_time": "2026-06-17T14:12:41.352000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-17 14:12:36.0052 WARN EC2RoleProvider Failed to connect to Systems Manager with instance profile role credentials. Err: retrieved credentials failed to report to ssm. Error: AccessDeniedException: User: arn:aws:sts::170304182618:assumed-role/ec2-cloudwatch-monitor/i-003242303a22425b7 is not authorized to perform: ssm:UpdateInstanceInformation on resource: arn:aws:ec2:us-east-1:170304182618:instance/i-003242303a22425b7 because no identity-based policy allows the ssm:UpdateInstanceInformation action",
+        "event_id": "39733361630543880950283949734746594172975343006412374016"
+      },
+      {
+        "timestamp": "2026-06-17T14:12:36.331000+00:00",
+        "ingestion_time": "2026-06-17T14:12:41.352000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-17 14:12:36.0433 ERROR EC2RoleProvider Failed to connect to Systems Manager with SSM role credentials. error calling RequestManagedInstanceRoleToken: AccessDeniedException: Systems Manager's instance management role is not configured for account: 170304182618\n\tstatus code: 400, request id: 7c2089c0-aead-4abe-a652-20ccea490ac1",
+        "event_id": "39733361630543880950283949734746594172975343006412374017"
+      },
+      {
+        "timestamp": "2026-06-17T14:12:36.331000+00:00",
+        "ingestion_time": "2026-06-17T14:12:41.352000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-17 14:12:36.0433 ERROR [CredentialRefresher] Retrieve credentials produced error: no valid credentials could be retrieved for ec2 identity. Default Host Management Err: error calling RequestManagedInstanceRoleToken: AccessDeniedException: Systems Manager's instance management role is not configured for account: 170304182618\n\tstatus code: 400, request id: 7c2089c0-aead-4abe-a652-20ccea490ac1",
+        "event_id": "39733361630543880950283949734746594172975343006412374018"
+      },
+      {
+        "timestamp": "2026-06-17T13:51:04.879000+00:00",
+        "ingestion_time": "2026-06-17T13:51:09.886000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-17 13:42:35.8394 INFO [SerialPort] Write to serial port: SSM Agent unable to acquire credentials: <error>no valid credentials could be retrieved for ec2 identity. Default Host Management Err: error calling RequestManagedInstanceRoleToken: AccessDeniedException: Systems Manager's instance management role is not configured for account: 170304182618\n\tstatus code: 400, request id: 82012e2b-bcf1-46f3-83e8-a2e3fea88197</error>",
+        "event_id": "39733332830201892817513630790873242373091706434658304000"
+      },
+      {
+        "timestamp": "2026-06-17T13:50:59.585000+00:00",
+        "ingestion_time": "2026-06-17T13:51:04.842000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-16 17:00:36.9061 ERROR EC2RoleProvider Failed to connect to Systems Manager with SSM role credentials. error calling RequestManagedInstanceRoleToken: AccessDeniedException: Systems Manager's instance management role is not configured for account: 170304182618\n\tstatus code: 400, request id: 481b2c52-4af6-42ef-91d6-782d9c9bb5c4",
+        "event_id": "39733332712141747736492511873485413140449068745269182607"
+      },
+      {
+        "timestamp": "2026-06-17T13:50:59.585000+00:00",
+        "ingestion_time": "2026-06-17T13:51:04.842000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-16 17:00:36.9061 ERROR [CredentialRefresher] Retrieve credentials produced error: no valid credentials could be retrieved for ec2 identity. Default Host Management Err: error calling RequestManagedInstanceRoleToken: AccessDeniedException: Systems Manager's instance management role is not configured for account: 170304182618\n\tstatus code: 400, request id: 481b2c52-4af6-42ef-91d6-782d9c9bb5c4",
+        "event_id": "39733332712141747736492511873485413140449068745269182608"
+      },
+      {
+        "timestamp": "2026-06-17T13:50:59.585000+00:00",
+        "ingestion_time": "2026-06-17T13:51:04.842000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-16 17:26:19.9076 WARN EC2RoleProvider Failed to connect to Systems Manager with instance profile role credentials. Err: retrieved credentials failed to report to ssm. Error: EC2RoleRequestError: no EC2 instance role found",
+        "event_id": "39733332712141747736492511873485413140449068745269182610"
+      },
+      {
+        "timestamp": "2026-06-17T13:50:59.585000+00:00",
+        "ingestion_time": "2026-06-17T13:51:04.842000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "caused by: EC2MetadataError: failed to make EC2Metadata request",
+        "event_id": "39733332712141747736492511873485413140449068745269182611"
+      },
+      {
+        "timestamp": "2026-06-17T13:50:59.585000+00:00",
+        "ingestion_time": "2026-06-17T13:51:04.842000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-16 17:26:19.9564 ERROR EC2RoleProvider Failed to connect to Systems Manager with SSM role credentials. error calling RequestManagedInstanceRoleToken: AccessDeniedException: Systems Manager's instance management role is not configured for account: 170304182618\n\tstatus code: 400, request id: e8339266-fed9-4d65-86f4-f6c26aa7ea95",
+        "event_id": "39733332712141747736492511873485413140449068745269182616"
+      },
+      {
+        "timestamp": "2026-06-17T13:50:59.585000+00:00",
+        "ingestion_time": "2026-06-17T13:51:04.842000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-16 17:26:19.9564 ERROR [CredentialRefresher] Retrieve credentials produced error: no valid credentials could be retrieved for ec2 identity. Default Host Management Err: error calling RequestManagedInstanceRoleToken: AccessDeniedException: Systems Manager's instance management role is not configured for account: 170304182618\n\tstatus code: 400, request id: e8339266-fed9-4d65-86f4-f6c26aa7ea95",
+        "event_id": "39733332712141747736492511873485413140449068745269182617"
+      },
+      {
+        "timestamp": "2026-06-17T13:50:59.585000+00:00",
+        "ingestion_time": "2026-06-17T13:51:04.842000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-16 17:54:50.0500 WARN EC2RoleProvider Failed to connect to Systems Manager with instance profile role credentials. Err: retrieved credentials failed to report to ssm. Error: EC2RoleRequestError: no EC2 instance role found",
+        "event_id": "39733332712141747736492511873485413140449068745269182619"
+      },
+      {
+        "timestamp": "2026-06-17T13:50:59.585000+00:00",
+        "ingestion_time": "2026-06-17T13:51:04.842000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "caused by: EC2MetadataError: failed to make EC2Metadata request",
+        "event_id": "39733332712141747736492511873485413140449068745269182620"
+      },
+      {
+        "timestamp": "2026-06-17T13:50:59.585000+00:00",
+        "ingestion_time": "2026-06-17T13:51:04.842000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-16 17:54:50.0948 ERROR EC2RoleProvider Failed to connect to Systems Manager with SSM role credentials. error calling RequestManagedInstanceRoleToken: AccessDeniedException: Systems Manager's instance management role is not configured for account: 170304182618\n\tstatus code: 400, request id: 51895550-2fae-4e5a-bcca-5ff2bcccd5e3",
+        "event_id": "39733332712141747736492511873485413140449068745269182625"
+      },
+      {
+        "timestamp": "2026-06-17T13:50:59.585000+00:00",
+        "ingestion_time": "2026-06-17T13:51:04.842000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-16 18:22:11.1010 WARN EC2RoleProvider Failed to connect to Systems Manager with instance profile role credentials. Err: retrieved credentials failed to report to ssm. Error: EC2RoleRequestError: no EC2 instance role found",
+        "event_id": "39733332712141747736492511873485413140449068745269182626"
+      },
+      {
+        "timestamp": "2026-06-17T13:50:59.585000+00:00",
+        "ingestion_time": "2026-06-17T13:51:04.842000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "caused by: EC2MetadataError: failed to make EC2Metadata request",
+        "event_id": "39733332712141747736492511873485413140449068745269182627"
+      },
+      {
+        "timestamp": "2026-06-17T13:50:59.585000+00:00",
+        "ingestion_time": "2026-06-17T13:51:04.842000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-16 18:22:11.1496 ERROR EC2RoleProvider Failed to connect to Systems Manager with SSM role credentials. error calling RequestManagedInstanceRoleToken: AccessDeniedException: Systems Manager's instance management role is not configured for account: 170304182618\n\tstatus code: 400, request id: 0618450f-2a9d-4888-9f4b-b160bbd7ab37",
+        "event_id": "39733332712141747736492511873485413140449068745269182632"
+      },
+      {
+        "timestamp": "2026-06-17T13:50:59.585000+00:00",
+        "ingestion_time": "2026-06-17T13:51:04.842000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-17 13:42:35.7864 WARN EC2RoleProvider Failed to connect to Systems Manager with instance profile role credentials. Err: retrieved credentials failed to report to ssm. Error: EC2RoleRequestError: no EC2 instance role found",
+        "event_id": "39733332712141747736492511873485413140449068745269182658"
+      },
+      {
+        "timestamp": "2026-06-17T13:50:59.585000+00:00",
+        "ingestion_time": "2026-06-17T13:51:04.842000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "caused by: EC2MetadataError: failed to make EC2Metadata request",
+        "event_id": "39733332712141747736492511873485413140449068745269182659"
+      },
+      {
+        "timestamp": "2026-06-17T13:50:59.585000+00:00",
+        "ingestion_time": "2026-06-17T13:51:04.842000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-17 13:42:35.8391 ERROR EC2RoleProvider Failed to connect to Systems Manager with SSM role credentials. error calling RequestManagedInstanceRoleToken: AccessDeniedException: Systems Manager's instance management role is not configured for account: 170304182618\n\tstatus code: 400, request id: 82012e2b-bcf1-46f3-83e8-a2e3fea88197",
+        "event_id": "39733332712141747736492511873485413140449068745269182664"
+      },
+      {
+        "timestamp": "2026-06-17T13:50:59.585000+00:00",
+        "ingestion_time": "2026-06-17T13:51:04.842000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-17 13:42:35.8391 ERROR [CredentialRefresher] Retrieve credentials produced error: no valid credentials could be retrieved for ec2 identity. Default Host Management Err: error calling RequestManagedInstanceRoleToken: AccessDeniedException: Systems Manager's instance management role is not configured for account: 170304182618\n\tstatus code: 400, request id: 82012e2b-bcf1-46f3-83e8-a2e3fea88197",
+        "event_id": "39733332712141747736492511873485413140449068745269182665"
+      },
+      {
+        "timestamp": "2026-06-17T13:50:59.584000+00:00",
+        "ingestion_time": "2026-06-17T13:51:04.842000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-16 16:12:03.9473 WARN EC2RoleProvider Failed to connect to Systems Manager with instance profile role credentials. Err: retrieved credentials failed to report to ssm. Error: EC2RoleRequestError: no EC2 instance role found",
+        "event_id": "39733332712119446991293981250343877422176420383763202140"
+      },
+      {
+        "timestamp": "2026-06-17T13:50:59.584000+00:00",
+        "ingestion_time": "2026-06-17T13:51:04.842000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "caused by: EC2MetadataError: failed to make EC2Metadata request",
+        "event_id": "39733332712119446991293981250343877422176420383763202141"
+      },
+      {
+        "timestamp": "2026-06-17T13:50:59.584000+00:00",
+        "ingestion_time": "2026-06-17T13:51:04.842000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-16 16:12:04.0067 ERROR EC2RoleProvider Failed to connect to Systems Manager with SSM role credentials. error calling RequestManagedInstanceRoleToken: AccessDeniedException: Systems Manager's instance management role is not configured for account: 170304182618\n\tstatus code: 400, request id: 23469625-20e8-4449-bb8a-9f2beab1594c",
+        "event_id": "39733332712119446991293981250343877422176420383763202146"
+      },
+      {
+        "timestamp": "2026-06-17T13:50:59.584000+00:00",
+        "ingestion_time": "2026-06-17T13:51:04.842000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-16 16:12:04.0067 ERROR [CredentialRefresher] Retrieve credentials produced error: no valid credentials could be retrieved for ec2 identity. Default Host Management Err: error calling RequestManagedInstanceRoleToken: AccessDeniedException: Systems Manager's instance management role is not configured for account: 170304182618\n\tstatus code: 400, request id: 23469625-20e8-4449-bb8a-9f2beab1594c",
+        "event_id": "39733332712119446991293981250343877422176420383763202147"
+      },
+      {
+        "timestamp": "2026-06-17T13:50:59.584000+00:00",
+        "ingestion_time": "2026-06-17T13:51:04.842000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-16 16:12:04.0070 INFO [SerialPort] Write to serial port: SSM Agent unable to acquire credentials: <error>no valid credentials could be retrieved for ec2 identity. Default Host Management Err: error calling RequestManagedInstanceRoleToken: AccessDeniedException: Systems Manager's instance management role is not configured for account: 170304182618\n\tstatus code: 400, request id: 23469625-20e8-4449-bb8a-9f2beab1594c</error>",
+        "event_id": "39733332712119446991293981250343877422176420383763202149"
+      },
+      {
+        "timestamp": "2026-06-17T13:50:59.584000+00:00",
+        "ingestion_time": "2026-06-17T13:51:04.842000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-16 16:33:59.7995 WARN EC2RoleProvider Failed to connect to Systems Manager with instance profile role credentials. Err: retrieved credentials failed to report to ssm. Error: EC2RoleRequestError: no EC2 instance role found",
+        "event_id": "39733332712119446991293981250343877422176420383763202175"
+      },
+      {
+        "timestamp": "2026-06-17T13:50:59.584000+00:00",
+        "ingestion_time": "2026-06-17T13:51:04.842000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "caused by: EC2MetadataError: failed to make EC2Metadata request",
+        "event_id": "39733332712119446991293981250343877422176420383763202176"
+      },
+      {
+        "timestamp": "2026-06-17T13:50:59.584000+00:00",
+        "ingestion_time": "2026-06-17T13:51:04.842000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-16 16:33:59.8513 ERROR EC2RoleProvider Failed to connect to Systems Manager with SSM role credentials. error calling RequestManagedInstanceRoleToken: AccessDeniedException: Systems Manager's instance management role is not configured for account: 170304182618\n\tstatus code: 400, request id: 8a6630ac-57fc-4503-a759-78e99f8a82a4",
+        "event_id": "39733332712119446991293981250343877422176420383763202181"
+      },
+      {
+        "timestamp": "2026-06-17T13:50:59.584000+00:00",
+        "ingestion_time": "2026-06-17T13:51:04.842000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-16 16:33:59.8513 ERROR [CredentialRefresher] Retrieve credentials produced error: no valid credentials could be retrieved for ec2 identity. Default Host Management Err: error calling RequestManagedInstanceRoleToken: AccessDeniedException: Systems Manager's instance management role is not configured for account: 170304182618\n\tstatus code: 400, request id: 8a6630ac-57fc-4503-a759-78e99f8a82a4",
+        "event_id": "39733332712119446991293981250343877422176420383763202182"
+      },
+      {
+        "timestamp": "2026-06-17T13:50:59.584000+00:00",
+        "ingestion_time": "2026-06-17T13:51:04.842000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-16 16:33:59.8516 INFO [SerialPort] Write to serial port: SSM Agent unable to acquire credentials: <error>no valid credentials could be retrieved for ec2 identity. Default Host Management Err: error calling RequestManagedInstanceRoleToken: AccessDeniedException: Systems Manager's instance management role is not configured for account: 170304182618\n\tstatus code: 400, request id: 8a6630ac-57fc-4503-a759-78e99f8a82a4</error>",
+        "event_id": "39733332712119446991293981250343877422176420383763202184"
+      },
+      {
+        "timestamp": "2026-06-17T13:50:59.584000+00:00",
+        "ingestion_time": "2026-06-17T13:51:04.842000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-16 17:00:36.8544 WARN EC2RoleProvider Failed to connect to Systems Manager with instance profile role credentials. Err: retrieved credentials failed to report to ssm. Error: EC2RoleRequestError: no EC2 instance role found",
+        "event_id": "39733332712119446991293981250343877422176420383763202185"
+      },
+      {
+        "timestamp": "2026-06-17T13:50:59.584000+00:00",
+        "ingestion_time": "2026-06-17T13:51:04.842000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "caused by: EC2MetadataError: failed to make EC2Metadata request",
+        "event_id": "39733332712119446991293981250343877422176420383763202186"
+      },
+      {
+        "timestamp": "2026-06-17T13:50:59.583000+00:00",
+        "ingestion_time": "2026-06-17T13:51:04.842000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-12 01:54:55.4041 WARN EC2RoleProvider Failed to connect to Systems Manager with instance profile role credentials. Err: retrieved credentials failed to report to ssm. Error: EC2RoleRequestError: no EC2 instance role found",
+        "event_id": "39733332712097146246095450627202341703903772022257221654"
+      },
+      {
+        "timestamp": "2026-06-17T13:50:59.583000+00:00",
+        "ingestion_time": "2026-06-17T13:51:04.842000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "caused by: EC2MetadataError: failed to make EC2Metadata request",
+        "event_id": "39733332712097146246095450627202341703903772022257221655"
+      },
+      {
+        "timestamp": "2026-06-17T13:50:59.583000+00:00",
+        "ingestion_time": "2026-06-17T13:51:04.842000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-12 01:54:55.4388 ERROR EC2RoleProvider Failed to connect to Systems Manager with SSM role credentials. error calling RequestManagedInstanceRoleToken: AccessDeniedException: Systems Manager's instance management role is not configured for account: 170304182618\n\tstatus code: 400, request id: 040b1635-b788-4d23-8e28-005c2d709d4d",
+        "event_id": "39733332712097146246095450627202341703903772022257221660"
+      },
+      {
+        "timestamp": "2026-06-17T13:50:59.583000+00:00",
+        "ingestion_time": "2026-06-17T13:51:04.842000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-12 01:54:55.4390 ERROR [CredentialRefresher] Retrieve credentials produced error: no valid credentials could be retrieved for ec2 identity. Default Host Management Err: error calling RequestManagedInstanceRoleToken: AccessDeniedException: Systems Manager's instance management role is not configured for account: 170304182618\n\tstatus code: 400, request id: 040b1635-b788-4d23-8e28-005c2d709d4d",
+        "event_id": "39733332712097146246095450627202341703903772022257221661"
+      },
+      {
+        "timestamp": "2026-06-17T13:50:59.583000+00:00",
+        "ingestion_time": "2026-06-17T13:51:04.842000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-12 01:54:55.4394 INFO [SerialPort] Write to serial port: SSM Agent unable to acquire credentials: <error>no valid credentials could be retrieved for ec2 identity. Default Host Management Err: error calling RequestManagedInstanceRoleToken: AccessDeniedException: Systems Manager's instance management role is not configured for account: 170304182618\n\tstatus code: 400, request id: 040b1635-b788-4d23-8e28-005c2d709d4d</error>",
+        "event_id": "39733332712097146246095450627202341703903772022257221663"
+      },
+      {
+        "timestamp": "2026-06-17T13:50:59.583000+00:00",
+        "ingestion_time": "2026-06-17T13:51:04.842000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-14 19:54:54.2207 WARN EC2RoleProvider Failed to connect to Systems Manager with instance profile role credentials. Err: retrieved credentials failed to report to ssm. Error: EC2RoleRequestError: no EC2 instance role found",
+        "event_id": "39733332712097146246095450627202341703903772022257221689"
+      },
+      {
+        "timestamp": "2026-06-17T13:50:59.583000+00:00",
+        "ingestion_time": "2026-06-17T13:51:04.842000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "caused by: EC2MetadataError: failed to make EC2Metadata request",
+        "event_id": "39733332712097146246095450627202341703903772022257221690"
+      },
+      {
+        "timestamp": "2026-06-17T13:50:59.583000+00:00",
+        "ingestion_time": "2026-06-17T13:51:04.842000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-14 19:54:54.2631 ERROR EC2RoleProvider Failed to connect to Systems Manager with SSM role credentials. error calling RequestManagedInstanceRoleToken: AccessDeniedException: Systems Manager's instance management role is not configured for account: 170304182618\n\tstatus code: 400, request id: 85f4ff22-7889-48f1-bcd2-c6e6776d5aa6",
+        "event_id": "39733332712097146246095450627202341703903772022257221695"
+      },
+      {
+        "timestamp": "2026-06-17T13:50:59.583000+00:00",
+        "ingestion_time": "2026-06-17T13:51:04.842000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-14 19:54:54.2632 ERROR [CredentialRefresher] Retrieve credentials produced error: no valid credentials could be retrieved for ec2 identity. Default Host Management Err: error calling RequestManagedInstanceRoleToken: AccessDeniedException: Systems Manager's instance management role is not configured for account: 170304182618\n\tstatus code: 400, request id: 85f4ff22-7889-48f1-bcd2-c6e6776d5aa6",
+        "event_id": "39733332712097146246095450627202341703903772022257221696"
+      },
+      {
+        "timestamp": "2026-06-17T13:50:59.583000+00:00",
+        "ingestion_time": "2026-06-17T13:51:04.842000+00:00",
+        "log_group": "test-logs",
+        "log_stream": "i-003242303a22425b7-test",
+        "message": "2026-06-14 19:54:54.2635 INFO [SerialPort] Write to serial port: SSM Agent unable to acquire credentials: <error>no valid credentials could be retrieved for ec2 identity. Default Host Management Err: error calling RequestManagedInstanceRoleToken: AccessDeniedException: Systems Manager's instance management role is not configured for account: 170304182618\n\tstatus code: 400, request id: 85f4ff22-7889-48f1-bcd2-c6e6776d5aa6</error>",
+        "event_id": "39733332712097146246095450627202341703903772022257221698"
+      }
+    ],
+    "limitations": [
+      "The AI receives summarized metrics rather than every raw datapoint.",
+      "Only selected CloudWatch log groups are included.",
+      "CloudTrail LookupEvents history is limited by AWS.",
+      "The model must not claim facts not present in this feed."
+    ]
+  },
+  "ai_rca": {
+    "incident_summary": "EC2 instance i-003242303a22425b7 (my-app-test) is running with healthy metrics and all status checks passing, but SSM Agent on the instance is repeatedly failing to acquire credentials due to missing IAM permissions and an unconfigured SSM instance management role.",
+    "health_status": "Degraded",
+    "affected_resource": {
+      "resource_type": "EC2",
+      "resource_id": "i-003242303a22425b7",
+      "region": "us-east-1"
+    },
+    "most_likely_root_cause": {
+      "category": "IAM / SSM Configuration",
+      "description": "The SSM Agent on the instance is failing to connect to Systems Manager because: (1) the instance profile role 'ec2-cloudwatch-monitor' does not have the ssm:UpdateInstanceInformation permission, and (2) the Systems Manager instance management role is not configured for the account. The instance is running and healthy from a compute/network perspective, but SSM functionality (patching, session manager, inventory, etc.) is non-functional.",
+      "status": "Confirmed",
+      "confidence_score": 0.95
+    },
+    "detected_anomalies": [
+      {
+        "signal": "CloudWatch Logs",
+        "observation": "Recurring ERROR and WARN log entries from EC2RoleProvider showing AccessDeniedException for ssm:UpdateInstanceInformation and 'Systems Manager's instance management role is not configured for account' since at least 2026-06-12, continuing through 2026-06-17.",
+        "severity": "Medium"
+      },
+      {
+        "signal": "CloudTrail",
+        "observation": "Instance assumed the 'ec2-cloudwatch-monitor' role via STS at launch (2026-06-17T12:32:31-05:00), but this role lacks SSM permissions.",
+        "severity": "Medium"
+      },
+      {
+        "signal": "CloudTrail",
+        "observation": "A RebootInstances action was recorded on 2026-06-16T11:33:36-05:00 by aditya_nair_not_root, which may have been an attempt to resolve the SSM connectivity issue.",
+        "severity": "Low"
+      }
+    ],
+    "supporting_evidence": [
+      {
+        "source": "CloudWatch Logs",
+        "observation": "Log entries show 'AccessDeniedException: User: arn:aws:sts::170304182618:assumed-role/ec2-cloudwatch-monitor/i-003242303a22425b7 is not authorized to perform: ssm:UpdateInstanceInformation' and 'Systems Manager's instance management role is not configured for account: 170304182618' recurring every ~30 minutes from 2026-06-12 through 2026-06-17.",
+        "significance": "Confirms the IAM role attached to the instance lacks required SSM permissions and the account-level SSM instance management role is not set up."
+      },
+      {
+        "source": "CloudTrail",
+        "observation": "AssumeRole events at 2026-06-17T12:32:31-05:00 show the instance assuming 'ec2-cloudwatch-monitor' role, which appears to be a custom role that does not include SSM permissions.",
+        "significance": "Identifies the specific IAM role that is missing SSM permissions."
+      },
+      {
+        "source": "CloudWatch",
+        "observation": "All instance health metrics are normal: CPUUtilization average 0.98%, StatusCheckFailed all zeros, network activity present.",
+        "significance": "Confirms the instance itself is healthy and running; the issue is limited to SSM Agent connectivity."
+      },
+      {
+        "source": "Rule Engine",
+        "finding": "A recent RebootInstances action was recorded for this instance on 2026-06-16T11:33:36-05:00.",
+        "significance": "Suggests a previous troubleshooting attempt that did not resolve the underlying IAM/SSM configuration issue."
+      }
+    ],
+    "incident_timeline": [
+      {
+        "timestamp": "2026-06-12T01:54:55+00:00",
+        "event": "Earliest observed SSM Agent credential failure in logs"
+      },
+      {
+        "timestamp": "2026-06-16T16:12:04+00:00",
+        "event": "SSM Agent credential failures continuing; serial port logs confirm issue"
+      },
+      {
+        "timestamp": "2026-06-16T11:33:36-05:00",
+        "event": "RebootInstances action performed by aditya_nair_not_root (per rule engine finding)"
+      },
+      {
+        "timestamp": "2026-06-17T13:42:25+00:00",
+        "event": "Instance i-003242303a22425b7 launched"
+      },
+      {
+        "timestamp": "2026-06-17T12:32:31-05:00",
+        "event": "Instance assumes ec2-cloudwatch-monitor role via STS"
+      },
+      {
+        "timestamp": "2026-06-17T13:42:35+00:00",
+        "event": "SSM Agent reports inability to acquire credentials immediately after launch"
+      },
+      {
+        "timestamp": "2026-06-17T17:25:24+00:00",
+        "event": "Most recent SSM Agent credential failure observed in logs"
+      }
+    ],
+    "possible_impact": [
+      "SSM Session Manager access to this instance is unavailable",
+      "SSM Patch Manager cannot patch this instance",
+      "SSM Inventory cannot collect software/hardware inventory from this instance",
+      "SSM Run Command cannot execute commands on this instance",
+      "CloudWatch agent metrics/logs may not be delivered if configured to use SSM credentials",
+      "Instance is not compliant with SSM-managed instance policies"
+    ],
+    "immediate_remediation": [
+      {
+        "priority": "P1",
+        "action": "Attach an IAM policy to the 'ec2-cloudwatch-monitor' role that grants ssm:UpdateInstanceInformation permission for this instance resource",
+        "automation_safe": false,
+        "approval_required": true
+      },
+      {
+        "priority": "P1",
+        "action": "Configure the Systems Manager instance management role for the account by creating the AWSServiceRoleForAmazonSSM service-linked role via IAM console or CLI",
+        "automation_safe": false,
+        "approval_required": true
+      },
+      {
+        "priority": "P2",
+        "action": "Consider attaching the AmazonSSMManagedInstanceCore managed policy to the instance profile role for full SSM functionality",
+        "automation_safe": false,
+        "approval_required": true
+      },
+      {
+        "priority": "P3",
+        "action": "Restart the SSM Agent on the instance after IAM changes have propagated to verify connectivity is restored",
+        "automation_safe": true,
+        "approval_required": false
+      }
+    ],
+    "long_term_prevention": [
+      "Use the AmazonSSMManagedInstanceCore managed policy as a baseline for all EC2 instance profiles that require SSM access",
+      "Create an AWS Config rule to detect EC2 instances without SSM agent connectivity",
+      "Use Service Catalog or infrastructure-as-code templates that include proper SSM IAM roles by default",
+      "Set up a CloudWatch alarm for SSM Agent credential failure log patterns",
+      "Enable AWS Systems Manager Quick Setup to automatically configure the service-linked role and instance profiles"
+    ],
+    "missing_evidence": [
+      "Current IAM policy documents attached to the 'ec2-cloudwatch-monitor' role (GetRole response not included in feed)",
+      "Whether the AWSServiceRoleForAmazonSSM service-linked role exists in the account",
+      "SSM Agent connectivity status from the Systems Manager console (Fleet Manager)",
+      "Application-level logs to determine if any application functionality is impacted by the SSM issue"
+    ],
+    "analyst_notes": "The instance is operationally healthy from a compute standpoint (all status checks passing, CPU and network normal). The recurring SSM Agent credential failures are a configuration issue, not an availability issue. The ec2-cloudwatch-monitor role appears to be a custom role that was not granted SSM permissions. The SSM instance management role (AWSServiceRoleForAmazonSSM) also appears to not be configured for this account. Both issues need to be resolved to restore full SSM functionality. The reboot on 2026-06-16 did not resolve the issue because it is an IAM configuration problem, not a runtime issue."
+  }
+}

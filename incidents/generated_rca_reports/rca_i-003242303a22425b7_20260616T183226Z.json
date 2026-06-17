@@ -1,0 +1,2257 @@
+{
+  "report_metadata": {
+    "report_id": "RCA-i-003242303a22425b7-20260616T183226Z",
+    "created_at": "2026-06-16T18:32:26.803497+00:00",
+    "instance_id": "i-003242303a22425b7",
+    "region": "us-east-1",
+    "ai_provider": "OpenRouter",
+    "ai_model": "openrouter/owl-alpha"
+  },
+  "evidence": {
+    "feed_metadata": {
+      "region": "us-east-1",
+      "instance_id": "i-003242303a22425b7",
+      "last_refreshed": "2026-06-16T18:29:07.943458+00:00",
+      "metric_history_start": "2026-05-17T18:29:07.943458+00:00",
+      "cloudtrail_history_start": "2026-03-18T18:29:07.943458+00:00",
+      "feed_type": "Live dashboard telemetry and historical summary"
+    },
+    "resource": {
+      "instance_id": "i-003242303a22425b7",
+      "name": "my-app-test",
+      "state": "running",
+      "instance_type": "t3.micro",
+      "private_ip": "172.31.43.28",
+      "public_ip": "3.81.6.180",
+      "vpc_id": "vpc-02bd3326419a94b5d",
+      "subnet_id": "subnet-0f515ddcbff422ab7",
+      "availability_zone": "us-east-1d",
+      "security_groups": [
+        "launch-wizard-1"
+      ],
+      "launch_time": "2026-06-16T16:11:50+00:00",
+      "platform": "Linux/UNIX",
+      "architecture": "x86_64"
+    },
+    "health_assessment": {
+      "score": 100,
+      "status": "Healthy",
+      "reasons": []
+    },
+    "metric_summary": {
+      "CPUUtilization": {
+        "average": 1.24,
+        "maximum": 75.38,
+        "minimum": 0.0,
+        "latest": 0.4646002842845635,
+        "datapoint_count": 6,
+        "collector_error": null
+      },
+      "NetworkIn": {
+        "average": 39273.96,
+        "maximum": 4639084.0,
+        "minimum": 0.0,
+        "latest": 2291.0,
+        "datapoint_count": 6,
+        "collector_error": null
+      },
+      "NetworkOut": {
+        "average": 1609.32,
+        "maximum": 102807.0,
+        "minimum": 0.0,
+        "latest": 2514.25,
+        "datapoint_count": 6,
+        "collector_error": null
+      },
+      "StatusCheckFailed": {
+        "average": 0.0,
+        "maximum": 0.0,
+        "minimum": 0.0,
+        "latest": 0.0,
+        "datapoint_count": 5,
+        "collector_error": null
+      },
+      "StatusCheckFailed_Instance": {
+        "average": 0.0,
+        "maximum": 0.0,
+        "minimum": 0.0,
+        "latest": 0.0,
+        "datapoint_count": 5,
+        "collector_error": null
+      },
+      "StatusCheckFailed_System": {
+        "average": 0.0,
+        "maximum": 0.0,
+        "minimum": 0.0,
+        "latest": 0.0,
+        "datapoint_count": 5,
+        "collector_error": null
+      }
+    },
+    "recent_change_events": [
+      {
+        "event_id": "154e1b3d-0fae-4f55-8fd9-d5929b58d571",
+        "event_name": "ListSinks",
+        "event_time": "2026-06-16T13:28:26-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "oam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "a60363fe-a257-484c-b2b0-40f0f3442251",
+        "event_name": "StartQuery",
+        "event_time": "2026-06-16T13:28:26-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "Outdated permission. User with accountId: 170304182618 is not authorized to perform StartQuery on resources test-logs.",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "5d2c50fc-a521-40d2-93af-e180bf5857a7",
+        "event_name": "ListManagedNotificationEvents",
+        "event_time": "2026-06-16T13:28:10-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "notifications.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": "100",
+          "locale": "en_US"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "7daff5e8-595f-408a-81c0-b8d5a7f8f7fa",
+        "event_name": "DescribeLogStreams",
+        "event_time": "2026-06-16T13:28:01-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "logGroupName": "test-logs",
+          "orderBy": "LastEventTime",
+          "descending": true,
+          "limit": 50,
+          "filterExpiredLogStreams": true
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "89fdaab1-e589-4472-a16b-a675f149f94b",
+        "event_name": "ListManagedNotificationEvents",
+        "event_time": "2026-06-16T13:28:01-05:00",
+        "username": "root",
+        "event_source": "notifications.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": "100",
+          "locale": "en_US"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "704a4324-700d-4e8f-b273-022dae716391",
+        "event_name": "ListTagsForResource",
+        "event_time": "2026-06-16T13:28:00-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "resourceArn": "arn:aws:logs:us-east-1:170304182618:log-group:test-logs"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "7addb5ee-f920-4cc9-a582-764620528c29",
+        "event_name": "ListSyslogConfigurations",
+        "event_time": "2026-06-16T13:28:00-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "InvalidOperationException",
+        "error_message": "ListSyslogConfigurations operation is not supported",
+        "request_parameters": {
+          "maxResults": 0
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "cc64eb83-508d-45c1-bfd5-71cd39ece7da",
+        "event_name": "ListSyslogConfigurations",
+        "event_time": "2026-06-16T13:27:56-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "InvalidOperationException",
+        "error_message": "ListSyslogConfigurations operation is not supported",
+        "request_parameters": {
+          "maxResults": 0
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "ad9a25bc-6b18-47d5-b388-18082626b040",
+        "event_name": "ListSyslogConfigurations",
+        "event_time": "2026-06-16T13:27:54-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "InvalidOperationException",
+        "error_message": "ListSyslogConfigurations operation is not supported",
+        "request_parameters": {
+          "maxResults": 0
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "194dbe5e-4487-4eeb-9a1f-5590b8506b66",
+        "event_name": "DescribeLogStreams",
+        "event_time": "2026-06-16T13:27:53-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "logGroupName": "test-logs",
+          "orderBy": "LastEventTime",
+          "descending": true,
+          "limit": 50,
+          "filterExpiredLogStreams": true
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "4709aa2c-5c82-43ec-9a05-79ef58d51fd2",
+        "event_name": "GetTransformer",
+        "event_time": "2026-06-16T13:27:53-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "logGroupIdentifier": "test-logs"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "6f1598ee-40f1-4479-b657-1ff6755d3820",
+        "event_name": "DescribeAccountPolicies",
+        "event_time": "2026-06-16T13:27:53-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "policyType": "SUBSCRIPTION_FILTER_POLICY",
+          "accountIdentifiers": [
+            "170304182618"
+          ]
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "8f933bad-5fb2-49a7-8c8f-5659df3e95f6",
+        "event_name": "DescribeIndexPolicies",
+        "event_time": "2026-06-16T13:27:53-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "logGroupIdentifiers": [
+            "arn:aws:logs:us-east-1:170304182618:log-group:test-logs"
+          ]
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "988d3022-aee2-4515-afa6-1e3707ba0e15",
+        "event_name": "DescribeLogGroups",
+        "event_time": "2026-06-16T13:27:53-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "accountId": "170304182618",
+          "logGroupNamePrefix": "test-logs",
+          "showSubscriptionDestinations": true,
+          "includeLinkedAccounts": true
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "daa86581-1651-426d-9098-8a70340a58aa",
+        "event_name": "ListSyslogConfigurations",
+        "event_time": "2026-06-16T13:27:53-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "InvalidOperationException",
+        "error_message": "ListSyslogConfigurations operation is not supported",
+        "request_parameters": {
+          "maxResults": 0
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "79050aa8-7b10-450c-8241-adcadbdc41d0",
+        "event_name": "ListSyslogConfigurations",
+        "event_time": "2026-06-16T13:27:51-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "InvalidOperationException",
+        "error_message": "ListSyslogConfigurations operation is not supported",
+        "request_parameters": {
+          "maxResults": 0
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "d4c99537-b147-497d-96d0-ce20f68a3447",
+        "event_name": "ListSyslogConfigurations",
+        "event_time": "2026-06-16T13:27:47-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "InvalidOperationException",
+        "error_message": "ListSyslogConfigurations operation is not supported",
+        "request_parameters": {
+          "maxResults": 0
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "7abe4d47-db5b-497f-9844-c96f5d445e78",
+        "event_name": "ListSyslogConfigurations",
+        "event_time": "2026-06-16T13:27:45-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "InvalidOperationException",
+        "error_message": "ListSyslogConfigurations operation is not supported",
+        "request_parameters": {
+          "maxResults": 0
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "064f1eb0-2a04-48fd-ad22-fdcce7d3191e",
+        "event_name": "ListTelemetryPipelines",
+        "event_time": "2026-06-16T13:27:44-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "observabilityadmin.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "",
+        "request_parameters": {
+          "MaxResults": 100
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "494c1f35-75e6-4c6d-8be0-72b498d8f458",
+        "event_name": "DescribeAccountPolicies",
+        "event_time": "2026-06-16T13:27:44-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "policyType": "SUBSCRIPTION_FILTER_POLICY",
+          "accountIdentifiers": [
+            "170304182618"
+          ]
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "523fd4ee-8dff-4fdf-9dde-a24c25b3dfdf",
+        "event_name": "DescribeInsightRules",
+        "event_time": "2026-06-16T13:27:44-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "monitoring.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "53c7b637-d9bf-4700-a9af-9c1768a57a84",
+        "event_name": "DescribeLogGroups",
+        "event_time": "2026-06-16T13:27:44-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "showSubscriptionDestinations": true,
+          "includeLinkedAccounts": true
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "d08d9944-1ce8-4d76-b3be-a71e05f9c082",
+        "event_name": "ListSyslogConfigurations",
+        "event_time": "2026-06-16T13:27:44-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "InvalidOperationException",
+        "error_message": "ListSyslogConfigurations operation is not supported",
+        "request_parameters": {
+          "maxResults": 0
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "e7cf4fed-0745-428b-86c6-9a1e95f6499d",
+        "event_name": "DescribeAccountPolicies",
+        "event_time": "2026-06-16T13:27:44-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "policyType": "FIELD_INDEX_POLICY"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "fb2648f5-7c16-4efe-abac-71fc41425441",
+        "event_name": "ListS3TableIntegrations",
+        "event_time": "2026-06-16T13:27:44-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "observabilityadmin.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "461b1383-79ad-491d-a633-1fd2a3e1a7ea",
+        "event_name": "DescribeAlarms",
+        "event_time": "2026-06-16T13:27:39-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "monitoring.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "alarmNames": [],
+          "alarmTypes": [
+            "MetricAlarm",
+            "CompositeAlarm"
+          ],
+          "stateValue": "OK",
+          "excludeAutoscalingAlarms": false,
+          "maxRecords": 51
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "6aca0fff-1439-4923-8ee9-7a4937a6ca88",
+        "event_name": "DescribeAlarms",
+        "event_time": "2026-06-16T13:27:39-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "monitoring.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "alarmNames": [],
+          "alarmTypes": [
+            "MetricAlarm",
+            "CompositeAlarm"
+          ],
+          "stateValue": "ALARM",
+          "excludeAutoscalingAlarms": false,
+          "maxRecords": 51
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "e463b81b-cc4b-487f-a817-342afe6ce046",
+        "event_name": "DescribeAlarms",
+        "event_time": "2026-06-16T13:27:39-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "monitoring.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "alarmNames": [],
+          "alarmTypes": [
+            "MetricAlarm",
+            "CompositeAlarm"
+          ],
+          "stateValue": "INSUFFICIENT_DATA",
+          "excludeAutoscalingAlarms": false,
+          "maxRecords": 51
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "09b38c91-3e9b-4b0a-9cca-1241a93d7180",
+        "event_name": "ListTelemetryPipelines",
+        "event_time": "2026-06-16T13:27:30-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "observabilityadmin.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "",
+        "request_parameters": {
+          "MaxResults": 100
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "674d6996-4548-48da-89fa-9e4d5543b9ff",
+        "event_name": "ListSinks",
+        "event_time": "2026-06-16T13:27:30-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "oam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "7ba12479-c11d-4cac-a0d6-6e3cee1c7402",
+        "event_name": "ListS3TableIntegrations",
+        "event_time": "2026-06-16T13:27:30-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "observabilityadmin.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "7d13cb71-ff03-4090-9bdc-ecc49dc48965",
+        "event_name": "ListTelemetryPipelines",
+        "event_time": "2026-06-16T13:27:30-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "observabilityadmin.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "",
+        "request_parameters": {
+          "MaxResults": 100
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "7d7b82df-0d96-44f6-a257-eb3951dcd59b",
+        "event_name": "ListSinks",
+        "event_time": "2026-06-16T13:27:30-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "oam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "a5fce29f-21a8-469c-a7e0-ac691547481d",
+        "event_name": "ListTelemetryRules",
+        "event_time": "2026-06-16T13:27:30-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "observabilityadmin.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "",
+        "request_parameters": {
+          "MaxResults": 100
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "ba6a6846-6843-4674-9106-111710b13440",
+        "event_name": "ListAggregateLogGroupSummaries",
+        "event_time": "2026-06-16T13:27:30-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "accountIdentifiers": [
+            "170304182618"
+          ],
+          "groupBy": "DATA_SOURCE_NAME_AND_TYPE"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "de57fe2f-3844-4a67-8aad-44433a60fcc6",
+        "event_name": "ListSinks",
+        "event_time": "2026-06-16T13:27:30-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "oam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "eb09b262-e0ee-457a-8c77-56f7ade9676b",
+        "event_name": "ListS3TableIntegrations",
+        "event_time": "2026-06-16T13:27:30-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "observabilityadmin.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "43dde30f-244e-4801-8f58-33b35a28f923",
+        "event_name": "ListSyslogConfigurations",
+        "event_time": "2026-06-16T13:27:28-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "InvalidOperationException",
+        "error_message": "ListSyslogConfigurations operation is not supported",
+        "request_parameters": {
+          "maxResults": 0
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "f023ade1-73f6-455f-ad76-355e38400926",
+        "event_name": "ListSyslogConfigurations",
+        "event_time": "2026-06-16T13:27:26-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "InvalidOperationException",
+        "error_message": "ListSyslogConfigurations operation is not supported",
+        "request_parameters": {
+          "maxResults": 0
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "3713921e-e394-4718-8c2c-9f4bec521de5",
+        "event_name": "DescribeAccountPolicies",
+        "event_time": "2026-06-16T13:27:25-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "policyType": "SUBSCRIPTION_FILTER_POLICY",
+          "accountIdentifiers": [
+            "170304182618"
+          ]
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "52268302-bb06-4d3b-909b-2b014a2d923f",
+        "event_name": "ListTelemetryRules",
+        "event_time": "2026-06-16T13:27:25-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "observabilityadmin.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "",
+        "request_parameters": {
+          "MaxResults": 100
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "628fb4eb-9884-46b5-b509-f25be6a297ad",
+        "event_name": "ListSyslogConfigurations",
+        "event_time": "2026-06-16T13:27:25-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "InvalidOperationException",
+        "error_message": "ListSyslogConfigurations operation is not supported",
+        "request_parameters": {
+          "maxResults": 0
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "686e6efe-6f27-4faa-a6ae-fab37f9d362c",
+        "event_name": "DescribeLogGroups",
+        "event_time": "2026-06-16T13:27:25-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "showSubscriptionDestinations": true,
+          "includeLinkedAccounts": true
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "6cacfd4b-9286-44e8-978c-1fb6e556054a",
+        "event_name": "DescribeInsightRules",
+        "event_time": "2026-06-16T13:27:25-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "monitoring.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "90389fc4-803b-4154-aba8-c97b8d2d96fa",
+        "event_name": "ListTelemetryPipelines",
+        "event_time": "2026-06-16T13:27:25-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "observabilityadmin.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "",
+        "request_parameters": {
+          "MaxResults": 100
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "cd33f468-210a-4145-aa5f-7d7a858fb683",
+        "event_name": "ListLogAnomalyDetectors",
+        "event_time": "2026-06-16T13:27:25-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "f0546536-1bb8-4379-a827-5d62efba3b1a",
+        "event_name": "ListS3TableIntegrations",
+        "event_time": "2026-06-16T13:27:25-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "observabilityadmin.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "f249008d-34fd-45b1-b31e-6ac65a91598f",
+        "event_name": "DescribeAccountPolicies",
+        "event_time": "2026-06-16T13:27:25-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "policyType": "FIELD_INDEX_POLICY"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "2b4f4d11-1971-45ec-9763-cfd0bc2fe1d0",
+        "event_name": "ListManagedNotificationEvents",
+        "event_time": "2026-06-16T13:27:21-05:00",
+        "username": "root",
+        "event_source": "notifications.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": "100",
+          "locale": "en_US"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "17933e1d-b165-4186-bd99-4c3dce97e7b5",
+        "event_name": "ListSinks",
+        "event_time": "2026-06-16T13:27:13-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "oam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "0bb1ad6b-8ea3-402e-8764-c6e7b9cecbb4",
+        "event_name": "ListSinks",
+        "event_time": "2026-06-16T13:27:12-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "oam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "11b73a20-f179-43bc-8e7b-7b509ce5a5c3",
+        "event_name": "ListLogGroups",
+        "event_time": "2026-06-16T13:27:12-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "includeLinkedAccounts": true,
+          "logGroupType": "EVENT_BASED",
+          "limit": 1000
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "1a288371-677a-4392-9150-1f553c57eabd",
+        "event_name": "ListAggregateLogGroupSummaries",
+        "event_time": "2026-06-16T13:27:12-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "accountIdentifiers": [
+            "170304182618"
+          ],
+          "groupBy": "DATA_SOURCE_NAME_AND_TYPE"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "7dbd49b2-eccf-4680-b8e9-78befc7b6556",
+        "event_name": "GetResources",
+        "event_time": "2026-06-16T13:27:12-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "tagging.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "User: arn:aws:iam::170304182618:user/aditya_nair_not_root is not authorized to perform: tag:GetResources because no identity-based policy allows the tag:GetResources action",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "94c3e70d-accb-432b-92de-2c82754f05a3",
+        "event_name": "DescribeFieldIndexes",
+        "event_time": "2026-06-16T13:27:12-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "logGroupIdentifiers": [
+            "test-logs"
+          ]
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "9ec7c2f8-1496-4172-9f23-82772a92a8f9",
+        "event_name": "DescribeLookupTables",
+        "event_time": "2026-06-16T13:27:12-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": 0
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "bba48ec9-40a5-4d0a-a347-3e771701ce69",
+        "event_name": "ListSinks",
+        "event_time": "2026-06-16T13:27:12-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "oam.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "c96ef5d6-e5a5-4496-bf7c-404c40d015f6",
+        "event_name": "StartQuery",
+        "event_time": "2026-06-16T13:27:12-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "Outdated permission. User with accountId: 170304182618 is not authorized to perform StartQuery on resources test-logs.",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "c97087c9-4349-41ee-9413-f0214dfbd564",
+        "event_name": "GetLogGroupFields",
+        "event_time": "2026-06-16T13:27:12-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "logGroupIdentifier": "test-logs",
+          "dryRun": false
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "d8c8ae9c-47fa-4a4b-942d-df5a9da136bb",
+        "event_name": "DescribeQueryDefinitions",
+        "event_time": "2026-06-16T13:27:12-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "e1055949-f6b7-436d-bbb3-8f158f13a645",
+        "event_name": "StartQuery",
+        "event_time": "2026-06-16T13:27:12-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "User with accountId: 170304182618 is not authorized to perform StartQuery on selected resources.",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "0832a52e-88d7-4c19-b726-88c487e56f60",
+        "event_name": "DescribeLogGroups",
+        "event_time": "2026-06-16T13:27:10-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "includeLinkedAccounts": true,
+          "logGroupClass": "STANDARD"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "1b8c3cb0-9e16-4fbb-a93a-fc5eb082c7a6",
+        "event_name": "GetResources",
+        "event_time": "2026-06-16T13:27:10-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "tagging.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "User: arn:aws:iam::170304182618:user/aditya_nair_not_root is not authorized to perform: tag:GetResources because no identity-based policy allows the tag:GetResources action",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "446f7079-acb8-4a8f-a154-315b47d8d005",
+        "event_name": "StartQuery",
+        "event_time": "2026-06-16T13:27:10-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "Outdated permission. User with accountId: 170304182618 is not authorized to perform StartQuery on resources test-logs.",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "6ab0c7a6-beaa-40be-b92b-28a9bb5310b7",
+        "event_name": "DescribeLogGroups",
+        "event_time": "2026-06-16T13:27:10-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "limit": 1
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "89c9fdcd-6ef8-4ac4-abde-576a3befc4b4",
+        "event_name": "DescribeQueryDefinitions",
+        "event_time": "2026-06-16T13:27:10-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "964671ff-17ca-4294-bc14-969274f432a6",
+        "event_name": "ListLogGroups",
+        "event_time": "2026-06-16T13:27:10-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "includeLinkedAccounts": true,
+          "logGroupType": "EVENT_BASED",
+          "limit": 1000
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "acf95bfb-66ec-49a8-9457-acffaf89ea38",
+        "event_name": "DescribeLogGroups",
+        "event_time": "2026-06-16T13:27:10-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "nextToken": "MV6zO6eD1CJ6LaNQ6C639YV83husNFHWLW5sd56lJQfs4f2tXiKwrJ6drAY5b_WUqqJf6FnfBAF-hin-5dVL-bQQut7EktxWg01k4ggNIp0vH_Z1MImI6djuD4TOFJ2MeQXyaoWGagcqqo3VXwbs_3rTK45u86V0bce_Z2eGihwUetCY0C4WK56rpiFAvu4nNNaCx3I4CNeabIMlqQ1uKN5QEMyB6t-9-dRKvdNubenqCl3YenkTtbme3-YJWNRmSb3s7AEyVgQ-9zMDCxLCurneooQ0LudJMGrnddKu74iEWY4u1CsdCb6hOMZmKxp-86v9B9HEO4-iBP_t-Vf1vu-t7Y-vVWehyRW-nozCVlmob6ZtHXHha9P2lUuMptM-",
+          "includeLinkedAccounts": true,
+          "logGroupClass": "STANDARD"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "b3df1b30-46b7-4c8d-b420-a9582c101dd9",
+        "event_name": "ListAggregateLogGroupSummaries",
+        "event_time": "2026-06-16T13:27:10-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "accountIdentifiers": [
+            "170304182618"
+          ],
+          "groupBy": "DATA_SOURCE_NAME_AND_TYPE",
+          "limit": 50
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "ce79819a-edd3-4c92-9cc1-57d8f59e590a",
+        "event_name": "DescribeLookupTables",
+        "event_time": "2026-06-16T13:27:10-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "maxResults": 0
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "2b01de65-be3a-4501-86ea-445ecae47981",
+        "event_name": "DescribeIndexPolicies",
+        "event_time": "2026-06-16T13:27:06-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "logGroupIdentifiers": [
+            "arn:aws:logs:us-east-1:170304182618:log-group:test-logs"
+          ]
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "4f1e68d8-6dfb-417d-8509-481c254cffe4",
+        "event_name": "ListLogGroups",
+        "event_time": "2026-06-16T13:27:05-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "logGroupNamePattern": "test-logs",
+          "accountIdentifiers": [
+            "170304182618"
+          ],
+          "logGroupType": "EVENT_BASED",
+          "dataSources": [
+            {
+              "name": "aws_waf",
+              "type": "access"
+            }
+          ]
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "5fe103a7-6f83-4afb-9930-988214080110",
+        "event_name": "DescribeFieldIndexes",
+        "event_time": "2026-06-16T13:27:05-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "logGroupIdentifiers": [
+            "arn:aws:logs:us-east-1:170304182618:log-group:test-logs"
+          ]
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "8ecc80d8-69ac-4b23-8de4-b9942a41c00e",
+        "event_name": "ListLogGroups",
+        "event_time": "2026-06-16T13:27:05-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "logGroupNamePattern": "test-logs",
+          "accountIdentifiers": [
+            "170304182618"
+          ],
+          "logGroupType": "EVENT_BASED",
+          "dataSources": [
+            {
+              "name": "amazon_vpc",
+              "type": "flow"
+            }
+          ]
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "9a5a5e9a-9b00-4bcd-91a8-474680782e1f",
+        "event_name": "ListLogGroups",
+        "event_time": "2026-06-16T13:27:05-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "logGroupNamePattern": "test-logs",
+          "accountIdentifiers": [
+            "170304182618"
+          ],
+          "logGroupType": "EVENT_BASED",
+          "dataSources": [
+            {
+              "name": "aws_cloudtrail",
+              "type": "data"
+            }
+          ]
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "cad8436f-4249-4d90-9d95-f863546799da",
+        "event_name": "ListLogGroups",
+        "event_time": "2026-06-16T13:27:05-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "logGroupNamePattern": "test-logs",
+          "accountIdentifiers": [
+            "170304182618"
+          ],
+          "logGroupType": "EVENT_BASED",
+          "dataSources": [
+            {
+              "name": "amazon_route53",
+              "type": "resolver_query"
+            }
+          ]
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "effc0532-eeca-4e32-9ebb-a587f9178f69",
+        "event_name": "ListLogGroups",
+        "event_time": "2026-06-16T13:27:05-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "logGroupNamePattern": "test-logs",
+          "accountIdentifiers": [
+            "170304182618"
+          ],
+          "logGroupType": "EVENT_BASED",
+          "dataSources": [
+            {
+              "name": "aws_cloudtrail",
+              "type": "management"
+            }
+          ]
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "850ebe11-d92f-4c86-915b-d00871c99872",
+        "event_name": "DescribeLogStreams",
+        "event_time": "2026-06-16T13:26:57-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "logGroupName": "test-logs",
+          "orderBy": "LastEventTime",
+          "descending": true,
+          "limit": 50,
+          "filterExpiredLogStreams": true
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "0d914a77-0b8b-4e28-818b-07efc26f0c9c",
+        "event_name": "ListTagsForResource",
+        "event_time": "2026-06-16T13:26:55-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "resourceArn": "arn:aws:logs:us-east-1:170304182618:log-group:test-logs"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "85a95be3-c1d4-49ce-b07b-5ddea16da411",
+        "event_name": "ListSyslogConfigurations",
+        "event_time": "2026-06-16T13:26:55-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "InvalidOperationException",
+        "error_message": "ListSyslogConfigurations operation is not supported",
+        "request_parameters": {
+          "maxResults": 0
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "30723883-70ea-42bd-9be4-4af1a3ef6287",
+        "event_name": "ListSyslogConfigurations",
+        "event_time": "2026-06-16T13:26:51-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "InvalidOperationException",
+        "error_message": "ListSyslogConfigurations operation is not supported",
+        "request_parameters": {
+          "maxResults": 0
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "9ecadb58-cf3c-4136-ac7a-c7ad59a4fb9a",
+        "event_name": "DescribeIndexPolicies",
+        "event_time": "2026-06-16T13:26:51-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "logGroupIdentifiers": [
+            "arn:aws:logs:us-east-1:170304182618:log-group:test-logs"
+          ]
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "aa8539b4-2bae-4573-ba01-0eb904a15b7f",
+        "event_name": "GetTransformer",
+        "event_time": "2026-06-16T13:26:51-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "logGroupIdentifier": "test-logs"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "5c493e7d-b899-4a9a-a166-1a12a4664315",
+        "event_name": "DescribeLogStreams",
+        "event_time": "2026-06-16T13:26:50-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "logGroupName": "test-logs",
+          "orderBy": "LastEventTime",
+          "descending": true,
+          "limit": 50,
+          "filterExpiredLogStreams": true
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "7511ed26-22e2-49ec-8324-ec9f51f2f69a",
+        "event_name": "StartQuery",
+        "event_time": "2026-06-16T13:26:50-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,b,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "Outdated permission. User with accountId: 170304182618 is not authorized to perform StartQuery on resources test-logs.",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "d5e85acc-8034-44af-9db1-55c989dd123e",
+        "event_name": "DescribeLogGroups",
+        "event_time": "2026-06-16T13:26:50-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "accountId": "170304182618",
+          "logGroupNamePrefix": "test-logs",
+          "showSubscriptionDestinations": true,
+          "includeLinkedAccounts": true
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "ff0f9279-e9d2-4662-9c30-102d01324ffb",
+        "event_name": "DescribeAccountPolicies",
+        "event_time": "2026-06-16T13:26:50-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "policyType": "SUBSCRIPTION_FILTER_POLICY",
+          "accountIdentifiers": [
+            "170304182618"
+          ]
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "19a09f98-dddf-4aab-a24d-164c0d437565",
+        "event_name": "ListS3TableIntegrations",
+        "event_time": "2026-06-16T13:26:49-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "observabilityadmin.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "1b9a3177-b9c8-47cd-a2b3-78e91b2e599a",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-16T13:26:49-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,C,b,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-18T18:26:42Z",
+          "endTime": "2026-06-16T18:26:42Z",
+          "maxResults": 50,
+          "nextToken": "WTmpB2BMsiOkfj/T8/9evlusZayP1i28UIRtxpCCQLxbDbH7/n+qlugiipBQsXoN"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "38bc472f-eee0-427d-97ae-0b45aa718789",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-16T13:26:49-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,C,b,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-18T18:26:42Z",
+          "endTime": "2026-06-16T18:26:42Z",
+          "maxResults": 50,
+          "nextToken": "Y6jAwB8osifTFJ9q437STeecYYrrAwhmJV6fUrsjF5PS/udppPDplLVRVtg2SC6T"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "3cf91958-2895-4880-be65-36738c3b6d77",
+        "event_name": "DescribeAccountPolicies",
+        "event_time": "2026-06-16T13:26:49-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "policyType": "FIELD_INDEX_POLICY"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "4dac4edd-164a-4121-aa13-1c063e89b636",
+        "event_name": "ListTelemetryPipelines",
+        "event_time": "2026-06-16T13:26:49-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "observabilityadmin.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "",
+        "request_parameters": {
+          "MaxResults": 100
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "66661afa-344e-41c2-82f7-4b877a05124f",
+        "event_name": "DescribeAccountPolicies",
+        "event_time": "2026-06-16T13:26:49-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "policyType": "SUBSCRIPTION_FILTER_POLICY",
+          "accountIdentifiers": [
+            "170304182618"
+          ]
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "9f2d8690-9a4e-4f38-ad49-825e0455f361",
+        "event_name": "ListTelemetryRules",
+        "event_time": "2026-06-16T13:26:49-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "observabilityadmin.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "AccessDenied",
+        "error_message": "",
+        "request_parameters": {
+          "MaxResults": 100
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "c4803094-c430-4e08-b7e1-41858f4f105d",
+        "event_name": "ListSyslogConfigurations",
+        "event_time": "2026-06-16T13:26:49-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "InvalidOperationException",
+        "error_message": "ListSyslogConfigurations operation is not supported",
+        "request_parameters": {
+          "maxResults": 0
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "f5a654a4-ed42-40a8-a67e-cff14a1168b2",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-16T13:26:49-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,C,b,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-18T18:26:42Z",
+          "endTime": "2026-06-16T18:26:42Z",
+          "maxResults": 50,
+          "nextToken": "p2Qm5xAj41dww6/BaCyNELf+UlJxj0T17SR1QH0HBTQOtN2hCgyIj5ef2b+22Hjl"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "4d389044-4353-4ecd-9632-913eb02e9332",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-16T13:26:48-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,C,b,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-18T18:26:42Z",
+          "endTime": "2026-06-16T18:26:42Z",
+          "maxResults": 50,
+          "nextToken": "L/ulyUb1Sbcitz1fakN/vCjDyOb3OdKdV35dfmD3TGxI/BcbbmLFcanKK1ZVm97A"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "69a6b735-eeeb-4309-9c74-1c7a54b5a76e",
+        "event_name": "LookupEvents",
+        "event_time": "2026-06-16T13:26:48-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "cloudtrail.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Boto3/1.43.29 md/Botocore#1.43.29 ua/2.1 os/windows#11 md/arch#amd64 lang/python#3.13.5 md/pyimpl#CPython m/Z,C,b,D cfg/retry-mode#legacy Botocore/1.43.29",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {
+          "startTime": "2026-03-18T18:26:42Z",
+          "endTime": "2026-06-16T18:26:42Z",
+          "maxResults": 50,
+          "nextToken": "qTBFihen7tX0hy36iR8LTA3YseBYf/yI3rRoMHZ1JF0jtgSIn4J1EApENDFuBsKF"
+        },
+        "response_elements": null
+      },
+      {
+        "event_id": "80230456-e0b6-4661-93a4-1cc31f5d02b1",
+        "event_name": "DescribeInsightRules",
+        "event_time": "2026-06-16T13:26:48-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "monitoring.amazonaws.com",
+        "source_ip": "4.42.24.52",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "",
+        "error_message": "",
+        "request_parameters": {},
+        "response_elements": null
+      },
+      {
+        "event_id": "a589061e-95ae-4767-b7c1-3088b88f097e",
+        "event_name": "ListSyslogConfigurations",
+        "event_time": "2026-06-16T13:26:48-05:00",
+        "username": "aditya_nair_not_root",
+        "event_source": "logs.amazonaws.com",
+        "source_ip": "216.200.97.242",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "resources": [],
+        "referenced_instance_ids": [],
+        "is_instance_related": false,
+        "is_operationally_important": false,
+        "error_code": "InvalidOperationException",
+        "error_message": "ListSyslogConfigurations operation is not supported",
+        "request_parameters": {
+          "maxResults": 0
+        },
+        "response_elements": null
+      }
+    ],
+    "rule_based_findings": [
+      {
+        "category": "EC2 running state",
+        "severity": "Low",
+        "finding": "The instance is running, and CloudTrail recorded a matching StartInstances action.",
+        "confidence": 0.98,
+        "evidence": "DescribeInstances reports state=running. CloudTrail recorded StartInstances at 2026-06-16T11:11:50-05:00 by aditya_nair_not_root.",
+        "recommendation": "Continue monitoring CloudWatch metrics, logs and recent configuration changes."
+      },
+      {
+        "category": "EC2 reboot",
+        "severity": "Medium",
+        "finding": "A recent RebootInstances action was recorded for this instance.",
+        "confidence": 0.98,
+        "evidence": "CloudTrail recorded RebootInstances at 2026-06-16T11:33:36-05:00 by aditya_nair_not_root.",
+        "recommendation": "Confirm whether the reboot was planned and correlate it with application and system logs."
+      }
+    ],
+    "relevant_logs": [],
+    "limitations": [
+      "The AI receives summarized metrics rather than every raw datapoint.",
+      "Only selected CloudWatch log groups are included.",
+      "CloudTrail LookupEvents history is limited by AWS.",
+      "The model must not claim facts not present in this feed."
+    ]
+  },
+  "ai_rca": {
+    "incident_summary": "EC2 instance i-003242303a22425b7 (my-app-test) is running and healthy with a health score of 100. All CloudWatch metrics are within normal ranges with no status check failures. The instance was recently started and rebooted by aditya_nair_not_root. CloudTrail shows extensive AccessDenied errors for user aditya_nair_not_root across multiple observability and logging services, indicating permission issues unrelated to instance health.",
+    "health_status": "Healthy",
+    "affected_resource": {
+      "resource_type": "EC2",
+      "resource_id": "i-003242303a22425b7",
+      "region": "us-east-1"
+    },
+    "most_likely_root_cause": {
+      "category": "No active incident",
+      "description": "The instance is operating normally with no performance degradation, status check failures, or operational anomalies detected. All metrics (CPUUtilization avg 1.24%, NetworkIn/Out, StatusCheckFailed all at 0.0) indicate healthy operation. The CloudTrail AccessDenied errors for aditya_nair_not_root are permission-related issues for observability services (CloudWatch Logs, OAM, ObservabilityAdmin, Notifications, Tagging) and do not impact the instance's operational health.",
+      "status": "Confirmed",
+      "confidence_score": 0.95
+    },
+    "detected_anomalies": [
+      {
+        "signal": "CloudTrail",
+        "observation": "User aditya_nair_not_root has repeated AccessDenied errors across multiple services (logs.amazonaws.com, oam.amazonaws.com, observabilityadmin.amazonaws.com, notifications.amazonaws.com, tagging.amazonaws.com) indicating insufficient IAM permissions",
+        "severity": "Low"
+      },
+      {
+        "signal": "CloudTrail",
+        "observation": "Multiple ListSyslogConfigurations calls returning InvalidOperationException - operation is not supported",
+        "severity": "Low"
+      },
+      {
+        "signal": "CloudTrail",
+        "observation": "RebootInstances action recorded at 2026-06-16T11:33:36-05:00 by aditya_nair_not_root",
+        "severity": "Medium"
+      },
+      {
+        "signal": "CloudWatch Metrics",
+        "observation": "CPUUtilization spiked to 75.38% maximum while average remains low at 1.24%, indicating occasional burst activity",
+        "severity": "Low"
+      }
+    ],
+    "supporting_evidence": [
+      {
+        "source": "EC2",
+        "observation": "Instance i-003242303a22425b7 is in running state with health score 100 and no health assessment reasons",
+        "significance": "Confirms the instance is operational and healthy"
+      },
+      {
+        "source": "CloudWatch",
+        "observation": "StatusCheckFailed, StatusCheckFailed_Instance, and StatusCheckFailed_System all at 0.0 across 5 datapoints",
+        "significance": "No instance or system-level status check failures detected"
+      },
+      {
+        "source": "CloudWatch",
+        "observation": "CPUUtilization average 1.24% with latest value 0.46%, maximum 75.38%",
+        "significance": "CPU usage is generally low with occasional spikes, normal for t3.micro burstable instance"
+      },
+      {
+        "source": "CloudTrail",
+        "observation": "StartInstances recorded at 2026-06-16T11:11:50-05:00 and RebootInstances at 2026-06-16T11:33:36-05:00 by aditya_nair_not_root",
+        "significance": "Instance was recently started and rebooted, which explains the fresh launch state"
+      },
+      {
+        "source": "CloudTrail",
+        "observation": "Multiple AccessDenied errors for aditya_nair_not_root on observability services (ListSinks, StartQuery, ListTelemetryPipelines, GetResources, ListS3TableIntegrations, ListTelemetryRules)",
+        "significance": "User lacks permissions for observability console operations but this does not affect instance health"
+      },
+      {
+        "source": "Rule Engine",
+        "finding": "EC2 running state confirmed with matching StartInstances action (confidence 0.98)",
+        "significance": "Validates instance is intentionally running"
+      },
+      {
+        "source": "Rule Engine",
+        "finding": "Recent RebootInstances action recorded (confidence 0.98)",
+        "significance": "Reboot occurred approximately 22 minutes after instance start"
+      }
+    ],
+    "incident_timeline": [
+      {
+        "timestamp": "2026-06-16T16:11:50+00:00",
+        "event": "Instance i-003242303a22425b7 launched (StartInstances by aditya_nair_not_root)"
+      },
+      {
+        "timestamp": "2026-06-16T16:33:36+00:00",
+        "event": "Instance rebooted (RebootInstances by aditya_nair_not_root)"
+      },
+      {
+        "timestamp": "2026-06-16T18:26:48-05:00",
+        "event": "User aditya_nair_not_root begins extensive CloudTrail API calls to observability services"
+      },
+      {
+        "timestamp": "2026-06-16T18:29:07+00:00",
+        "event": "Telemetry feed last refreshed - instance healthy with score 100"
+      }
+    ],
+    "possible_impact": [
+      "No current operational impact - instance is healthy",
+      "User aditya_nair_not_root unable to access observability console features due to missing IAM permissions",
+      "If the reboot was unplanned, there may have been a brief service interruption (~1-2 minutes)"
+    ],
+    "immediate_remediation": [
+      {
+        "priority": "P3",
+        "action": "Review whether the RebootInstances action at 11:33:36 was planned and authorized",
+        "automation_safe": false,
+        "approval_required": false
+      },
+      {
+        "priority": "P3",
+        "action": "Grant appropriate IAM permissions to aditya_nair_not_root for observability services if console access is required (CloudWatch Logs, OAM, ObservabilityAdmin, Notifications, Resource Groups Tagging)",
+        "automation_safe": false,
+        "approval_required": true
+      },
+      {
+        "priority": "P3",
+        "action": "Investigate the cause of repeated ListSyslogConfigurations InvalidOperationException errors - this API is not supported and calls should be removed from any automation",
+        "automation_safe": false,
+        "approval_required": false
+      }
+    ],
+    "long_term_prevention": [
+      "Implement least-privilege IAM policies with proper observability permissions for users who need console access",
+      "Remove or fix any automation calling the unsupported ListSyslogConfigurations API",
+      "Set up CloudWatch alarms for CPUUtilization spikes above 80% on t3.micro instances to detect sustained high CPU usage",
+      "Document and approve reboot procedures to distinguish planned from unplanned reboots",
+      "Consider using AWS Systems Manager for managed reboot operations with proper change tracking"
+    ],
+    "missing_evidence": [
+      "Application-level logs from the instance to verify service health after reboot",
+      "CloudWatch agent system logs to confirm instance operating system health post-reboot",
+      "IAM policy details for aditya_nair_not_root to determine if permissions were recently changed",
+      "Reason for the reboot (planned maintenance vs. unplanned event)",
+      "VPC Flow Logs to analyze network traffic patterns around the time of the reboot"
+    ],
+    "analyst_notes": "Instance i-003242303a22425b7 is currently healthy with no active incidents. The telemetry shows a recently launched and rebooted t3.micro instance operating normally. The numerous AccessDenied errors in CloudTrail are IAM permission issues for user aditya_nair_not_root attempting to access observability services - these do not impact instance health but indicate the user needs proper permissions assigned. The CPU spike to 75.38% is within normal bounds for a burstable t3.micro instance. No immediate action required for instance health; focus should be on IAM access review and confirming the reboot was authorized."
+  }
+}
